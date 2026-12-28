@@ -1,0 +1,23 @@
+Call: call_8178e5788537
+All texts agree on 83 of 100 words.
+[ ] = not sure, the texts differ here
+
+[0:00] Bot: வணக்கம், நான் சோழா Finance-லிருந்து call பண்றேன். நான் அஹ்மெத் அவர்களிடம் பேசுகிறேனா?
+[0:08] Customer: [எஸ்]
+[0:10] Bot: Hello, நான் பேசுறது கேக்குதா?
+[0:12] Customer: [hello]
+[0:13] Customer: கேக்குது madam
+[0:15] Bot: சரி, Ahmed, சோழமண்டலம்-ல நீங்க வாங்கின loan against property-க்கு EMI ₹70,252 December 5th due ஆகுது. உங்க account-ல போதுமான balance வச்சிருப்பீங்களா?
+[0:28] Customer: நாங்க amount [குளோ] கட்டிட்டோம் madam இன்னும் கொஞ்சம் சொச்ச amount தான் loan amount கட்ட வேண்டியது இருக்கு [நாளைக்கு] நாளை கட்டிடுவோம்
+[0:36] Bot: ஓ, அது ரொம்ப நல்ல விஷயம். ஆனா நீங்க ஏற்கனவே payment பண்ணிட்டீங்கன்னு சொன்னதுனால ஒரு சின்ன clarification. நீங்க own-ஆ payment பண்ணிட்டீங்கன்னா 1-ஆம் தேதியிலிருந்து 5-ஆம் தேதிக்குள்ள pay பண்ணா ECS present ஆகும். ஆனா payment confirm ஆனதும் அந்த transaction-க்கான check bounce charge waive ஆயிடும். அப்புறம் நீங்க நாளைக்கு payment பண்ணுவீங்கன்னு சொன்னதுனால ஒரு சின்ன request, உங்க account-ல அந்த balance-ஐ தயாரா வச்சிருங்க. வேற ஏதாவது உதவி வேணுமா?
+[0:53] Customer: ok ok
+[1:00] Customer: இல்ல madam amount நாளை கட்டிடுவோம் madam amount ready ஆயிடுச்சு [account ல]
+[1:04] Customer: tomorrow கட்டிடுவோம் sir balance amount இன்னும் ஒரு seven lakh forty thousand [கட்ட வேண்டியது] இருக்கு
+[1:10] Bot: புரிந்துச்சு. நீங்க நாளைக்கு payment பண்ணிடுவீங்கன்னா ரொம்ப நல்லது. ஆனா ஒரு சின்ன request. நீங்க நாளைக்கு payment பண்ணாலும், உங்க account-ல அந்த EMI amount-டே தயாரா வச்சிருங்க. அப்போதான் payment சரியான time-ல clear ஆகும். வேற ஏதாவது உதவி வேணுமா?
+[1:24] Customer: [எதுவும்] வேணாம் madam
+[1:27] Bot: சரி, உங்களுக்கு வேற ஏதாவது உதவி வேணுமா? இல்லன்னா நான் இந்த call-ஐ முடிச்சுக்கலாமா?
+[1:32] Customer: முடிச்சுக்கலாம் madam
+[1:34] Bot: சரி, ரொம்ப நல்லது. 4-ஆம் தேதி சாயங்காலத்துக்குள்ள balance வச்சிருங்க. Thank you. நல்ல நாளா இருக்கட்டும்.
+
+Listen to these first (a number, a day or a yes/no differs):
+[0:28] number: நான் இன்னைக்கு | நாலு இன்னைக்கு | நாளைக்கு

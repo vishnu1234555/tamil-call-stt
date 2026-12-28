@@ -1,0 +1,1404 @@
+{
+ "call": "call_0d8695e4ae56",
+ "folder": "bad calls",
+ "seconds": 214.7,
+ "agree": 54,
+ "lines": [
+  {
+   "time": 0.4,
+   "who": "Bot",
+   "text": "வணக்கம். நான் Sola Finance-லிருந்து call பண்றேன். நான் Sangili Raj அவரிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 2.74,
+   "who": "Customer",
+   "text": "[hello]"
+  },
+  {
+   "time": 7.93,
+   "who": "Customer",
+   "text": "hello ஆமா ஆமா [சொல்லுமா]"
+  },
+  {
+   "time": 10.82,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழ மண்டலம்ல ஒரு loan against property வாங்கி இருந்தீங்க தானே?"
+  },
+  {
+   "time": 15.9,
+   "who": "Customer",
+   "text": "ஆமா sir"
+  },
+  {
+   "time": 18.08,
+   "who": "Bot",
+   "text": "Sangili Raj, உங்கள் EMI ₹38,328 இன்னும் pending-ஆக இருக்கு. அதோட charges check bounce ₹19,952, additional finance ₹472, அப்புறம் collection effort ₹10,620. Payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?"
+  },
+  {
+   "time": 38.87,
+   "who": "Customer",
+   "text": "நான் [நேத்தே] சொல்லிட்டோமா"
+  },
+  {
+   "time": 41.48,
+   "who": "Bot",
+   "text": "மன்னிக்கணும், சரியா கேக்கல."
+  },
+  {
+   "time": 41.62,
+   "who": "Customer",
+   "text": "[நேத்தே நான் இந்த பதினைஞ்சு இருப]"
+  },
+  {
+   "time": 44.31,
+   "who": "Customer",
+   "text": "பதினஞ்சி இருவது நாளைக்கு [முன்னாடி] நான் சொல்லிட்டேன் record எல்லாம் [குடுத்துருக்கறேன்] insurance [scan பண்ணேன்னா அவன்] operation [பண்ணிருக்கமா hello]"
+  },
+  {
+   "time": 54.58,
+   "who": "Customer",
+   "text": "[ஏ]"
+  },
+  {
+   "time": 56.02,
+   "who": "Bot",
+   "text": "புரிந்திடுது. நீங்க insurance claim பண்ணிருக்கீங்க. ஆனா அந்த claim settle ஆகி loan account-ல reflect ஆகுற வரைக்கும் EMI pending-ஆ தான் இருக்கும். அதனால இந்த EMI-ய எப்போக்குள்ள arrange பண்ண முடியும்னு சொல்ல முடியுமா?"
+  },
+  {
+   "time": 61.27,
+   "who": "Customer",
+   "text": "ஆமா"
+  },
+  {
+   "time": 69.91,
+   "who": "Customer",
+   "text": "[நான் இன்னும்] ஒரு [வாரத்தில்] ready பண்ணிடுமா"
+  },
+  {
+   "time": 71.9,
+   "who": "Customer",
+   "text": "பெண்ட்டிங்க [இல்லையாம்மா இந்த]"
+  },
+  {
+   "time": 73.91,
+   "who": "Customer",
+   "text": "[ஒரு மாசம் தான்ம்மா] பெண்டிங்கு"
+  },
+  {
+   "time": 78.18,
+   "who": "Bot",
+   "text": "புரியுது. நீங்க 27-ஆம் தேதின்னு சொன்னீங்க. ஆனா அது ரொம்ப late ஆயிடுச்சு."
+  },
+  {
+   "time": 78.94,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 81.24,
+   "who": "Customer",
+   "text": "இது [அடுத்தோ] அடுத்தவரே"
+  },
+  {
+   "time": 83.22,
+   "who": "Customer",
+   "text": "[ready அடுத்த வாரம்] ready பண்ணிட்லாமா"
+  },
+  {
+   "time": 85.62,
+   "who": "Bot",
+   "text": "சரி, அப்போ நீங்க 1 வாரத்துல, அதாவது December 27th தேதிக்குள்ள payment பண்ணிடுவீங்க, சரியா?"
+  },
+  {
+   "time": 87.48,
+   "who": "Customer",
+   "text": "[நீங்க] என்ன சந்தைங்களா"
+  },
+  {
+   "time": 91.48,
+   "who": "Customer",
+   "text": "ஆ ஆ சேரி பண்ணி [பண்ணில] பண்ணில்லாம் பண்ணில்லாம்"
+  },
+  {
+   "time": 96.06,
+   "who": "Bot",
+   "text": "உங்களுக்கு வசதியான எந்த mode-லயும்."
+  },
+  {
+   "time": 96.6,
+   "who": "Customer",
+   "text": "[பண்ணிடலாமா அண்ணே] நமக்கு [இந்த இது இன்னும் ஒரு] ரெண்டு இன்னும் ரெண்டு மூணு மாசம் நமக்கு எப்படி"
+  },
+  {
+   "time": 101.85,
+   "who": "Customer",
+   "text": "இந்த [demo கொஞ்சம்] இது"
+  },
+  {
+   "time": 105.78,
+   "who": "Customer",
+   "text": "ரொம்ப சிரமமா [வேலைக்கு போக முடியல]"
+  },
+  {
+   "time": 105.96000000000001,
+   "who": "Bot",
+   "text": "சரிங்க, ஒரு நிமிஷம்."
+  },
+  {
+   "time": 109.60000000000001,
+   "who": "Bot",
+   "text": "Okay, நீங்க ஒரு வாரத்துல, அதாவது December 27th தேதிக்குள்ள payment பண்ணிடுவீங்க, சரியா? அதையே என் team-க்கு update பண்ணிடுறேன்."
+  },
+  {
+   "time": 115.93,
+   "who": "Customer",
+   "text": "[ம்]"
+  },
+  {
+   "time": 120.86000000000001,
+   "who": "Bot",
+   "text": "சரி, அப்போ நீங்க December 27th தேதிக்குள்ள payment பண்ணிடுவீங்க, சரியா? இதையும் என் team-ல note பண்ணிடுறேன்."
+  },
+  {
+   "time": 126.2,
+   "who": "Customer",
+   "text": "[ம் பண்ணிடுவோம்]"
+  },
+  {
+   "time": 128.6,
+   "who": "Customer",
+   "text": "[சரிங்க]"
+  },
+  {
+   "time": 128.64000000000001,
+   "who": "Bot",
+   "text": "சரிங்க, ஒரு நிமிஷம்."
+  },
+  {
+   "time": 171.44,
+   "who": "Bot",
+   "text": "புரிஞ்சுது. நீங்க December 27th தேதிக்குள்ள payment பண்ணிடுவீங்க. சரியா? என் team-க்கு இதையே சொல்லிடுறேன்."
+  },
+  {
+   "time": 177.08,
+   "who": "Customer",
+   "text": "ஆமா ஆமா ஆமா"
+  },
+  {
+   "time": 179.51,
+   "who": "Customer",
+   "text": "சேரிங்க"
+  },
+  {
+   "time": 181.24,
+   "who": "Bot",
+   "text": "சரிங்க, ஒரு நிமிஷம். சரி, நீங்க December 27th தேதிக்குள்ள payment பண்ணிருவீங்க. சரியா? அதே என் team-க்கு update பண்ணிடுறேன். உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். Online, UPI, cash இல்லன்னா check. ஆனா December 27th தேதிக்குள்ள கண்டிப்பா payment பண்ணிருங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா?"
+  },
+  {
+   "time": 188.06,
+   "who": "Customer",
+   "text": "[ம்]"
+  },
+  {
+   "time": 191.19,
+   "who": "Customer",
+   "text": "[ம்]"
+  },
+  {
+   "time": 199.1,
+   "who": "Customer",
+   "text": "பண்ணிட்லாம் பண்ணிட்லாம் பண்ணிட்லாம்"
+  },
+  {
+   "time": 203.02,
+   "who": "Bot",
+   "text": "இதுக்கு மேல எந்த arrangement-க்கும் customer support இல்லைன்னா branch தான் உங்களுக்கு help பண்ண முடியும். அவங்ககிட்ட பேசுங்க. சரி புரியுது. முடிஞ்ச அளவுக்கு சீக்கிரம் payment arrange பண்ணிடுங்க. உங்க time-க்கு thank you."
+  },
+  {
+   "time": 203.96,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 213.4,
+   "who": "Customer",
+   "text": "சேரிம்மா சேரிம்மா sir"
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 0
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "what ம்",
+     "hello",
+     "ஹலோ"
+    ],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுமா",
+      "reply": 2
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "சொல்லுங்கம்மா",
+     "சொல்லுமா",
+     "சொல்லும்மா"
+    ],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "sir",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [],
+    "votes": 1,
+    "options": [
+     "following me ம்",
+     "ம் ம்",
+     ""
+    ],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "நேத்தே",
+      "reply": 6
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "நேரத்தே",
+     "நேத்தே",
+     "நேத்தே"
+    ],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லிட்டோமா",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "நேத்தே",
+      "reply": 7
+     },
+     {
+      "text": "நான்",
+      "reply": 7
+     },
+     {
+      "text": "இந்த",
+      "reply": 7
+     },
+     {
+      "text": "பதினைஞ்சு",
+      "reply": 7
+     },
+     {
+      "text": "இருப",
+      "reply": 7
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "நேத்து என்னப்பா இது பானஞ்சிரும்",
+     "நேத்தே நான் இந்த ப இது பதினஞ்சி இரு",
+     "நேத்தே நான் இந்த பதினைஞ்சு இருப"
+    ],
+    "risk": "number",
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "பதினஞ்சி",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "இருவது",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "நாளைக்கு",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "முன்னாடி",
+      "reply": 8
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "முன்னாடி",
+     "முன்னாடி",
+     "முன்னாடியே"
+    ],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லிட்டேன்",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "record",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "எல்லாம்",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "குடுத்துருக்கறேன்",
+      "reply": 8
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "குடுத்துருக்கறேன்",
+     "குடுத்துருக்குறேன்",
+     "கொடுத்திருக்கிறேன்"
+    ],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "insurance",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "scan",
+      "reply": 8
+     },
+     {
+      "text": "பண்ணேன்னா",
+      "reply": 8
+     },
+     {
+      "text": "அவன்",
+      "reply": 8
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "scan பண்ணேன்னா அவன்",
+     "scan பண்ணேன்னு அவன்",
+     "கிளைம் பண்ணனும்னா"
+    ],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "operation",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிருக்கமா",
+      "reply": 8
+     },
+     {
+      "text": "ஹலோ",
+      "reply": 8
+     },
+     {
+      "text": "ஏ",
+      "reply": 9
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "பண்ணிருக்குமா hello yeah",
+     "பண்ணிருக்குமா hello",
+     "பண்ணிருக்கமா ஹலோ ஏ"
+    ],
+    "risk": null,
+    "reply": 8
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 13
+     },
+     {
+      "text": "இன்னும்",
+      "reply": 13
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "நல்ல நான்",
+     "இன்னும்",
+     "நான் இன்னும்"
+    ],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "வாரத்தில்",
+      "reply": 13
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "வாக்கர",
+     "வாரத்துல",
+     "வாரத்தில்"
+    ],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "ready",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிடுமா",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "பெண்ட்டிங்க",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லையாம்மா",
+      "reply": 14
+     },
+     {
+      "text": "இந்த",
+      "reply": 14
+     },
+     {
+      "text": "ஒரு",
+      "reply": 15
+     },
+     {
+      "text": "மாசம்",
+      "reply": 15
+     },
+     {
+      "text": "தான்ம்மா",
+      "reply": 15
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "இல்லையாம்மா இந்தோ மாசனமா",
+     "இல்லேம்மா இது மாசனமா",
+     "இல்லையாம்மா இந்த ஒரு மாசம் தான்ம்மா"
+    ],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "பெண்டிங்கு",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 16
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 16
+   },
+   {
+    "words": [
+     {
+      "text": "இது",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "அடுத்தோ",
+      "reply": 17
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "அடுத்தோ",
+     "அடுத்தவ",
+     "அடுத்த"
+    ],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "அடுத்தவரே",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "ரெடி",
+      "reply": 18
+     },
+     {
+      "text": "அடுத்த",
+      "reply": 18
+     },
+     {
+      "text": "வாரம்",
+      "reply": 18
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "அடுத்ததா",
+     "அடுத்தவார்",
+     "ரெடி அடுத்த வாரம்"
+    ],
+    "risk": null,
+    "reply": 18
+   },
+   {
+    "words": [
+     {
+      "text": "ready",
+      "reply": 18
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 18
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிட்லாமா",
+      "reply": 18
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 18
+   },
+   {
+    "words": [
+     {
+      "text": "நீங்க",
+      "reply": 19
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "நீங்க",
+     "நீங்க",
+     "இங்கே"
+    ],
+    "risk": null,
+    "reply": 19
+   },
+   {
+    "words": [
+     {
+      "text": "என்ன",
+      "reply": 19
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 19
+   },
+   {
+    "words": [
+     {
+      "text": "சந்தைங்களா",
+      "reply": 19
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 19
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 20
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 20
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 20
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 20
+   },
+   {
+    "words": [
+     {
+      "text": "சேரி",
+      "reply": 20
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 20
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணி",
+      "reply": 20
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 20
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணில",
+      "reply": 20
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பண்ணில",
+     "பண்ணில",
+     "பண்ணிடலாம்"
+    ],
+    "risk": null,
+    "reply": 20
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணில்லாம்",
+      "reply": 20
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 20
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணில்லாம்",
+      "reply": 20
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 20
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "பண்ணிடலாமா",
+      "reply": 21
+     },
+     {
+      "text": "அண்ணே",
+      "reply": 21
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "தண்ணிர்லாமா என்ன",
+     "பண்ணிர்லாமா நீ",
+     "பண்ணிடலாமா அண்ணே"
+    ],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "நமக்கு",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "இந்த",
+      "reply": 21
+     },
+     {
+      "text": "இது",
+      "reply": 21
+     },
+     {
+      "text": "இன்னும்",
+      "reply": 21
+     },
+     {
+      "text": "ஒரு",
+      "reply": 21
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "எந்த ஒரு",
+     "இந்த இத இன்னும்",
+     "இந்த இது இன்னும் ஒரு"
+    ],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "ரெண்டு",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "இன்னும்",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "ரெண்டு",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "மூணு",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "மாசம்",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "நமக்கு",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "எப்படி",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "இந்த",
+      "reply": 22
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "டீமோ",
+      "reply": 22
+     },
+     {
+      "text": "கொஞ்சம்",
+      "reply": 22
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "கீழ வாங்குற",
+     "தீபம் வந்தது",
+     "டீமோ கொஞ்சம்"
+    ],
+    "risk": null,
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "இது",
+      "reply": 22
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "ரொம்ப",
+      "reply": 23
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 23
+   },
+   {
+    "words": [
+     {
+      "text": "சிரமமா",
+      "reply": 23
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 23
+   },
+   {
+    "words": [
+     {
+      "text": "வேலைக்கு",
+      "reply": 23
+     },
+     {
+      "text": "போக",
+      "reply": 23
+     },
+     {
+      "text": "முடியல",
+      "reply": 23
+     },
+     {
+      "text": "ம்",
+      "reply": 24
+     },
+     {
+      "text": "ம்",
+      "reply": 25
+     },
+     {
+      "text": "பண்ணிடுவோம்",
+      "reply": 25
+     },
+     {
+      "text": "சரிங்க",
+      "reply": 26
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "வேலை கட்டிலாம் போமுல்ல ம் ம் but பன்னிரோ sharing ok okay cool பொங்கல்",
+     "வேலைக்கு வட்டிக்குலாம் போமுல்ல ம் ம் ப பண்ணிடுவோம் சேரிங்க பாருங்க",
+     "வேலைக்கு போக முடியல ம் ம் பண்ணிடுவோம் சரிங்க"
+    ],
+    "risk": "yes or no",
+    "reply": 23
+   }
+  ],
+  [
+   {
+    "words": [],
+    "votes": 1,
+    "options": [
+     "we'll get back to shit ஆ போட்டு photo",
+     "உங்களுக்கு doctor போட்டு ம்",
+     ""
+    ],
+    "risk": null,
+    "reply": 31
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 33
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 33
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 33
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 33
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 33
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 33
+   },
+   {
+    "words": [
+     {
+      "text": "சேரிங்க",
+      "reply": 34
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 34
+   },
+   {
+    "words": [
+     {
+      "text": "ம்",
+      "reply": 36
+     },
+     {
+      "text": "ம்",
+      "reply": 37
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "ம் ம்",
+     "ம் ம்",
+     ""
+    ],
+    "risk": null,
+    "reply": 36
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிட்லாம்",
+      "reply": 38
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 38
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிட்லாம்",
+      "reply": 38
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 38
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிட்லாம்",
+      "reply": 38
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 38
+   },
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 39
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 39
+   },
+   {
+    "words": [
+     {
+      "text": "சேரிம்மா",
+      "reply": 40
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 40
+   },
+   {
+    "words": [
+     {
+      "text": "சேரிம்மா",
+      "reply": 40
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 40
+   },
+   {
+    "words": [
+     {
+      "text": "sir",
+      "reply": 40
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 40
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "what ம் hello ஆமா ஆமா சொல்லுங்கம்மா ஆமா sir following me ம் நான் நேரத்தே சொல்லிட்டோமா நேத்து என்னப்பா இது பானஞ்சிரும் பதினஞ்சி இருவது நாளைக்கு முன்னாடி நான் சொல்லிட்டேன் record எல்லாம் குடுத்துருக்கறேன் insurance scan பண்ணேன்னா அவன் operation பண்ணிருக்குமா hello yeah",
+   "ஆமா நல்ல நான் ஒரு வாக்கர ready பண்ணிடுமா பெண்ட்டிங்க இல்லையாம்மா இந்தோ மாசனமா பெண்டிங்கு hello இது அடுத்தோ அடுத்தவரே அடுத்ததா ready பண்ணிட்லாமா நீங்க என்ன சந்தைங்களா ஆ ஆ சேரி பண்ணி பண்ணில பண்ணில்லாம் பண்ணில்லாம்",
+   "தண்ணிர்லாமா என்ன நமக்கு எந்த ஒரு ரெண்டு இன்னும் ரெண்டு மூணு மாசம் நமக்கு எப்படி இந்த கீழ வாங்குற இது ரொம்ப சிரமமா வேலை கட்டிலாம் போமுல்ல ம் ம் but பன்னிரோ sharing ok okay cool பொங்கல்",
+   "we'll get back to shit ஆ போட்டு photo ஆமா ஆமா ஆமா சேரிங்க ம் ம் பண்ணிட்லாம் பண்ணிட்லாம் பண்ணிட்லாம் hello சேரிம்மா சேரிம்மா sir"
+  ],
+  "kili long": [
+   "hello hello ஆமா ஆமா சொல்லுமா ஆமா sir ம் ம் நான் நேத்தே சொல்லிட்டேம்மா நேத்தே நான் இந்த ப இது பதினஞ்சி இரு பதினஞ்சி இருவது நாளைக்கு முன்னாடி நான் சொல்லிட்டேன் record எல்லாம் குடுத்துருக்குறேன் insurance scan பண்ணேன்னு அவன் ஆப்ரேஷன் பண்ணிருக்குமா hello",
+   "ஆமா இன்னும் ஒரு வாரத்துல ready பண்ணிருமா பெண்டிங்கே இல்லேம்மா இது மாசனமா பெண்டிங்கு hello இது அடுத்தவ அடுத்தவார் ready அடுத்தவார் ready பண்ணிடலாமா நீங்க என்ன சண்டைங்களா ஆ ஆ சரி பண்ணி பண்ணில பண்ணில பண்ணலாம்",
+   "பண்ணிர்லாமா நீ நமக்கு இந்த இத இன்னும் ரெண்டு இன்னும் ரெண்டு மூணு மாசம் நமக்கு எப்டி இந்த தீபம் வந்தது இது ரொம்ப சிரமமா வேலைக்கு வட்டிக்குலாம் போமுல்ல ம் ம் ப பண்ணிடுவோம் சேரிங்க பாருங்க",
+   "உங்களுக்கு doctor போட்டு ம் ஆமா ஆமா ஆமா சேரிங்க ம் ம் பண்ணிடலாம் பண்ணிடலாம் பண்ணிடலாம் hello சேரிம்மா சேரிம்மா sir"
+  ],
+  "sarvam long": [
+   "ஹலோ ஹலோ ஆமா ஆமா சொல்லும்மா ஆமா சார் நான் நேத்தே சொல்லிட்டேம்மா நேத்தே நான் இந்த பதினைஞ்சு இருப பதினைஞ்சு இருபது நாளைக்கு முன்னாடியே நான் சொல்லிட்டேன் ரெக்கார்ட் எல்லாம் கொடுத்திருக்கிறேன் இன்சூரன்ஸ் கிளைம் பண்ணனும்னா ஆபரேஷன் பண்ணிருக்கமா ஹலோ ஏ",
+   "ஆமாம் நான் இன்னும் ஒரு வாரத்தில் ரெடி பண்ணிடுவோம்மா பெண்டிங்கே இல்லையாம்மா இந்த ஒரு மாசம் தான்ம்மா பெண்டிங்கு ஹலோ இது அடுத்த அடுத்த வாரம் ரெடி அடுத்த வாரம் ரெடி பண்ணிடலாமா இங்கே என்ன சண்டைங்களா ஆ ஆ சரி பண்ணி பண்ணிடலாம் பண்ணிடலாம் பண்ணிடலாம்",
+   "பண்ணிடலாமா அண்ணே நமக்கு இந்த இது இன்னும் ஒரு ரெண்டு இன்னும் ரெண்டு மூணு மாசம் நமக்கு எப்படி இந்த டீமோ கொஞ்சம் இது ரொம்ப சிரமமா வேலைக்கு போக முடியல ம் ம் பண்ணிடுவோம் சரிங்க",
+   "ஆமா ஆமா ஆமா சரிங்க பண்ணிடலாம் பண்ணிடலாம் பண்ணிடலாம் ஹலோ சரிம்மா சரிம்மா சரி"
+  ]
+ }
+}

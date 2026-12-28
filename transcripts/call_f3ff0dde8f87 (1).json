@@ -1,0 +1,732 @@
+{
+ "call": "call_f3ff0dde8f87 (1)",
+ "folder": "bad calls",
+ "seconds": 166.5,
+ "agree": 76,
+ "lines": [
+  {
+   "time": 1.11,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 1.5999999999999999,
+   "who": "Bot",
+   "text": "வணக்கம். நான் Chola Finance-லிருந்து call பண்றேன். நான் Manimaran அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 7.93,
+   "who": "Customer",
+   "text": "ஆமா சொல்லுங்க"
+  },
+  {
+   "time": 10.200000000000001,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழமண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?"
+  },
+  {
+   "time": 15.35,
+   "who": "Customer",
+   "text": "ஆ ஆமாங்க வாங்கிருங்க"
+  },
+  {
+   "time": 18.959999999999997,
+   "who": "Bot",
+   "text": "Manimaran, உங்கள் loan-இல் 2 EMI இன்னும் pending-ஆக இருக்கு. December, April மாதத்துக்கு ஒவ்வொன்றும் ₹10,900. அதோட charges, check bounce ₹1,100, additional finance ₹1,200, அப்புறம் field visit ₹1,300. மொத்த overdue amount இப்போ ₹25,400. 2 EMI-யும் ஏன் இன்னும் pending-ஆக இருக்குன்னு கொஞ்சம் சொல்ல முடியுமா?"
+  },
+  {
+   "time": 40.66,
+   "who": "Customer",
+   "text": "all"
+  },
+  {
+   "time": 41.85,
+   "who": "Customer",
+   "text": "[இல்லங்க] கொஞ்சம் காசு இல்லங்க [நான்] அடுத்த மாசம் payment [பண்ணிடுவேன்]"
+  },
+  {
+   "time": 46.54,
+   "who": "Bot",
+   "text": "சரி புரியுது. ஆனா 1, உங்க loan-ல ஏற்கனவே 2 EMI pending-ஆ இருக்கு. இன்னும் delay ஆனா 2 installment மேலயும் additional charges ஏறிட்டே இருக்கும். உங்க CIBIL score-உம் பாதிக்கப்படும். Please கொஞ்சம் try பண்ணி இன்னைக்கோ நாளைக்கோ payment பண்ணிடுங்க முடியுமா?"
+  },
+  {
+   "time": 62.36,
+   "who": "Customer",
+   "text": "[ஆஹ்] இல்லங்க [இன்னைக்கோ நாளைக்கோ] payment பண்ண முடியாதுங்க நான் january [பத்தாம்தேதி பண்ணிடுறேங்க]"
+  },
+  {
+   "time": 68.92,
+   "who": "Bot",
+   "text": "Okay, நான் உங்க commitment-ஐ note பண்ணிக்கிறேன். ஆனா அடுத்த மாசம் வரைக்கும் wait பண்ண முடியாது. உங்க 2 EMI-யும் ஏற்கனவே pending-ஆ இருக்கு. அதனால please குறைஞ்சது ஒரு EMI-யாவது இப்பவே arrange பண்ண முடியுமா? இல்லன்னா ஒரு 2 நாள்ல பண்ண முடியுமா?"
+  },
+  {
+   "time": 81.5,
+   "who": "Customer",
+   "text": "[இல்லைங்க]"
+  },
+  {
+   "time": 83.35,
+   "who": "Customer",
+   "text": "இல்லங்க முடியாதுங்க காசு இல்லங்க [கிட்ட]"
+  },
+  {
+   "time": 87.84,
+   "who": "Bot",
+   "text": "புரியுது. இன்னும் additional charges ஏறாம இருக்க, please குறைஞ்சது ஒரு EMI-யாவது 1-2 நாளில் கட்டிடுங்க. 1-2 நாளில் முடியுமா?"
+  },
+  {
+   "time": 96.6,
+   "who": "Customer",
+   "text": "இல்லங்க முடியாதுங்க"
+  },
+  {
+   "time": 99.7,
+   "who": "Bot",
+   "text": "உங்களை பயமுறுத்த சொல்லலாம். ஆனா இந்த loan against property-ல 2 EMI pending-ஆ இருக்கு. Payment பண்ணலைன்னா SARFAESI Act படி legal proceedings apply ஆகும். அதனால குறைஞ்சது ஒரு EMI ஆவது, இல்லன்னா முழு dues-ஐயும் சீக்கிரம் clear பண்ணிடுங்க."
+  },
+  {
+   "time": 115.06,
+   "who": "Customer",
+   "text": "இல்லங்க இல்லங்கண்ணா january பத்தாந்தேதி கண்டிப்பா பண்ணிடுறேன் சொன்ன மாதிரி"
+  },
+  {
+   "time": 119.84,
+   "who": "Bot",
+   "text": "சரிங்க, ஒரு நிமிஷம். சரிங்க, நான் சொன்ன மாதிரி January 10th ரொம்ப தள்ளி இருக்கு. அதனால தயவு செஞ்சு இன்னைக்கோ இல்ல நாளைக்கோ குறைஞ்சது ஒரு EMI-யாவது கட்ட முடியுமா?"
+  },
+  {
+   "time": 130.46,
+   "who": "Customer",
+   "text": "இல்லங்க முடியாதுங்க"
+  },
+  {
+   "time": 133.46,
+   "who": "Bot",
+   "text": "1 மட்டும் மனசுல வச்சுக்கோங்க. 2 EMI pending-ஆ இருக்கிறதால உங்க CIBIL score பாதிக்கப்படுது. ஒரு தடவை family இல்லன்னா friends கிட்ட கொஞ்சம் help கேட்டு குறைஞ்சது 1 EMI-யாவது arrange பண்ணுங்க. எப்போக்குள்ள பண்ண முடியும்?"
+  },
+  {
+   "time": 149.02,
+   "who": "Customer",
+   "text": "இல்லங்க என்னால பண்ண முடியாதுங்க"
+  },
+  {
+   "time": 152.62,
+   "who": "Bot",
+   "text": "சரி, புரியுது அப்படின்னா, நான் எங்க branch team கிட்ட சொல்லிடுறேன். அவங்க உங்களை நேரடியா contact பண்ணி அடுத்து என்ன பண்ணலாம்னு பார்ப்பாங்க. ஒரு விஷயம் மட்டும் மனசுல வச்சுக்கோங்க. அதுவரைக்கும் charges ஏறிட்டே தான் இருக்கும். CIBIL impact-உம் அப்படியே இருக்கும். Thank you."
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 0
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்க",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமாங்க",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்கிருங்க",
+      "reply": 2
+     },
+     {
+      "text": "all",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 5
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "right இல்ல",
+     "இல்லங்க",
+     "இல்லைங்க"
+    ],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "கொஞ்சம்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "காசு",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 5
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "",
+     "நான்",
+     "நான்"
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "அடுத்த",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "மாசம்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "payment",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிடுவேன்",
+      "reply": 5
+     },
+     {
+      "text": "ஆஹ்",
+      "reply": 6
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பண்ணிடுவேன் ஆஹ்",
+     "பண்ணிருவேன் ஆஹ்",
+     "பண்ணிடுறேங்க"
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "இன்னைக்கோ",
+      "reply": 6
+     },
+     {
+      "text": "நாளைக்கோ",
+      "reply": 6
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "இன்னிக்கும் நாளைக்கு",
+     "இன்னிக்கோ நாளைக்கு",
+     "இன்னைக்கோ நாளைக்கோ"
+    ],
+    "risk": "day",
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "payment",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ண",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "முடியாதுங்க",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "",
+     "",
+     "வந்து"
+    ],
+    "risk": null,
+    "reply": null
+   },
+   {
+    "words": [
+     {
+      "text": "january",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "பத்தாம்தேதி",
+      "reply": 6
+     },
+     {
+      "text": "பண்ணிடுறேங்க",
+      "reply": 6
+     },
+     {
+      "text": "இல்லைங்க",
+      "reply": 8
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "பத்தாஞ்சிலே பண்ணிடுறேங்க ம் என்னங்க",
+     "பத்தாஞ்சதே பண்ணிருந்தேங்க இல்லங்க",
+     "பத்தாம்தேதி பண்ணிடுறேங்க இல்லைங்க"
+    ],
+    "risk": "number",
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "முடியாதுங்க",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "காசு",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "கிட்ட",
+      "reply": 9
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "கிட்ட",
+     "கிட்ட",
+     "என்கிட்ட"
+    ],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "முடியாதுங்க",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்கண்ணா",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "ஜனவரி",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "பத்தாந்தேதி",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "கண்டிப்பா",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிடுறேன்",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "",
+     "",
+     "நான்"
+    ],
+    "risk": null,
+    "reply": null
+   },
+   {
+    "words": [
+     {
+      "text": "சொன்ன",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "மாதிரி",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "முடியாதுங்க",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "என்னால",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ண",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "முடியாதுங்க",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "hello ஆமா சொல்லுங்க ஆ ஆமாங்க வாங்கிருங்க all right இல்ல கொஞ்சம் காசு இல்லங்க அடுத்த மாசம் payment பண்ணிடுவேன் ஆஹ் இல்லங்க இன்னிக்கும் நாளைக்கு payment பண்ண முடியாதுங்க நான் january பத்தாஞ்சிலே பண்ணிடுறேங்க ம் என்னங்க இல்லங்க முடியாதுங்க காசு இல்லங்க கிட்ட இல்லங்க முடியாதுங்க",
+   "இல்லங்க இல்லங்கண்ணா ஜனவரி பத்தாந்தேதி கண்டிப்பா பண்ணிடுறேன் சொன்ன மாதிரி இல்லங்க முடியாதுங்க இல்லங்க என்னால பண்ண முடியாதுங்க"
+  ],
+  "kili long": [
+   "hello ஆமா சொல்லுங்க ஆஹ் ஆமாங்க வாங்கிருங்க இல்லங்க கொஞ்சம் காசு இல்லங்க நான் அடுத்த மாசம் payment பண்ணிருவேன் ஆஹ் இல்லங்க இன்னிக்கோ நாளைக்கு payment பண்ண முடியாதுங்க நான் january பத்தாஞ்சதே பண்ணிருந்தேங்க இல்லங்க இல்லங்க முடியாதுங்க காசு இல்லங்க கிட்ட இல்லங்க முடியாதுங்க",
+   "இல்லங்க இல்லங்க நான் ஜனவரி பத்தாம் தேதி கண்டிப்பா பண்ணிறேன் சொன்ன மாதிரி இல்லங்க முடியாதுங்க இல்லங்க என்னால பண்ண முடியாதுங்க"
+  ],
+  "sarvam long": [
+   "ஹலோ ஆமாம் சொல்லுங்க ஆ ஆமாங்க வாங்கிருங்க இல்லைங்க கொஞ்சம் காசு இல்லைங்க நான் அடுத்த மாதம் பேமெண்ட் பண்ணிடுறேங்க இல்லைங்க இன்னைக்கோ நாளைக்கோ பேமெண்ட் பண்ண முடியாதுங்க நான் வந்து ஜனவரி பத்தாம்தேதி பண்ணிடுறேங்க இல்லைங்க இல்லைங்க முடியாதுங்க காசு இல்லைங்க என்கிட்ட இல்லைங்க முடியாதுங்க",
+   "இல்லைங்க இல்லைங்க நான் ஜனவரி பத்தாம் தேதி கண்டிப்பா பண்ணிடுறேங்க நான் சொன்ன மாதிரி இல்லைங்க முடியாதுங்க இல்லைங்க என்னால பண்ண முடியாதுங்க"
+  ]
+ }
+}

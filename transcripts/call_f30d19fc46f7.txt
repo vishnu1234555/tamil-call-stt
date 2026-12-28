@@ -1,0 +1,17 @@
+Call: call_f30d19fc46f7
+All texts agree on 84 of 100 words.
+[ ] = not sure, the texts differ here
+
+[0:00] Bot: வணக்கம். நான் Zola Finance-லிருந்து call பண்றேன். நான் Shaik அவர்களிடம் பேசுகிறேனா?
+[0:06] Customer: ஆமா சொல்லுங்க
+[0:08] Bot: சரி, நீங்க சோழ மண்டலம்ல ஒரு loan against property வாங்கி இருந்தீங்க தானே?
+[0:13] Customer: ஆமா [ஆமா]
+[0:15] Bot: Shayik, உங்கள் EMI ₹1,33,623 இன்னும் pending-ஆக இருக்கு. அதோட charges, check bounce ₹1,09,876, additional finance ₹84,494, அப்புறம் collection effort ₹34,000.
+[0:30] Customer: madam [நாளை] நாளைக்கு [பண்ணிறேன்] madam payment
+[0:34] Bot: Okay, அப்போ நீங்க நாளைக்கு அதாவது December 24-ஆம் தேதிக்குள்ள payment பண்ணிடுவீங்க, சரியா? உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். Online, UPI, cash இல்லைன்னா check. ஆனா நாளைக்குள்ள கண்டிப்பா payment பண்ணிடுங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? Family-ல யாரோடதாவது இல்லைன்னா உங்க office number மாதிரி?
+[0:40] Customer: ஆமா
+[0:54] Customer: இல்ல madam number இல்ல ஒரே number தான் இருக்குது
+[0:58] Bot: சரி, பரவாயில்லை. அப்போ நீங்க நாளைக்குள்ள கண்டிப்பா payment பண்ணிடுங்க. Thank you.
+
+Listen to these first (a number, a day or a yes/no differs):
+[0:30] day: நாளை | (nothing)

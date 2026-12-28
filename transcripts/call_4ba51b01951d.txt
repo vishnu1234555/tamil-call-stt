@@ -1,0 +1,23 @@
+Call: call_4ba51b01951d
+All texts agree on 74 of 100 words.
+[ ] = not sure, the texts differ here
+
+[0:00] Customer: hello
+[0:01] Bot: வணக்கம். நான் Chola Finance-லிருந்து call பண்றேன். நான் Manimaran அவர்களிடம் பேசுகிறேனா?
+[0:07] Customer: ஆமா சொல்லுங்க
+[0:09] Bot: சரி, நீங்க சோழ மண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?
+[0:14] Customer: ஆமாங்க [வாங்கிடுறேன்]
+[0:17] Bot: Manimaran, உங்கள் EMI ₹10,900 இன்னும் pending ஆகிருக்கு. அதோட charges, check bounce ₹1,100, additional finance ₹1,200, அப்புறம் collection effort ₹1,300. Payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?
+[0:33] Customer: இல்லைங்க காசு இல்லைங்க [அதான்] ஆகல
+[0:36] Bot: ஆமாம், புரியுது. எப்போக்குள்ள பண்ண முடியும்னு ஒரு date மட்டும் சொல்லுங்க. இன்னைக்கு இல்லன்னா நாளைக்கு arrange பண்ண முடியுமா?
+[0:43] Customer: இல்லங்க november முப்பதுதான் [தேதிக்குள்ள] பண்ணிடுறேங்க
+[0:47] Bot: பரவாயில்லை. 30-ஆம் தேதிக்குள்ளன்னு note பண்ணிக்கிறேன். இருந்தாலும் முடிஞ்சா additional charges-ஐ தவிர்க்க 1-2 நாள்லேயே payment பண்ணிருங்க. சரி, அப்போ நீங்க 30-ஆம் தேதிக்குள்ள payment பண்ணிருவீங்க, சரியா?
+[0:59] Customer: ஆமாங்க
+[1:01] Bot: உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். online, UPI, cash இல்லைன்னா check. ஆனா 30ஆம் தேதி இல்லைன்னா அதுக்கு முன்னாடியே கண்டிப்பா payment பண்ணிருங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? family-ல யாரோடதாவது இல்லைன்னா உங்க office number மாதிரி?
+[1:21] Customer: வேற வேற இல்லங்க வேற எந்த [number உம்] இல்லங்க
+[1:25] Bot: சரி, அப்போ நீங்க 30-ஆம் தேதிக்குள்ள payment பண்ணிடுவீங்க, சரியா? அதையே என் team-க்கு update பண்ணிடுறேன்.
+[1:32] Customer: ஓகேங்க
+[1:35] Bot: Okay, உங்க commitment-ஐ note பண்ணிட்டேன். 30ஆம் தேதிக்குள்ள payment பண்ணிடுவீங்க. அப்புறம் future-ல loan சம்பந்தமா ஏதாவது information வேணும்னா, Sola One app-ஐ use பண்ணிக்கலாம். Thank you. நல்ல நாளா இருக்கட்டும்.
+
+Listen to these first (a number, a day or a yes/no differs):
+[0:14] yes or no: வாங்கியிருன்னு | வாங்கி இருந்தேன் | வாங்கிடுறேன்

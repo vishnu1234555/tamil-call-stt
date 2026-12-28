@@ -1,0 +1,21 @@
+Call: call_fd7eca9cd28f
+All texts agree on 56 of 100 words.
+[ ] = not sure, the texts differ here
+
+[0:00] Bot: வணக்கம். நான் Chola Finance-லிருந்து call பண்றேன். நான் Ajesh அவர்களிடம் பேசுகிறேனா?
+[0:01] Customer: [hello]
+[0:06] Customer: ஆமா
+[0:08] Bot: சரி, நீங்க சோழமண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?
+[0:13] Customer: ஆமா
+[0:17] Bot: Ajesh, உங்க EMI ₹1,55,861 இன்னும் pending-ஆ இருக்கு. அதோட charges, check bounce ₹4,500, additional finance ₹1,665, அப்புறம் collection effort ₹4,440. Payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?
+[0:24] Customer: [monday clear ஆயிடும்]
+[0:37] Customer: madam [monday] clear ஆயிடும்
+[0:40] Bot: புரியுது. நீங்க திங்கட்கிழமைன்னு சொன்னீங்க. ஆனா அது ரொம்ப late ஆயிடும். Payment delay ஆனா additional charges ஏறிட்டே இருக்கும். உங்க CIBIL score-உம் பாதிக்கப்படும். Please கொஞ்சம் try பண்ணி இன்னைக்கோ நாளைக்கோ payment பண்ணிடுங்க. முடியுமா?
+[0:52] Customer: பாக்கறேன் madam முயற்சி [பாக்குறேன்]
+[0:56] Bot: சரி, உங்க commitment-ஐ note பண்ணிட்டேன். திங்கட்கிழமைக்குள்ள payment team-க்கும் inform பண்ணிடுறேன். உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். online, UPI, cash இல்லன்னா check. ஆனா திங்கட்கிழமை இல்லன்னா அதுக்கு முன்னாடியே கண்டிப்பா payment பண்ணிடுங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? family-ல யாரோடதாவது?
+[1:13] Customer: இல்ல [இல்ல]
+[1:15] Bot: Okay, பரவாயில்லை. அப்புறம் future-ல loan சம்பந்தமா ஏதாவது information வேணும்னா Soda One app-ஐ use பண்ணிக்கலாம். Thank you. நல்ல நாளா இருக்கட்டும்.
+
+Listen to these first (a number, a day or a yes/no differs):
+[0:24] day: மண்டை carrot-உம் | monday clear ஆயிடும் | monday clear ஆயிடும்
+[0:37] day: மண்டை | monday | monday

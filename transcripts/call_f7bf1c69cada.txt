@@ -1,0 +1,40 @@
+Call: call_f7bf1c69cada
+All texts agree on 67 of 100 words.
+[ ] = not sure, the texts differ here
+
+[0:00] Bot: வணக்கம். நான் Zola Finance-லிருந்து call பண்றேன். நான் Manimaran அவர்களிடம் பேசுகிறேனா?
+[0:06] Customer: ஆமா madam சொல்லுங்க
+[0:09] Bot: சரி, நீங்க சோழ மண்டலம்ல ஒரு loan against property வாங்கி இருந்தீங்க தானே?
+[0:13] Customer: ம்
+[0:15] Customer: ஆமா
+[0:18] Bot: Manimaran, உங்க loan-ல 2 EMI இன்னும் pending-ஆ இருக்கு. December, April மாதத்துக்கு ஒவ்வொன்னும் ₹10,900. அதோட charges, check bounce ₹1,100, additional finance ₹1,200, அப்புறம் field visit ₹1,300. மொத்தம் overdue amount இப்போ ₹25,400. 2 EMI-யும் ஏன் இன்னும் pending-ஆ இருக்குன்னு கொஞ்சம் சொல்ல முடியுமா?
+[0:40] Customer: இல்ல madam எனக்கு முன்னாடி கொஞ்சம் funds [issue ஆ] இருந்தது last month salary வரல ஸோ அதுவும் எனக்கு வந்து கொஞ்சம் [tight ஆ இருக்கு] madam அதனால payment பண்ண முடியல
+[0:50] Customer: நான் இந்த மாசம் [ஒரு EMI] பண்ணிறேன் madam payment ஒரு two three [days ல] பாத்துட்டு
+[0:55] Bot: ஆமாம், புரியுது. சம்பளம் வரலன்றதால இந்த மாசம் கொஞ்சம் கஷ்டமா இருக்கு. 2 EMI overdue-ஆ இருக்கறதால முழு amount-டே இன்னைக்கு இல்லன்னா நாளைக்கு arrange பண்ண முடியுமா?
+[1:07] Customer: இல்ல madam முழு amount பண்ண முடியாது [ஒரு EMI] நான் வந்து பண்றேன் madam [ஒரு ஆஹ்] twenty [sixth க்குள்ள] பண்றேன் payment [இந்த கிறிஸ்மஸ்] முடிச்சிட்டு
+[1:17] Bot: ஒரு EMI கட்ட ஒத்துக்கிட்டதுக்கு நன்றி. ஆனா, ஒன்னு கவனிங்க, இன்னும் ஒரு EMI pending-ஆவே இருக்கும். அதனால Section 138, Section 25 apply ஆகும். Legal proceedings initiate ஆகும். ரெண்டாவது EMI எப்போக்குள்ள கட்டுவீங்க?
+[1:33] Customer: [ஆ] madam ரெண்டாவது [EMI] நான் [வந்து ஆஹ்] march [month ல] கட்டுறேன் madam
+[1:40] Bot: சரி, March மாதம் எந்த தேதிக்குள்ள கட்டுவீங்க? ஒரு தேதி மட்டும் சொல்லுங்க, நான் என் team-க்கு update பண்ணிடுறேன்.
+[1:47] Customer: march month உங்களுக்கு [தெரில] madam எனக்கு ஆனா நான் வந்து march [month ல] ரெண்டு EMI சேர்த்து [கட்டிறேன்] madam
+[1:53] Customer: ஒரே [time ல] ஒரு [பத்தாம் தேதிக்குள்ள] கட்டிக்கிறேன்
+[1:57] Bot: Okay, March மாசம் எந்த தேதிக்குள்ள கட்டுவீங்க?
+[2:02] Customer: பத்தாம் தேதி [உள்ள கட்டிட்டேன்] madam
+[2:05] Bot: சரி, அப்ப நீங்க March 10-ஆம் தேதிக்குள்ள, அதாவது March 10 தேதிக்குள்ள 2-வது EMI-யும் கட்டிடுவீங்க, சரியா?
+[2:13] Customer: ஆமா madam ஆமா
+[2:15] Bot: சரிங்க, ஒரு நிமிஷம். புரிஞ்சுது. நீங்க சொன்னபடி March 10 தேதிக்குள்ள 2-வது EMI-யும் கட்டிடுவீங்க. இப்போ முதல் EMI-க்கு, அதாவது இன்னைக்கு இல்லன்னா நாளைக்குள்ள எந்த mode-ல payment பண்ணுவீங்க? online, UPI, cash இல்லன்னா check. உங்களுக்கு எது வசதி?
+[2:32] Customer: [online ல] கட்டிறேன் madam எனக்கு link [அனுப்பிச்சு விடுங்களா WhatsApp-இல்]
+[2:38] Bot: சரி, உங்க privacy-க்காக நான் இதை உங்க registered number-ல மட்டும்தான் அனுப்ப முடியும். நீங்க அதை அவங்களுக்கு forward பண்ணி அவங்க மூலமா pay பண்ணிக்கலாம்.
+[2:49] Customer: [ஆமாம்] madam இது இந்த number [நீங்கள் அனுப்பிச்சு விடுங்க] madam இந்த whatsapp [க்கு அனுப்பிடுங்க]
+[3:00] Customer: hello
+[3:02] Bot: Okay, இதே number-ல தான் உங்க WhatsApp இருக்கா?
+[3:07] Customer: ஆமா madam இது number [தான்] whatsapp [இருக்கு]
+[3:11] Bot: சரி, எங்க team உங்களுக்கு WhatsApp-ல payment link அனுப்புவாங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? family-ல யாரோடதாவது? இல்லன்னா உங்க office number மாதிரி?
+[3:22] Customer: இல்ல madam இல்ல
+[3:25] Bot: ஆமாங்க, ஒரு second. புரிஞ்சுது, பரவாயில்லை. உங்க commitment-ஐ note பண்ணிட்டேன். ஒரு EMI இப்ப, 2-வது EMI March 10 தேதிக்குள்ள. அப்புறம் future-ல loan சம்பந்தமா ஏதாவது information வேணும்னா, Soda One app-ஐ use பண்ணிக்கலாம். Thank you, நல்ல நாளா இருக்கட்டும்.
+[3:25] Customer: ம்
+
+Listen to these first (a number, a day or a yes/no differs):
+[1:53] number: பத்தாம் தேதி கூட | பத்தாந்தேதிக்குள்ள | பத்தாம் தேதிக்குள்ள
+[2:02] yes or no: உள்ள கட்டிட்டேன் | உள்ளே கட்டிறேன்
+[2:32] yes or no: அமிச்சு விடுங்கல whatsapp ல ஆ | அனுப்பிச்சுடுங்கல whatsapp ல ஆஹ் | அனுப்பிச்சு விடுங்களா WhatsApp-இல் ஆமாம்
+[2:49] day: க்கே இன்னைக்கு அனுப்பிடுங்க | க்கே இன்னைக்கு அமிச்சு விடுங்க | நீங்கள் அனுப்பிச்சு விடுங்க

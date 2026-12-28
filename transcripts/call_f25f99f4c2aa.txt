@@ -1,0 +1,27 @@
+Call: call_f25f99f4c2aa
+All texts agree on 57 of 100 words.
+[ ] = not sure, the texts differ here
+
+[0:00] Bot: வணக்கம். நான் Chola Finance-லிருந்து call பண்றேன். நான் Dhoni அவர்களிடம் பேசுகிறேனா?
+[0:08] Customer: hello
+[0:10] Bot: சரி, நீங்க சோழமண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?
+[0:11] Customer: ஆ
+[0:15] Customer: ஆமா ஆமா [ஆமா madam] சொல்லுங்க
+[0:19] Bot: Antony, உங்கள் EMI ₹10,065 இன்னும் pending-ஆக இருக்கு. அதோட charges, check bounce ₹13,945, additional finance ₹288, அப்புறம் collection effort ₹3,188. Payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?
+[0:24] Customer: ஆ
+[0:36] Customer: இல்ல [தான்] இப்ப இந்த [வாரத்துல குடிக்கேன் குடிக்கேன் சொல்லுங்க] இன்னைக்கி இன்னைக்கு [சாயந்திரம் அஞ்சு] ஆறு மணிக்கு இன்னைக்கு தான் எனக்கு [payment] கெடைக்கும் [சரியா madam]
+[0:46] Customer: hello
+[0:46] Bot: சரி, அப்ப இன்னைக்கு அதாவது December 19th தேதி Saturday சாயங்காலம் நீங்க payment பண்ணிடுவீங்க, சரியா? உங்களுக்கு வசதியான
+[0:50] Customer: [இன்னைக்கு]
+[0:52] Customer: ஆறு ஆறு மணிக்கெல்லாம் ஆறு [மணிக்கு எல்லாம்] நாங்க போயிரும் அவங்க [நேத்தி] வந்தாங்க [குடுத்துறேன் ஏன்னா]
+[0:58] Bot: உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். Online, UPI, cash இல்லன்னா check. ஆனா இன்னைக்கே கண்டிப்பா payment பண்ணிடுங்க. Okay. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? Family-ல யாரோடதாவது இல்லன்னா உங்க office number மாதிரி?
+[1:02] Customer: [சரியா]
+[1:05] Customer: [ஆ] சேரி சேரி
+[1:07] Customer: [பண்ணிருங்க] பண்ணிருங்க madam ok [madam]
+[1:11] Customer: [ஆ]
+[1:14] Customer: ஆஹ் [ஆ கொடுக்கலாம்] குடுக்கலாம் சரி வைங்க அந்த மேல
+
+Listen to these first (a number, a day or a yes/no differs):
+[0:50] day: innate | இன்னைக்கி கு இன்னை | இன்னைக்கு
+[0:52] day: நேத்தி | நேத்து
+[0:52] yes or no: குடுத்துடுறோம் ஏனா சரியா ஆ சேரி yeah | குடுத்துடுறேன்னா சரியா ஆ சேரி | குடுத்துறேன் ஏன்னா சரியா ஆ

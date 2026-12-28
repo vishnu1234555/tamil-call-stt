@@ -1,0 +1,54 @@
+Call: call_3023e64b581d
+All texts agree on 66 of 100 words.
+[ ] = not sure, the texts differ here
+
+[0:00] Bot: வணக்கம், நான் Chola Finance-லிருந்து call பண்றேன். நான் Raja அவர்களிடம் பேசுகிறேனா?
+[0:00] Customer: [ஆமாங்க]
+[0:01] Customer: hello
+[0:04] Customer: ஆ [ஆ]
+[0:06] Customer: ஆ சொல்லுங்க [madam]
+[0:08] Bot: சரி, நீங்க சோழமண்.
+[0:08] Customer: ஆ சொல்லுங்க madam
+[0:11] Bot: நீங்க சோழமண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?
+[0:16] Customer: ஆமா
+[0:18] Bot: Raja, உங்க EMI ₹41,927 இன்னும் pending-ஆ இருக்கு. அதோட charges.
+[0:19] Customer: [ஆ]
+[0:22] Customer: ம்
+[0:24] Customer: ஆமா
+[0:26] Bot: ராஜா, உங்க
+[0:27] Customer: ஆ இருக்கேன் இருக்கு madam
+[0:30] Bot: Okay, payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?
+[0:34] Customer: நான் [போன மாசம் அக்டோபரில் four close] letter குடுத்துட்டேன் madam பிராஜ்லேருந்து எந்த response [இல்லாமல்] இருக்காங்க check ready பண்ணி வச்சிருக்கேன் [கட்டறதுக்கு இன்னும்] இது [accept] பண்ணிக்க மாட்றாங்க
+[0:43] Bot: I'm sorry, I didn't catch.
+[0:46] Bot: I'm sorry, I didn't catch.
+[0:46] Customer: [நயவலி] பிரான்ஸ்
+[0:48] Bot: I'm sorry, I didn't catch that. Could you please repeat what you said?
+[1:00] Bot: Are you still there?
+[1:02] Customer: hello
+[1:04] Bot: Sorry, I couldn't hear you clearly. Am I speaking with Raja? You can answer in your own language.
+[1:08] Customer: ஆ
+[1:10] Customer: தமிழ் [தமிழ்] madam
+[1:13] Bot: Okay, am I speaking with Raja? You can answer in your own language.
+[1:17] Customer: [ஆ சரிங்க]
+[1:20] Bot: Sorry, your voice broke up for a moment. Could you repeat, please?
+[1:31] Bot: Hello, are you still there?
+[1:33] Customer: hello
+[1:34] Customer: hello
+[1:35] Bot: I'm sorry, I couldn't hear you clearly. Am I speaking with Raja? You can answer in your own language.
+[1:36] Customer: ம்
+[1:41] Customer: தமிழ் தமிழ் madam
+[1:44] Bot: சரி, தமிழ்ல பேசுறேன். Payment ஏன் இன்னும் பண்ண முடியலன்னு சொல்றீங்களா?
+[1:47] Customer: [சரி]
+[1:50] Customer: அதான் madam போன மாசம் [four க்ளோசிங்] letter குடுத்துட்டேன் madam
+[1:53] Customer: செக்கு ready பண்ணிருக்கேன் செக்கு [ரிசீவ்] பண்ண மாட்றாங்க
+[1:55] Bot: Okay, payment ஆயிடுச்சுன்னா ரொம்ப நல்லது. நீங்க எப்படி pay பண்ணீங்க? Google Pay, PhonePe மாதிரி UPI-லயா? Net Banking-ஆ? Bank Transfer-ஆ? Card-லயா? Cash-ஆ?
+[2:02] Customer: ஆமா ஆமா [ஆமாம் இபிஐ இபிஐ]
+[2:03] Customer: [இபிஐ இபிஐ இபிஐ]
+[2:07] Bot: நீங்கள் எப்படி pay பண்ணீங்க? Google Pay, PhonePe மாதிரி UPI-லயா, net banking-ஆ, bank transfer-ஆ, card-லயா, cash-ஆ, check-ஆ, இல்லைன்னா branch-லயா?
+[2:10] Customer: [இபிஐ இபிஇ]
+[2:18] Customer: madam
+[2:21] Bot: system-ல update ஆகலைன்னா அந்த சிரமத்துக்கு மன்னிக்கணும். இனிமேல் உங்க payment history-யும் details-உம் SORA One app-லயே பார்த்துக்கலாம். Thank you.
+
+Listen to these first (a number, a day or a yes/no differs):
+[0:34] number: போனமா சத்தவளே போர் class | போனமா சத்தவுலே போர்க்லாஸ் | போன மாசம் அக்டோபரில் four close
+[1:50] number: four plus | fourth வாசல் | four க்ளோசிங்

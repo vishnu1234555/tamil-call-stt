@@ -1,0 +1,823 @@
+{
+ "call": "call_64eb12ace452",
+ "folder": "bad calls",
+ "seconds": 105.8,
+ "agree": 83,
+ "lines": [
+  {
+   "time": 0.42000000000000004,
+   "who": "Bot",
+   "text": "வணக்கம். நான் சோழா Finance-லிருந்து call பண்றேன். நான் ரங்கநாதன் அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 1.98,
+   "who": "Customer",
+   "text": "வணக்கம்"
+  },
+  {
+   "time": 4.63,
+   "who": "Customer",
+   "text": "சொல்லுங்க"
+  },
+  {
+   "time": 6.81,
+   "who": "Customer",
+   "text": "[பேசுறீங்க]"
+  },
+  {
+   "time": 8.940000000000001,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழ மண்டலத்துல ஒரு loan against property வாங்கி இருந்தீங்க தானே?"
+  },
+  {
+   "time": 9.4,
+   "who": "Customer",
+   "text": "ஆமாங்க சொல்லுங்க"
+  },
+  {
+   "time": 14.14,
+   "who": "Customer",
+   "text": "ஆ இல்லையா"
+  },
+  {
+   "time": 17.05,
+   "who": "Customer",
+   "text": "[இல்லையே]"
+  },
+  {
+   "time": 17.099999999999998,
+   "who": "Bot",
+   "text": "ரங்க."
+  },
+  {
+   "time": 18.86,
+   "who": "Bot",
+   "text": "Okay, payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?"
+  },
+  {
+   "time": 23.45,
+   "who": "Customer",
+   "text": "வாங்கலையே"
+  },
+  {
+   "time": 26.49,
+   "who": "Customer",
+   "text": "வாங்கிலையே வாங்கலையே வாங்கலையே"
+  },
+  {
+   "time": 29.9,
+   "who": "Bot",
+   "text": "மன்னிக்கணும், சரியா கேட்கல. கொஞ்சம் மறுபடி சொல்றீங்களா?"
+  },
+  {
+   "time": 34.39,
+   "who": "Customer",
+   "text": "loan வாங்கிலியே"
+  },
+  {
+   "time": 37.16,
+   "who": "Bot",
+   "text": "Payment ஏன் இன்னும் பண்ண முடியலைன்னு சொல்றீங்களா?"
+  },
+  {
+   "time": 42.49,
+   "who": "Customer",
+   "text": "வாங்கலிங்க வாங்காத எப்படிங்க கட்றது ஏங்க madam வாங்காத எப்பிடிங்க கட்றது"
+  },
+  {
+   "time": 48.28,
+   "who": "Bot",
+   "text": "Sorry, voice கொஞ்சம் cut ஆயிடுச்சு. இன்னொரு தடவை சொல்ல முடியுமா?"
+  },
+  {
+   "time": 50.71,
+   "who": "Customer",
+   "text": "ஆ"
+  },
+  {
+   "time": 54.44,
+   "who": "Bot",
+   "text": "சரி, இப்ப சொல்லுங்க. Payment."
+  },
+  {
+   "time": 55.86,
+   "who": "Customer",
+   "text": "loan வாங்காம எப்படி payment கட்றது"
+  },
+  {
+   "time": 60.98,
+   "who": "Customer",
+   "text": "அதான் [சொல்றேன்]"
+  },
+  {
+   "time": 63.22,
+   "who": "Bot",
+   "text": "மன்னிக்கணும். எங்க records படி இந்த loan உங்க பேர்ல தான் registered ஆகிருக்கு. ஏதாவது confusion இருந்தா நான் team-ஐ இதை recheck பண்ண சொல்றேன்."
+  },
+  {
+   "time": 65.34,
+   "who": "Customer",
+   "text": "வாங்கல"
+  },
+  {
+   "time": 69.88,
+   "who": "Customer",
+   "text": "ஆயிருக்குது"
+  },
+  {
+   "time": 73.08,
+   "who": "Customer",
+   "text": "[register] ஆயிருக்குதுங்க ஆனா [payment உ] கைக்கு வரலைங்க"
+  },
+  {
+   "time": 78.9,
+   "who": "Customer",
+   "text": "payment check தரவே இல்ல"
+  },
+  {
+   "time": 83.24000000000001,
+   "who": "Bot",
+   "text": "சரி, ஏதோ confusion இருக்குன்னு நினைக்கிறேன். நான் team-ஐ இதை மறுபடி verify பண்ண சொல்றேன். சிரமத்துக்கு மன்னிக்கணும். இப்போதைக்கு என்கிட்ட இருக்கிற information இதுதான்."
+  },
+  {
+   "time": 86.68,
+   "who": "Customer",
+   "text": "ஆ"
+  },
+  {
+   "time": 95.80000000000001,
+   "who": "Bot",
+   "text": "Okay."
+  },
+  {
+   "time": 96.5,
+   "who": "Customer",
+   "text": "verification பானா [சொல்லுங்கள்]"
+  },
+  {
+   "time": 98.66000000000001,
+   "who": "Bot",
+   "text": "Okay, நான் இதை என் team-க்கு forward பண்றேன். நீங்களும் ஒரு தடவை customer support-ல confirm பண்ணிக்கோங்க. Thank you."
+  },
+  {
+   "time": 102.9,
+   "who": "Customer",
+   "text": "ஆ பண்ணுங்க"
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "வணக்கம்",
+      "reply": 0
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்க",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "பேசுறீங்க",
+      "reply": 2
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பேசுறீங்க",
+     "பேசுறீங்க",
+     "பேசலைங்க"
+    ],
+    "risk": "yes or no",
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமாங்க",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்க",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லையா",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லையே",
+      "reply": 5
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "இல்லையா ம்",
+     "இல்லையே",
+     "இல்லையா"
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்கலையே",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்கிலையே",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்கலையே",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்கலையே",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "லோன்",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்கிலியே",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்கலிங்க",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்காத",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "எப்படிங்க",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "கட்றது",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "ஏங்க",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்காத",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "எப்பிடிங்க",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "கட்றது",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   }
+  ],
+  [
+   {
+    "words": [],
+    "votes": 1,
+    "options": [
+     "ம்",
+     "ஆ",
+     ""
+    ],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "loan",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்காம",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "எப்படி",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "payment",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "கட்றது",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "அதான்",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்றேன்",
+      "reply": 14
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "சொல்றேன்",
+     "சொல்றேன்",
+     "சொல்கிறேன்"
+    ],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்கல",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "ஆயிருக்குது",
+      "reply": 16
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 16
+   },
+   {
+    "words": [
+     {
+      "text": "register",
+      "reply": 17
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "register",
+     "registration",
+     "ரிஜிஸ்டர்"
+    ],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "ஆயிருக்குதுங்க",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "ஆனா",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "payment",
+      "reply": 17
+     },
+     {
+      "text": "உ",
+      "reply": 17
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "payment உ",
+     "payment உ",
+     "பேமெண்ட்"
+    ],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "கைக்கு",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "வரலைங்க",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "payment",
+      "reply": 18
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 18
+   },
+   {
+    "words": [
+     {
+      "text": "check",
+      "reply": 18
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 18
+   },
+   {
+    "words": [
+     {
+      "text": "தரவே",
+      "reply": 18
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 18
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 18
+     },
+     {
+      "text": "ஆ",
+      "reply": 19
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 18
+   },
+   {
+    "words": [],
+    "votes": 1,
+    "options": [
+     "ஆ ஆ",
+     "ஆ",
+     ""
+    ],
+    "risk": null,
+    "reply": 20
+   },
+   {
+    "words": [
+     {
+      "text": "verification",
+      "reply": 22
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "பானா",
+      "reply": 22
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்கள்",
+      "reply": 22
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "சொல்லுங்க ம்",
+     "சொல்லுங்க ஆ",
+     "சொல்லுங்கள்"
+    ],
+    "risk": null,
+    "reply": 22
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 24
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 24
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணுங்க",
+      "reply": 24
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 24
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "வணக்கம் சொல்லுங்க பேசுறீங்க ஆமாங்க சொல்லுங்க ஆ இல்லையா இல்லையா ம் வாங்கலையே வாங்கிலையே வாங்கலையே வாங்கலையே லோன் வாங்கிலியே வாங்கலிங்க வாங்காத எப்படிங்க கட்றது ஏங்க madam வாங்காத எப்பிடிங்க கட்றது ஆ",
+   "ம் loan வாங்காம எப்படி payment கட்றது அதான் சொல்றேன் வாங்கல ஆயிருக்குது register ஆயிருக்குதுங்க ஆனா payment உ கைக்கு வரலைங்க payment check தரவே இல்ல ஆ ஆ ஆ verification பானா சொல்லுங்க ம்",
+   "ஆ பண்ணுங்க"
+  ],
+  "kili long": [
+   "வணக்கம் சொல்லுங்க பேசுறீங்க ஆமாங்க சொல்லுங்க ஆஹ் இல்லையே இல்லையே வாங்கலையே வாங்கிலையே வாங்கிலையே வாங்கிலையே loan வாங்கிலையே வாங்கிலீங்க வாங்கத எப்படிங்க கட்றது ஏங்க madam வாங்காத எப்படிங்க கட்றது ஆஹ்",
+   "ஆ loan வாங்காம எப்படி payment உ கட்றது அதான் சொல்றேன் வாங்கல ஆயிருக்குது registration ஆயிருக்குதுங்க ஆனா payment உ கைக்கு வரலிங்க payment உ check தரவே இல்ல ஆ verification பண்ண சொல்லுங்க ஆ",
+   "ஆ பண்ணுங்க"
+  ],
+  "sarvam long": [
+   "வணக்கம் சொல்லுங்க பேசலைங்க ஆமாங்க சொல்லுங்க ஆ இல்லையா இல்லையா வாங்கலியே வாங்கலியே வாங்கலியே வாங்கலியே லோன் வாங்கலியே வாங்கலிங்க வாங்காத எப்படிங்க கட்டுறது ஏங்க மேடம் வாங்காத எப்படிங்க கட்டுறது ஆ",
+   "லோன் வாங்காமல் எப்படி பேமெண்ட் கட்டுறது அதான் சொல்கிறேன் வாங்கலை ஆயிருக்குது ரிஜிஸ்டர் ஆயிருக்குதுங்க ஆனால் பேமெண்ட் கைக்கு வரலைங்க பேமெண்ட் செக்கு தரவே இல்லை வெரிஃபிகேஷன் பண்ண சொல்லுங்கள்",
+   "ஆ பண்ணுங்க"
+  ]
+ }
+}

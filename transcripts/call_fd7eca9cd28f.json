@@ -1,0 +1,284 @@
+{
+ "call": "call_fd7eca9cd28f",
+ "folder": "bad calls",
+ "seconds": 84.0,
+ "agree": 56,
+ "lines": [
+  {
+   "time": 0.4,
+   "who": "Bot",
+   "text": "வணக்கம். நான் Chola Finance-லிருந்து call பண்றேன். நான் Ajesh அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 1.37,
+   "who": "Customer",
+   "text": "[hello]"
+  },
+  {
+   "time": 6.87,
+   "who": "Customer",
+   "text": "ஆமா"
+  },
+  {
+   "time": 8.72,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழமண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?"
+  },
+  {
+   "time": 13.78,
+   "who": "Customer",
+   "text": "ஆமா"
+  },
+  {
+   "time": 17.7,
+   "who": "Bot",
+   "text": "Ajesh, உங்க EMI ₹1,55,861 இன்னும் pending-ஆ இருக்கு. அதோட charges, check bounce ₹4,500, additional finance ₹1,665, அப்புறம் collection effort ₹4,440. Payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?"
+  },
+  {
+   "time": 24.34,
+   "who": "Customer",
+   "text": "[monday clear ஆயிடும்]"
+  },
+  {
+   "time": 37.05,
+   "who": "Customer",
+   "text": "madam [monday] clear ஆயிடும்"
+  },
+  {
+   "time": 40.08,
+   "who": "Bot",
+   "text": "புரியுது. நீங்க திங்கட்கிழமைன்னு சொன்னீங்க. ஆனா அது ரொம்ப late ஆயிடும். Payment delay ஆனா additional charges ஏறிட்டே இருக்கும். உங்க CIBIL score-உம் பாதிக்கப்படும். Please கொஞ்சம் try பண்ணி இன்னைக்கோ நாளைக்கோ payment பண்ணிடுங்க. முடியுமா?"
+  },
+  {
+   "time": 52.73,
+   "who": "Customer",
+   "text": "பாக்கறேன் madam முயற்சி [பாக்குறேன்]"
+  },
+  {
+   "time": 56.04,
+   "who": "Bot",
+   "text": "சரி, உங்க commitment-ஐ note பண்ணிட்டேன். திங்கட்கிழமைக்குள்ள payment team-க்கும் inform பண்ணிடுறேன். உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். online, UPI, cash இல்லன்னா check. ஆனா திங்கட்கிழமை இல்லன்னா அதுக்கு முன்னாடியே கண்டிப்பா payment பண்ணிடுங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? family-ல யாரோடதாவது?"
+  },
+  {
+   "time": 73.3,
+   "who": "Customer",
+   "text": "இல்ல [இல்ல]"
+  },
+  {
+   "time": 75.7,
+   "who": "Bot",
+   "text": "Okay, பரவாயில்லை. அப்புறம் future-ல loan சம்பந்தமா ஏதாவது information வேணும்னா Soda One app-ஐ use பண்ணிக்கலாம். Thank you. நல்ல நாளா இருக்கட்டும்."
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 0
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "nope",
+     "hello",
+     "ஹலோ"
+    ],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "monday",
+      "reply": 3
+     },
+     {
+      "text": "clear",
+      "reply": 3
+     },
+     {
+      "text": "ஆயிடும்",
+      "reply": 3
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "மண்டை கேரடும்",
+     "monday clear ஆயிடும்",
+     "மண்டே கிளியர் ஆயிடும்"
+    ],
+    "risk": "day",
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "monday",
+      "reply": 4
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "மண்டை",
+     "monday",
+     "மண்டே"
+    ],
+    "risk": "day",
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "clear",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "ஆயிடும்",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "பாக்கறேன்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "முயற்சி",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "பாக்குறேன்",
+      "reply": 5
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பாக்குறேன்",
+     "பாக்குறேன்",
+     "பண்றேன்"
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 6
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "இல்ல",
+     "இல்ல",
+     "மேடம்"
+    ],
+    "risk": null,
+    "reply": 6
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "nope ஆமா ஆமா மண்டை கேரடும் madam மண்டை clear ஆயிடும் பாக்கறேன் madam முயற்சி பாக்குறேன் இல்ல இல்ல"
+  ],
+  "kili long": [
+   "hello ஆமா ஆமா monday clear ஆயிடும் madam monday clear ஆயிடும் பாக்குறேன் madam முயற்சி பாக்குறேன் இல்ல இல்ல"
+  ],
+  "sarvam long": [
+   "ஹலோ ஆமா ஆமா மண்டே கிளியர் ஆயிடும் மேடம் மண்டே கிளியர் ஆயிடும் பாக்குறேன் மேடம் முயற்சி பண்றேன் இல்ல மேடம்"
+  ]
+ }
+}

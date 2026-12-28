@@ -1,0 +1,556 @@
+{
+ "call": "call_d50ba2617ac4",
+ "folder": "good calls",
+ "seconds": 177.4,
+ "agree": 81,
+ "lines": [
+  {
+   "time": 0.38,
+   "who": "Bot",
+   "text": "வணக்கம். நான் Sola Finance-லிருந்து call பண்றேன். நான் Manimaran அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 6.71,
+   "who": "Customer",
+   "text": "ஆமாங்க சொல்லுங்க"
+  },
+  {
+   "time": 9.38,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழ மண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?"
+  },
+  {
+   "time": 14.46,
+   "who": "Customer",
+   "text": "ஆமாங்க [வாங்கியிருந்தேன்]"
+  },
+  {
+   "time": 18.2,
+   "who": "Bot",
+   "text": "Manimaran, உங்க EMI ₹10,900 இன்னும் pending-ஆ இருக்கு. அதோட charges, check bounce ₹1,100, additional finance ₹1,200, அப்புறம் collection effort ₹1,300. Payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?"
+  },
+  {
+   "time": 33.75,
+   "who": "Customer",
+   "text": "இல்லைங்க கொஞ்சம் காசு இல்லங்க [அதனாலதாங்க அதுல]"
+  },
+  {
+   "time": 37.48,
+   "who": "Bot",
+   "text": "ஆமாம், புரியுது. எப்போக்குள்ள payment arrange பண்ண முடியும்? இன்னைக்கு இல்லன்னா நாளைக்கு பண்ணா ரொம்ப நல்லது. ஏன்னா charges தினமும் ஏறிட்டே இருக்கு."
+  },
+  {
+   "time": 46.62,
+   "who": "Customer",
+   "text": "நான் december முப்பதுதான் தேதி அடுத்த மாசம் பே பண்ணிடலங்க அடுத்த மாசம் முப்பதுதான் தேதி"
+  },
+  {
+   "time": 52.88,
+   "who": "Bot",
+   "text": "புரியுது. நீங்க December 30-ஆம் தேதின்னு சொன்னீங்க. ஆனா அது ரொம்ப late ஆயிடும். Payment delay ஆனா additional charges ஏறிட்டே இருக்கும். உங்க CIBIL score-உம் பாதிக்கப்படும். எவ்வளோ சீக்கிரம் arrange பண்ண முடியும்?"
+  },
+  {
+   "time": 70.58,
+   "who": "Customer",
+   "text": "இல்லங்க நான் அடுத்த மாசம் [தாங்க] pay பண்ணுவேன்"
+  },
+  {
+   "time": 72.00000000000001,
+   "who": "Bot",
+   "text": "சரிங்க, ஒரு நிமிஷம். புரியுது, நீங்க December 30-ஆம் தேதின்னு சொன்னீங்க, ஆனா அது ரொம்ப late ஆயிடும். பாருங்க, EMI 5-ஆம் தேதி due ஆச்சு. இப்போ 19 நாள் ஆயிடுச்சு. உங்க account-க்கு additional finance charge ₹1200 ஏற்கனவே apply ஆயிடுச்சு. outstanding amount மேல ஒரு நாளைக்கு 0.3% -ல அது தினமும் ஏறிட்டே இருக்கு. அதனால முடிஞ்சா உடனே பணம் கட்டிடுங்க."
+  },
+  {
+   "time": 96.41,
+   "who": "Customer",
+   "text": "[இல்லங்க]"
+  },
+  {
+   "time": 100.76,
+   "who": "Bot",
+   "text": "புரியுது. நீங்க December 30-ஆம் தேதி-ன்னு சொன்னீங்க. ஆனா அது ரொம்ப late ஆயிடும். உங்களை பயமுறுத்த சொல்லல. ஆனா நீங்க தெரிஞ்சுக்கணும். இவ்வளோ நாள் payment pending-ஆ இருந்தா உங்க CIBIL score பாதிக்கப்படலாம். உங்க repayment track record-உம் கெட்டுப் போகலாம். அதனால future-ல எந்த loan வாங்குறதும் கஷ்டமாதுலாம். அதனால முடிஞ்ச அளவு சீக்கிரம் clear பண்ண try பண்ணுங்க."
+  },
+  {
+   "time": 121.24,
+   "who": "Customer",
+   "text": "இல்லங்க"
+  },
+  {
+   "time": 124.24000000000001,
+   "who": "Bot",
+   "text": "சரி, உங்க commitment-ஐ note பண்ணிட்டேன். December 30ஆம் தேதிக்குள்ள payment, team-க்கும் inform பண்ணிடுறேன். உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். Online, UPI, cash இல்லன்னா check. ஆனா December 30ஆம் தேதி இல்லன்னா, அதுக்கு முன்னாடியே கண்டிப்பா payment பண்ணிடுங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? Family-ல யாரோடதாவது இல்லன்னா உங்க office number மாதிரி?"
+  },
+  {
+   "time": 151.22,
+   "who": "Customer",
+   "text": "இதுல எதுவும் இல்லண்ணா"
+  },
+  {
+   "time": 154.26000000000002,
+   "who": "Bot",
+   "text": "Okay, புரியுது. அப்படின்னா நான் எங்க branch team கிட்ட சொல்லிடுறேன். அவங்க உங்களை நேரடியா contact பண்ணி அடுத்து என்ன பண்ணலாம்னு பார்ப்பாங்க. ஒரு விஷயம் மட்டும் மனசுல வச்சுக்கோங்க. அதுவரைக்கும் charges ஏறிட்டே தான் இருக்கும். CIBIL impact-உம் அப்படியே இருக்கும்."
+  },
+  {
+   "time": 175.14000000000001,
+   "who": "Bot",
+   "text": "நன்றி, உங்க நாள் நல்லா இருக்கட்டும்."
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "ஆமாங்க",
+      "reply": 0
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்க",
+      "reply": 0
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமாங்க",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்கியிருந்தேன்",
+      "reply": 1
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "வாங்கிடுங்க",
+     "வாங்கி இருந்தேன்",
+     "வாங்கியிருந்தேன்"
+    ],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லைங்க",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "கொஞ்சம்",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "காசு",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "அதனாலதாங்க",
+      "reply": 2
+     },
+     {
+      "text": "அதுல",
+      "reply": 2
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "அதனால தான் ஆகல",
+     "அதனால தான் அதுல",
+     "அதனாலதாங்க அதுல"
+    ],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "december",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "முப்பதுதான்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "தேதி",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "அடுத்த",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "மாசம்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "பே",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிடலங்க",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "அடுத்த",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "மாசம்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "முப்பதுதான்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "தேதி",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "good",
+     "",
+     ""
+    ],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "அடுத்த",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "மாசம்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "தாங்க",
+      "reply": 5
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "சொன்னாங்க",
+     "நாங்க",
+     "தாங்க"
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "pay",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணுவேன்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 6
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "இதுங்க ம்",
+     "இல்லங்க",
+     "இல்லங்க"
+    ],
+    "risk": null,
+    "reply": 6
+   }
+  ],
+  [
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "thank you mm hmm kilo",
+     "",
+     ""
+    ],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "இதுல",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "எதுவும்",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லண்ணா",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "ஆமாங்க சொல்லுங்க ஆமாங்க வாங்கிடுங்க இல்லைங்க கொஞ்சம் காசு இல்லங்க அதனால தான் ஆகல நான் december முப்பதுதான் தேதி அடுத்த மாசம் பே பண்ணிடலங்க அடுத்த மாசம் முப்பதுதான் தேதி good இல்லங்க நான் அடுத்த மாசம் சொன்னாங்க pay பண்ணுவேன் இதுங்க ம்",
+   "thank you mm hmm kilo இல்லங்க இதுல எதுவும் இல்லண்ணா"
+  ],
+  "kili long": [
+   "ஆமாங்க சொல்லுங்க ஆமாங்க வாங்கி இருந்தேன் இல்லங்க கொஞ்சம் காசு இல்லங்க அதனால தான் அதுல நான் december முப்பதா தேதி அடுத்த மாசம் pay பண்ணியிலங்க அடுத்த மாசம் முப்பதுதான் தேதி இல்லைங்க நான் அடுத்த மாசம் நாங்க pay பண்ணுவேன் இல்லங்க",
+   "இல்லங்க இதுல எதுவும் இல்லைங்க"
+  ],
+  "sarvam long": [
+   "ஆமாங்க சொல்லுங்க ஆமாங்க வாங்கியிருந்தேன் இல்லங்க கொஞ்சம் காசு இல்லங்க அதனாலதாங்க அதுல நான் டிசம்பர் முப்பதாம் தேதி அடுத்த மாசம் பே பண்ணிடறேங்க அடுத்த மாசம் முப்பதாம் தேதி இல்லங்க நான் அடுத்த மாசம் தாங்க பே பண்ணுவேன் இல்லங்க",
+   "இல்லைங்க இதுல எதுவும் இல்லைங்க"
+  ]
+ }
+}

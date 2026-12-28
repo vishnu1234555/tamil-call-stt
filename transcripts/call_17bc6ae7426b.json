@@ -1,0 +1,1652 @@
+{
+ "call": "call_17bc6ae7426b",
+ "folder": "bad calls",
+ "seconds": 156.2,
+ "agree": 61,
+ "lines": [
+  {
+   "time": 0.5,
+   "who": "Bot",
+   "text": "வணக்கம். நான் Chola Finance-லிருந்து call பண்றேன். நான் Ganesan அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 8.28,
+   "who": "Customer",
+   "text": "[சொல்லுங்க]"
+  },
+  {
+   "time": 10.74,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழமண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?"
+  },
+  {
+   "time": 11.9,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 16.22,
+   "who": "Customer",
+   "text": "ஆமாங்க ஆமா"
+  },
+  {
+   "time": 19.419999999999998,
+   "who": "Bot",
+   "text": "Ganesan, உங்கள் EMI ₹51,405 இன்னும் pending-ஆக இருக்கு. அதோட charges, check bounce ₹40,109, additional finance ₹8,071, அப்புறம் collection effort ₹14,160. payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?"
+  },
+  {
+   "time": 20.38,
+   "who": "Customer",
+   "text": "நானு நானு"
+  },
+  {
+   "time": 38.33,
+   "who": "Customer",
+   "text": "இப்ப ஒரு [நாலு] நாள்ல [லோன close பண்ணி விட்டுறேங்க]"
+  },
+  {
+   "time": 43.48,
+   "who": "Bot",
+   "text": "நல்லது. அப்போ நீங்க 4 நாள்ல, அதாவது December 24th தேதிக்குள்ள payment பண்ணிடுவீங்க, சரியா? உங்களுக்கு வசதியான எந்த mode-லையும்."
+  },
+  {
+   "time": 44.41,
+   "who": "Customer",
+   "text": "[ஒரு ஒரு]"
+  },
+  {
+   "time": 49.94,
+   "who": "Customer",
+   "text": "[நாள்]"
+  },
+  {
+   "time": 51.8,
+   "who": "Customer",
+   "text": "இல்ல இல்ல loan [loan அ] close பண்ணிடுறேங்க நானு"
+  },
+  {
+   "time": 56.3,
+   "who": "Bot",
+   "text": "சரி, நீங்க loan-ஐ close பண்ணனும்னு நினைக்கிறீங்க."
+  },
+  {
+   "time": 57.43,
+   "who": "Customer",
+   "text": "எனக்கு statement உ காப்பி மட்டும் குடுங்க"
+  },
+  {
+   "time": 60.96,
+   "who": "Bot",
+   "text": "சரிங்க, ஒரு நிமிஷம்."
+  },
+  {
+   "time": 61.78,
+   "who": "Customer",
+   "text": "எனக்கு ஒரு [statement உ] காப்பி குடுங்க நான் உங்களுக்கு [லோனை கட்டிடுறேன் ம்]"
+  },
+  {
+   "time": 66.0,
+   "who": "Bot",
+   "text": "உங்கள் statement iSodha One app-ல இருந்து download பண்ணிக்கலாம். எல்லாமே அதுல இருக்கு. சரி, நீங்க சொன்ன மாதிரி 4 நாள் payment பண்ணிடுவீங்க, சரியா? நான் என் team-க்கு அதே update பண்ணிடுறேன்."
+  },
+  {
+   "time": 70.52,
+   "who": "Customer",
+   "text": "[அதான்]"
+  },
+  {
+   "time": 74.36,
+   "who": "Customer",
+   "text": "ஆ எப்படி மிஞ்சி போனா ஒரு ஒரு வாரத்துக்கு [உங்களுக்கு பணம் கட்டிடுவேன்]"
+  },
+  {
+   "time": 77.72,
+   "who": "Customer",
+   "text": "[நான்]"
+  },
+  {
+   "time": 79.54,
+   "who": "Customer",
+   "text": "எல்லா [பணம்] எல்லா எல்லா பணமுமே கட்டிருவேன் [நான்]"
+  },
+  {
+   "time": 84.6,
+   "who": "Customer",
+   "text": "[லோனே close]"
+  },
+  {
+   "time": 85.88000000000001,
+   "who": "Bot",
+   "text": "சரி, நீங்க சொன்ன மாதிரி ஒரு வாரத்துல, அதாவது December 27th தேதிக்குள்ள payment பண்ணிடுவீங்க, சரியா? அதையே என் team-க்கு update பண்ணிடுறேன்."
+  },
+  {
+   "time": 93.5,
+   "who": "Customer",
+   "text": "ஆமா ஆமா ஆமாங்க [ஆமா]"
+  },
+  {
+   "time": 96.12,
+   "who": "Customer",
+   "text": "[ஆ] சரிங்க"
+  },
+  {
+   "time": 97.4,
+   "who": "Customer",
+   "text": "[நீங்க] எனக்கு [அந்த statement மட்டும்] கொஞ்சம் [பண்ணா] அத கொஞ்சம் இது [பண்ணிடுறேன்]"
+  },
+  {
+   "time": 100.86000000000001,
+   "who": "Bot",
+   "text": "ஆமாங்க, ஒரு second. உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். online, UPI, cash இல்லன்னா check. ஆனா 27ஆம் தேதி இல்லன்னா அதுக்கு முன்னாடியே கண்டிப்பா payment பண்ணிடுங்க. Okay, உங்க statement-ஐ Sola One app-ல இருந்து download பண்ணிக்கலாம். எல்லாமே அதுல இருக்கு. உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். online, UPI, cash இல்லன்னா check. ஆனா December 27ஆம் தேதி இல்லன்னா அதுக்கு முன்னாடியே கண்டிப்பா payment பண்ணிடுங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா?"
+  },
+  {
+   "time": 108.6,
+   "who": "Customer",
+   "text": "[ம்]"
+  },
+  {
+   "time": 111.16,
+   "who": "Customer",
+   "text": "[ம்]"
+  },
+  {
+   "time": 114.65,
+   "who": "Customer",
+   "text": "சரி [sir]"
+  },
+  {
+   "time": 118.36,
+   "who": "Customer",
+   "text": "ஆ சேரி [sir]"
+  },
+  {
+   "time": 119.8,
+   "who": "Customer",
+   "text": "சரி அதான் நீங்க sir"
+  },
+  {
+   "time": 127.86000000000001,
+   "who": "Bot",
+   "text": "Family-ல யாரோடதாவது இல்லன்னா உங்க office number மாதிரி."
+  },
+  {
+   "time": 128.89,
+   "who": "Customer",
+   "text": "[பண்ணிடுறேன் பண்ணிடுறேன்]"
+  },
+  {
+   "time": 130.58,
+   "who": "Customer",
+   "text": "[பண்ணிடுறேன்] இல்ல இல்ல இல்ல இல்ல இல்ல [இல்ல]"
+  },
+  {
+   "time": 133.26000000000002,
+   "who": "Bot",
+   "text": "சரி பரவாயில்ல, நீங்க சொன்ன."
+  },
+  {
+   "time": 135.06,
+   "who": "Customer",
+   "text": "இல்ல இல்ல நான் [பண்ணிடுவேன்] நானு [அதுக்கு தான்] நான் statement [கேக்குறேன்] statement கேட்டாங்க நானு உங்களுக்கு bank இருக்கு நான் அப்படியே மாத்தி [விட்டுறேன்]"
+  },
+  {
+   "time": 141.92000000000002,
+   "who": "Bot",
+   "text": "சரிங்க, ஒரு நிமிஷம். இதுக்கு மேல எந்த arrangement-க்கும் customer support இல்லன்னா, branch தான் உங்களுக்கு help பண்ண முடியும். அவங்க கிட்ட பேசுங்க. சரி, புரியுது. முடிஞ்ச அளவுக்கு சீக்கிரம் payment arrange பண்ணிடுங்க. உங்க time-க்கு thank you."
+  },
+  {
+   "time": 145.94,
+   "who": "Customer",
+   "text": "[நான்]"
+  },
+  {
+   "time": 153.08,
+   "who": "Customer",
+   "text": "ஆ சேரி"
+  },
+  {
+   "time": 155.16,
+   "who": "Customer",
+   "text": "இல்லல்ல நான்"
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்க",
+      "reply": 1
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "hello ஆ சொன்னேன்",
+     "ஆஹ் சொல்லுங்க",
+     "சொல்லுங்க"
+    ],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமாங்க",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "நானு",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "நானு",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [],
+    "votes": 1,
+    "options": [
+     "ஆ ஆ ஆ",
+     "ஆஹ் உம் ஆஹ்",
+     ""
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "இப்ப",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "நாலு",
+      "reply": 7
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "நாலு",
+     "நாலு",
+     "நாலஞ்சு"
+    ],
+    "risk": "number",
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "நாள்ல",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "லோன",
+      "reply": 7
+     },
+     {
+      "text": "க்ளோஸ்",
+      "reply": 7
+     },
+     {
+      "text": "பண்ணி",
+      "reply": 7
+     },
+     {
+      "text": "விட்டுறேங்க",
+      "reply": 7
+     },
+     {
+      "text": "ஒரு",
+      "reply": 8
+     },
+     {
+      "text": "ஒரு",
+      "reply": 8
+     },
+     {
+      "text": "நாள்",
+      "reply": 9
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "இப்ப loan அ கூட பண்ணிவுட்றோங்க ஒரு ஒன்னா ஆ எது நோ",
+     "loan அ close பண்ணி விட்டுருங்க ஒரு ஒரு நாள் ஆஹ் ஏதோ loan",
+     "லோன க்ளோஸ் பண்ணி விட்டுறேங்க ஒரு ஒரு நாள்"
+    ],
+    "risk": "number",
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "loan",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "loan",
+      "reply": 10
+     },
+     {
+      "text": "அ",
+      "reply": 10
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "loan அ",
+     "loan அ",
+     "லோன"
+    ],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "close",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிடுறேங்க",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "நானு",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "எனக்கு",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "statement",
+      "reply": 11
+     },
+     {
+      "text": "உ",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "காப்பி",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "மட்டும்",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "குடுங்க",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "எனக்கு",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "statement",
+      "reply": 12
+     },
+     {
+      "text": "உ",
+      "reply": 12
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "statement உ",
+     "statement உ",
+     "ஸ்டேட்மெண்ட்"
+    ],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "காப்பி",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "குடுங்க",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "உங்களுக்கு",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "லோனை",
+      "reply": 12
+     },
+     {
+      "text": "கட்டிடுறேன்",
+      "reply": 12
+     },
+     {
+      "text": "ம்",
+      "reply": 12
+     },
+     {
+      "text": "அதான்",
+      "reply": 13
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "loan அ கற்றுப்பேன் ம் hello",
+     "loan அ கட்டிட்றேன் ஆ அதான்",
+     "லோனை கட்டிடுறேன் ம் அதான்"
+    ],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "எப்படி",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "மிஞ்சி",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "போனா",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "வாரத்துக்கு",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "உங்களுக்கு",
+      "reply": 15
+     },
+     {
+      "text": "பணம்",
+      "reply": 15
+     },
+     {
+      "text": "கட்டிடுவேன்",
+      "reply": 15
+     },
+     {
+      "text": "நான்",
+      "reply": 16
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "கூட உங்கள பணம் கட்டி",
+     "உங்களுக்கு பணம் கட்டிட்றேன் கட்டிட்றோம் நண்",
+     "உங்களுக்கு பணம் கட்டிடுவேன் நான்"
+    ],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "எல்லா",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "பணம்",
+      "reply": 17
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பணம்",
+     "பணம்",
+     "பணமும்"
+    ],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "எல்லா",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "எல்லா",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "பணமுமே",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "கட்டிருவேன்",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 17
+     },
+     {
+      "text": "லோனே",
+      "reply": 18
+     },
+     {
+      "text": "க்ளோஸ்",
+      "reply": 18
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "ma'am roll ல குழா sir",
+     "நானு loan அ குளம் sir",
+     "நான் லோனே க்ளோஸ்"
+    ],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 19
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 19
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 19
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 19
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமாங்க",
+      "reply": 19
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 19
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 19
+     },
+     {
+      "text": "ஆ",
+      "reply": 20
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "ஆமா ஆ",
+     "ஆமா ஆ",
+     "ஆமா"
+    ],
+    "risk": null,
+    "reply": 19
+   },
+   {
+    "words": [
+     {
+      "text": "சரிங்க",
+      "reply": 20
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 20
+   },
+   {
+    "words": [
+     {
+      "text": "நீங்க",
+      "reply": 21
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "நீங்க",
+     "இங்க",
+     "நீங்க"
+    ],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "எனக்கு",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "அந்த",
+      "reply": 21
+     },
+     {
+      "text": "ஸ்டேட்மெண்ட்",
+      "reply": 21
+     },
+     {
+      "text": "மட்டும்",
+      "reply": 21
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "start பண்ண மட்டும்",
+     "start பண்லாம்",
+     "அந்த ஸ்டேட்மெண்ட் மட்டும்"
+    ],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "கொஞ்சம்",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணா",
+      "reply": 21
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பண்ணா",
+     "பணம்",
+     "வேணும்"
+    ],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "அத",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "கொஞ்சம்",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "இது",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிடுறேன்",
+      "reply": 21
+     },
+     {
+      "text": "ம்",
+      "reply": 22
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "பண்ணிட்றோம் சேரி",
+     "பண்ணிட்றோம் ம்",
+     "பண்ணிடுறேன் ம்"
+    ],
+    "risk": null,
+    "reply": 21
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "ம்",
+      "reply": 23
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "ஆ",
+     "ம்",
+     "ம்"
+    ],
+    "risk": null,
+    "reply": 23
+   },
+   {
+    "words": [
+     {
+      "text": "சரி",
+      "reply": 24
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 24
+   },
+   {
+    "words": [
+     {
+      "text": "sir",
+      "reply": 24
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "sir",
+     "சேரி",
+     "சார்"
+    ],
+    "risk": null,
+    "reply": 24
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 25
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 25
+   },
+   {
+    "words": [
+     {
+      "text": "சேரி",
+      "reply": 25
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 25
+   },
+   {
+    "words": [
+     {
+      "text": "சார்",
+      "reply": 25
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "madam",
+     "",
+     "சார்"
+    ],
+    "risk": null,
+    "reply": 25
+   },
+   {
+    "words": [
+     {
+      "text": "சரி",
+      "reply": 26
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 26
+   },
+   {
+    "words": [
+     {
+      "text": "அதான்",
+      "reply": 26
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 26
+   },
+   {
+    "words": [
+     {
+      "text": "நீங்க",
+      "reply": 26
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 26
+   },
+   {
+    "words": [
+     {
+      "text": "sir",
+      "reply": 26
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 26
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிடுறேன்",
+      "reply": 28
+     },
+     {
+      "text": "பண்ணிடுறேன்",
+      "reply": 28
+     },
+     {
+      "text": "பண்ணிடுறேன்",
+      "reply": 29
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "சேரி பண்ணிட்றோம் பண்ணிட்றோம் இல்ல இல்ல இல்ல",
+     "பண்ணிட்டோம் பண்ணிட்டோம் இல்ல இல்ல",
+     "பண்ணிடுறேன் பண்ணிடுறேன் பண்ணிடுறேன்"
+    ],
+    "risk": "yes or no",
+    "reply": 27
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 29
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 29
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 29
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 29
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 29
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 29
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 29
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 29
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 29
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 29
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 29
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "இல்ல",
+     "நம்ப",
+     "இல்ல"
+    ],
+    "risk": null,
+    "reply": 29
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிடுவேன்",
+      "reply": 30
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பண்ணிடுவேன்",
+     "பண்ணிட்டோம்",
+     "பண்ணிடுவேன்"
+    ],
+    "risk": "yes or no",
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "நானு",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "அதுக்கு",
+      "reply": 30
+     },
+     {
+      "text": "தான்",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [
+     "அதுக்கு தான்",
+     "அதுக்குதான்",
+     "அதுக்கு தான்"
+    ],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "statement",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "கேக்குறேன்",
+      "reply": 30
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "கேக்கற",
+     "கேக்குறேன்",
+     "கேக்குறேன்"
+    ],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "statement",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "கேட்டாங்க",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "நானு",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "உங்களுக்கு",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "bank",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [],
+    "votes": 1,
+    "options": [
+     "லயா",
+     "ல",
+     ""
+    ],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கு",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "அப்படியே",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "மாத்தி",
+      "reply": 30
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "விட்டுறேன்",
+      "reply": 30
+     },
+     {
+      "text": "நான்",
+      "reply": 31
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "விட்ருவேன் ம் ம்",
+     "விட்டுருவேன் ம்",
+     "விட்டுறேன் நான்"
+    ],
+    "risk": null,
+    "reply": 30
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 33
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 33
+   },
+   {
+    "words": [
+     {
+      "text": "சேரி",
+      "reply": 33
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 33
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லல்ல",
+      "reply": 34
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 34
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 34
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 34
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "hello ஆ சொன்னேன் hello ஆமாங்க ஆமா நானு நானு ஆ ஆ ஆ இப்ப ஒரு நாலு நாள்ல இப்ப loan அ கூட பண்ணிவுட்றோங்க ஒரு ஒன்னா ஆ எது நோ இல்ல இல்ல loan loan அ close பண்ணிடுறேங்க நானு எனக்கு statement உ காப்பி மட்டும் குடுங்க",
+   "எனக்கு ஒரு statement உ காப்பி குடுங்க நான் உங்களுக்கு loan அ கற்றுப்பேன் ம் hello ஆ எப்படி மிஞ்சி போனா ஒரு ஒரு வாரத்துக்கு கூட உங்கள பணம் கட்டி எல்லா பணம் எல்லா எல்லா பணமுமே கட்டிருவேன் ma'am roll ல குழா sir ஆமா ஆமா ஆமாங்க ஆமா ஆ சரிங்க நீங்க எனக்கு start பண்ண மட்டும் கொஞ்சம் பண்ணா அத கொஞ்சம் இது பண்ணிட்றோம் சேரி",
+   "ஆ சரி sir ஆ சேரி madam சரி அதான் நீங்க sir சேரி பண்ணிட்றோம் பண்ணிட்றோம் இல்ல இல்ல இல்ல இல்ல இல்ல இல்ல இல்ல இல்ல இல்ல இல்ல இல்ல நான் பண்ணிடுவேன் நானு அதுக்கு தான் நான் statement கேக்கற statement கேட்டாங்க நானு உங்களுக்கு bank லயா இருக்கு நான் அப்படியே மாத்தி விட்ருவேன் ம் ம் ஆ சேரி இல்லல்ல நான்"
+  ],
+  "kili long": [
+   "ஆஹ் சொல்லுங்க hello ஆமாங்க ஆமா நானு நானு ஆஹ் உம் ஆஹ் இப்ப ஒரு நாலு நாள்ல loan அ close பண்ணி விட்டுருங்க ஒரு ஒரு நாள் ஆஹ் ஏதோ loan இல்ல இல்ல loan அ loan அ close பண்ணிடுங்க நானு எனக்கு statement காப்பி மட்டும் குடுங்க",
+   "எனக்கு ஒரு statement உ காப்பி குடுங்க நான் உங்களுக்கு loan அ கட்டிட்றேன் ஆ அதான் ஆ எப்பிடி மிஞ்சி போனா ஒரு ஒரு வாரத்துக்குள்ள உங்களுக்கு பணம் கட்டிட்றேன் கட்டிட்றோம் நண் எல்லா பணம் எல்லா எல்லா பணமுமே கட்டிருவேன் நானு loan அ குளம் sir ஆமா ஆமா ஆமாங்க ஆமா ஆ சரிங்க இங்க எனக்கு start பண்லாம் கொஞ்சம் பணம் அத கொஞ்சம் இது பண்ணிட்றோம் ம்",
+   "ம் சேரி சேரி ஆ சேரி சேரி அதான் நீங்க sir பண்ணிட்டோம் பண்ணிட்டோம் இல்ல இல்ல இல்ல இல்ல இல்ல இல்ல இல்ல நம்ப இல்ல இல்ல நான் பண்ணிட்டோம் நானு அதுக்குதான் நான் statement கேக்குறேன் statement கேட்டாங்க நானு உங்களுக்கு bank ல இருக்கு நான் அப்படியே மாத்தி விட்டுருவேன் ம் ஆ சேரி இல்ல இல்ல நான்"
+  ],
+  "sarvam long": [
+   "சொல்லுங்க ஹலோ ஆமாங்க ஆமா நான் நான் இப்ப ஒரு நாலஞ்சு நாள்ல லோன க்ளோஸ் பண்ணி விட்டுறேங்க ஒரு ஒரு நாள் இல்ல இல்ல லோன் லோன க்ளோஸ் பண்ணிடுறேங்க நானு எனக்கு ஸ்டேட்மென்ட் காப்பி மட்டும் குடுங்க",
+   "எனக்கு ஒரு ஸ்டேட்மெண்ட் காப்பி கொடுங்க நான் உங்களுக்கு லோனை கட்டிடுறேன் ம் அதான் ஆ எப்படி மிஞ்சி போனா ஒரு ஒரு வாரத்துக்குள்ள உங்களுக்கு பணம் கட்டிடுவேன் நான் எல்லா பணமும் எல்லா எல்லா பணமுமே கட்டிடுவேன் நான் லோனே க்ளோஸ் ஆமா ஆமா ஆமாங்க ஆமா சரிங்க நீங்க எனக்கு அந்த ஸ்டேட்மெண்ட் மட்டும் கொஞ்சம் வேணும் அதை கொஞ்சம் இது பண்ணிடுறேன் ம்",
+   "ம் சரி சார் ஆ சரி சார் சரி அதான் நீங்க சார் பண்ணிடுறேன் பண்ணிடுறேன் பண்ணிடுறேன் இல்ல இல்ல இல்ல இல்ல இல்ல இல்ல இல்ல இல்ல நான் பண்ணிடுவேன் நான் அதுக்கு தான் நான் ஸ்டேட்மெண்ட் கேக்குறேன் ஸ்டேட்மெண்ட் கேட்டாங்க நான் உங்களுக்கு பேங்க்ல இருக்கு நான் அப்படியே மாத்தி விட்டுறேன் நான் ஆ சரி இல்ல இல்ல நான்"
+  ]
+ }
+}

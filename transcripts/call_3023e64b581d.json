@@ -1,0 +1,1207 @@
+{
+ "call": "call_3023e64b581d",
+ "folder": "bad calls",
+ "seconds": 149.0,
+ "agree": 66,
+ "lines": [
+  {
+   "time": 0.36,
+   "who": "Bot",
+   "text": "வணக்கம், நான் Chola Finance-லிருந்து call பண்றேன். நான் Raja அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 0.92,
+   "who": "Customer",
+   "text": "[ஆமாங்க]"
+  },
+  {
+   "time": 1.91,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 4.22,
+   "who": "Customer",
+   "text": "ஆ [ஆ]"
+  },
+  {
+   "time": 6.04,
+   "who": "Customer",
+   "text": "ஆ சொல்லுங்க [madam]"
+  },
+  {
+   "time": 8.280000000000001,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழமண்."
+  },
+  {
+   "time": 8.79,
+   "who": "Customer",
+   "text": "ஆ சொல்லுங்க madam"
+  },
+  {
+   "time": 11.42,
+   "who": "Bot",
+   "text": "நீங்க சோழமண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?"
+  },
+  {
+   "time": 16.02,
+   "who": "Customer",
+   "text": "ஆமா"
+  },
+  {
+   "time": 18.259999999999998,
+   "who": "Bot",
+   "text": "Raja, உங்க EMI ₹41,927 இன்னும் pending-ஆ இருக்கு. அதோட charges."
+  },
+  {
+   "time": 19.19,
+   "who": "Customer",
+   "text": "[ஆ]"
+  },
+  {
+   "time": 22.71,
+   "who": "Customer",
+   "text": "ம்"
+  },
+  {
+   "time": 24.18,
+   "who": "Customer",
+   "text": "ஆமா"
+  },
+  {
+   "time": 26.5,
+   "who": "Bot",
+   "text": "ராஜா, உங்க"
+  },
+  {
+   "time": 27.19,
+   "who": "Customer",
+   "text": "ஆ இருக்கேன் இருக்கு madam"
+  },
+  {
+   "time": 30.34,
+   "who": "Bot",
+   "text": "Okay, payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?"
+  },
+  {
+   "time": 34.62,
+   "who": "Customer",
+   "text": "நான் [போன மாசம் அக்டோபரில் four close] letter குடுத்துட்டேன் madam பிராஜ்லேருந்து எந்த response [இல்லாமல்] இருக்காங்க check ready பண்ணி வச்சிருக்கேன் [கட்டறதுக்கு இன்னும்] இது [accept] பண்ணிக்க மாட்றாங்க"
+  },
+  {
+   "time": 43.26,
+   "who": "Bot",
+   "text": "I'm sorry, I didn't catch."
+  },
+  {
+   "time": 46.24,
+   "who": "Bot",
+   "text": "I'm sorry, I didn't catch."
+  },
+  {
+   "time": 46.9,
+   "who": "Customer",
+   "text": "[நயவலி] பிரான்ஸ்"
+  },
+  {
+   "time": 48.48,
+   "who": "Bot",
+   "text": "I'm sorry, I didn't catch that. Could you please repeat what you said?"
+  },
+  {
+   "time": 60.12,
+   "who": "Bot",
+   "text": "Are you still there?"
+  },
+  {
+   "time": 62.42,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 64.34,
+   "who": "Bot",
+   "text": "Sorry, I couldn't hear you clearly. Am I speaking with Raja? You can answer in your own language."
+  },
+  {
+   "time": 68.41,
+   "who": "Customer",
+   "text": "ஆ"
+  },
+  {
+   "time": 70.42,
+   "who": "Customer",
+   "text": "தமிழ் [தமிழ்] madam"
+  },
+  {
+   "time": 73.08000000000001,
+   "who": "Bot",
+   "text": "Okay, am I speaking with Raja? You can answer in your own language."
+  },
+  {
+   "time": 77.72,
+   "who": "Customer",
+   "text": "[ஆ சரிங்க]"
+  },
+  {
+   "time": 80.14,
+   "who": "Bot",
+   "text": "Sorry, your voice broke up for a moment. Could you repeat, please?"
+  },
+  {
+   "time": 91.82000000000001,
+   "who": "Bot",
+   "text": "Hello, are you still there?"
+  },
+  {
+   "time": 93.46,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 94.55,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 95.22000000000001,
+   "who": "Bot",
+   "text": "I'm sorry, I couldn't hear you clearly. Am I speaking with Raja? You can answer in your own language."
+  },
+  {
+   "time": 96.18,
+   "who": "Customer",
+   "text": "ம்"
+  },
+  {
+   "time": 101.85,
+   "who": "Customer",
+   "text": "தமிழ் தமிழ் madam"
+  },
+  {
+   "time": 104.80000000000001,
+   "who": "Bot",
+   "text": "சரி, தமிழ்ல பேசுறேன். Payment ஏன் இன்னும் பண்ண முடியலன்னு சொல்றீங்களா?"
+  },
+  {
+   "time": 107.32,
+   "who": "Customer",
+   "text": "[சரி]"
+  },
+  {
+   "time": 110.01,
+   "who": "Customer",
+   "text": "அதான் madam போன மாசம் [four க்ளோசிங்] letter குடுத்துட்டேன் madam"
+  },
+  {
+   "time": 113.72,
+   "who": "Customer",
+   "text": "செக்கு ready பண்ணிருக்கேன் செக்கு [ரிசீவ்] பண்ண மாட்றாங்க"
+  },
+  {
+   "time": 115.2,
+   "who": "Bot",
+   "text": "Okay, payment ஆயிடுச்சுன்னா ரொம்ப நல்லது. நீங்க எப்படி pay பண்ணீங்க? Google Pay, PhonePe மாதிரி UPI-லயா? Net Banking-ஆ? Bank Transfer-ஆ? Card-லயா? Cash-ஆ?"
+  },
+  {
+   "time": 122.17,
+   "who": "Customer",
+   "text": "ஆமா ஆமா [ஆமாம் இபிஐ இபிஐ]"
+  },
+  {
+   "time": 123.99,
+   "who": "Customer",
+   "text": "[இபிஐ இபிஐ இபிஐ]"
+  },
+  {
+   "time": 127.72000000000001,
+   "who": "Bot",
+   "text": "நீங்கள் எப்படி pay பண்ணீங்க? Google Pay, PhonePe மாதிரி UPI-லயா, net banking-ஆ, bank transfer-ஆ, card-லயா, cash-ஆ, check-ஆ, இல்லைன்னா branch-லயா?"
+  },
+  {
+   "time": 130.1,
+   "who": "Customer",
+   "text": "[இபிஐ இபிஇ]"
+  },
+  {
+   "time": 138.65,
+   "who": "Customer",
+   "text": "madam"
+  },
+  {
+   "time": 141.5,
+   "who": "Bot",
+   "text": "system-ல update ஆகலைன்னா அந்த சிரமத்துக்கு மன்னிக்கணும். இனிமேல் உங்க payment history-யும் details-உம் SORA One app-லயே பார்த்துக்கலாம். Thank you."
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "ஆமாங்க",
+      "reply": 0
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "ஆமா",
+     "hello",
+     "ஆமாங்க"
+    ],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 1
+     },
+     {
+      "text": "ஆ",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 2
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "sir",
+     "ஆ",
+     "ஆ"
+    ],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்க",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 3
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "",
+     "madam",
+     "மேடம்"
+    ],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்க",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 6
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "mass",
+     "ஆ",
+     "ஆ"
+    ],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "ம்",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கேன்",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கு",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "போன",
+      "reply": 10
+     },
+     {
+      "text": "மாசம்",
+      "reply": 10
+     },
+     {
+      "text": "அக்டோபரில்",
+      "reply": 10
+     },
+     {
+      "text": "ஃபோர்",
+      "reply": 10
+     },
+     {
+      "text": "க்ளோஸ்",
+      "reply": 10
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "போனமா சத்தவளே போர் class",
+     "போனமா சத்தவுலே போர்க்லாஸ்",
+     "போன மாசம் அக்டோபரில் ஃபோர் க்ளோஸ்"
+    ],
+    "risk": "number",
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "letter",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "குடுத்துட்டேன்",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "பிராஜ்லேருந்து",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "எந்த",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "response",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லாமல்",
+      "reply": 10
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "தான்",
+     "எல்லாம்",
+     "இல்லாமல்"
+    ],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்காங்க",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "check",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "ready",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணி",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "வச்சிருக்கேன்",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "கட்டறதுக்கு",
+      "reply": 10
+     },
+     {
+      "text": "இன்னும்",
+      "reply": 10
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "கத்தருக்கு என்ன ஆ",
+     "கட்றதுக்கே என்ன",
+     "கட்டறதுக்கு இன்னும்"
+    ],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "இது",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "accept",
+      "reply": 10
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "accept",
+     "accept",
+     "அப்ரூவ்"
+    ],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிக்க",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "மாட்றாங்க",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "நயவலி",
+      "reply": 11
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "நயவலி",
+     "நயவலி",
+     "நைவேலி"
+    ],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "பிரான்ஸ்",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "தமிழ்",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "தமிழ்",
+      "reply": 14
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "தம்பி",
+     "தமிழ்",
+     "தமிழ்"
+    ],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 15
+     },
+     {
+      "text": "சரிங்க",
+      "reply": 15
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "சேரிங்க சரிங்க",
+     "ஆ சரி",
+     "ஆ சரிங்க"
+    ],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 16
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 16
+   },
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 17
+     },
+     {
+      "text": "ம்",
+      "reply": 18
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "தமிழ்",
+      "reply": 19
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 19
+   },
+   {
+    "words": [
+     {
+      "text": "தமிழ்",
+      "reply": 19
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 19
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 19
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 19
+   },
+   {
+    "words": [
+     {
+      "text": "சரி",
+      "reply": 20
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "சரிங்க",
+     "சரி",
+     "சரி"
+    ],
+    "risk": null,
+    "reply": 20
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "அதான்",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "போன",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "மாசம்",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "ஃபோர்",
+      "reply": 21
+     },
+     {
+      "text": "க்ளோசிங்",
+      "reply": 21
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "four plus",
+     "fourth வாசல்",
+     "ஃபோர் க்ளோசிங்"
+    ],
+    "risk": "number",
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "letter",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "குடுத்துட்டேன்",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "செக்கு",
+      "reply": 22
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "ready",
+      "reply": 22
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிருக்கேன்",
+      "reply": 22
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "செக்கு",
+      "reply": 22
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "ரிசீவ்",
+      "reply": 22
+     }
+    ],
+    "votes": 3,
+    "options": [
+     "reserve",
+     "ரிஷீட்",
+     "ரிசீவ்"
+    ],
+    "risk": null,
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ண",
+      "reply": 22
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "மாட்றாங்க",
+      "reply": 22
+     },
+     {
+      "text": "ஆமா",
+      "reply": 23
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 23
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 23
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமாம்",
+      "reply": 23
+     },
+     {
+      "text": "இபிஐ",
+      "reply": 23
+     },
+     {
+      "text": "இபிஐ",
+      "reply": 23
+     },
+     {
+      "text": "இபிஐ",
+      "reply": 24
+     },
+     {
+      "text": "இபிஐ",
+      "reply": 24
+     },
+     {
+      "text": "இபிஐ",
+      "reply": 24
+     },
+     {
+      "text": "இபிஐ",
+      "reply": 25
+     },
+     {
+      "text": "இபிஇ",
+      "reply": 25
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "okay yep yes it's right okay we pray ம் ok",
+     "ஆமா ஈபே இபேப்பே",
+     "ஆமாம் இபிஐ இபிஐ இபிஐ இபிஐ இபிஐ இபிஐ இபிஇ"
+    ],
+    "risk": null,
+    "reply": 24
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 28
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 28
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "ஆமா hello ஆ sir ஆ சொல்லுங்க ஆ சொல்லுங்க madam ஆமா mass ம் ஆமா ஆ இருக்கேன் இருக்கு madam",
+   "நான் போனமா சத்தவளே போர் class letter குடுத்துட்டேன் madam பிராஜ்லேருந்து எந்த response தான் இருக்காங்க check ready பண்ணி வச்சிருக்கேன் கத்தருக்கு என்ன ஆ இது accept பண்ணிக்க மாட்றாங்க நயவலி பிரான்ஸ் hello ஆ தமிழ் தம்பி madam சேரிங்க சரிங்க hello hello ம் தமிழ் தமிழ் madam சரிங்க",
+   "அதான் madam போன மாசம் four plus letter குடுத்துட்டேன் madam செக்கு ready பண்ணிருக்கேன் செக்கு reserve பண்ண மாட்றாங்க ஆமா ஆமா okay yep yes it's right okay we pray ம் ok madam"
+  ],
+  "kili long": [
+   "hello hello ஆ ஆ சொல்லுங்க madam ஆ சொல்லுங்க madam ஆமா ஆ ஆ ம் ஆமா ஆ இருக்கேன் இருக்கு madam",
+   "நான் போனமா சத்தவுலே போர்க்லாஸ் letter குடுத்துட்டேன் madam பிராஜ்லேருந்து எந்த response எல்லாம் இருக்காங்க check ready பண்ணி வச்சிருக்கேன் கட்றதுக்கே என்ன இது accept பண்ணிக்க மாட்றாங்க நயவலி பிரான்ஸ் hello ஆ தமிழ் தமிழ் madam ஆ சரி hello hello தமிழ் தமிழ் madam சரி",
+   "அதான் madam ஆ போன மாசம் fourth வாசல் letter குடுத்துட்டேன் madam செக்கு ready பண்ணிருக்கேன் செக்கு ரிஷீட் பண்ண மாட்றாங்க ஆமா ஆமா ஈபே இபேப்பே madam"
+  ],
+  "sarvam long": [
+   "ஆமாங்க ஹலோ ஆ ஆ சொல்லுங்க மேடம் ஆ சொல்லுங்க மேடம் ஆமா ஆ ம் ஆமா ஆ இருக்கேன் இருக்கு மேடம்",
+   "நான் போன மாசம் அக்டோபரில் ஃபோர் க்ளோஸ் லெட்டர் கொடுத்துட்டேன் மேடம் பிரான்ச்லேருந்து எந்த ரெஸ்பான்ஸும் இல்லாமல் இருக்காங்க செக் ரெடி பண்ணி வச்சுருக்கேன் கட்டறதுக்கு இன்னும் இது அப்ரூவ் பண்ணிக்க மாட்டேறாங்க நைவேலி பிரான்ச் ஹலோ ஆ தமிழ் தமிழ் மேடம் ஆ சரிங்க ஹலோ ஹலோ தமிழ் தமிழ் மேடம் சரி",
+   "அதான் மேடம் போன மாதம் ஃபோர் க்ளோசிங் லெட்டர் கொடுத்துட்டேன் மேடம் செக்கு ரெடி பண்ணியிருக்கேன் செக்கு ரிசீவ் பண்ண மாட்றாங்க ஆமாம் ஆமாம் இபிஐ இபிஐ இபிஐ இபிஐ இபிஐ இபிஐ இபிஇ மேடம்"
+  ]
+ }
+}

@@ -1,0 +1,751 @@
+{
+ "call": "call_8178e5788537",
+ "folder": "bad calls",
+ "seconds": 100.6,
+ "agree": 83,
+ "lines": [
+  {
+   "time": 0.52,
+   "who": "Bot",
+   "text": "வணக்கம், நான் சோழா Finance-லிருந்து call பண்றேன். நான் அஹ்மெத் அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 8.15,
+   "who": "Customer",
+   "text": "[எஸ்]"
+  },
+  {
+   "time": 10.72,
+   "who": "Bot",
+   "text": "Hello, நான் பேசுறது கேக்குதா?"
+  },
+  {
+   "time": 12.12,
+   "who": "Customer",
+   "text": "[hello]"
+  },
+  {
+   "time": 13.4,
+   "who": "Customer",
+   "text": "கேக்குது madam"
+  },
+  {
+   "time": 15.74,
+   "who": "Bot",
+   "text": "சரி, Ahmed, சோழமண்டலம்-ல நீங்க வாங்கின loan against property-க்கு EMI ₹70,252 December 5th due ஆகுது. உங்க account-ல போதுமான balance வச்சிருப்பீங்களா?"
+  },
+  {
+   "time": 28.34,
+   "who": "Customer",
+   "text": "நாங்க amount [குளோ] கட்டிட்டோம் madam இன்னும் கொஞ்சம் சொச்ச amount தான் loan amount கட்ட வேண்டியது இருக்கு [நாளைக்கு] நாளை கட்டிடுவோம்"
+  },
+  {
+   "time": 36.339999999999996,
+   "who": "Bot",
+   "text": "ஓ, அது ரொம்ப நல்ல விஷயம். ஆனா நீங்க ஏற்கனவே payment பண்ணிட்டீங்கன்னு சொன்னதுனால ஒரு சின்ன clarification. நீங்க own-ஆ payment பண்ணிட்டீங்கன்னா 1-ஆம் தேதியிலிருந்து 5-ஆம் தேதிக்குள்ள pay பண்ணா ECS present ஆகும். ஆனா payment confirm ஆனதும் அந்த transaction-க்கான check bounce charge waive ஆயிடும். அப்புறம் நீங்க நாளைக்கு payment பண்ணுவீங்கன்னு சொன்னதுனால ஒரு சின்ன request, உங்க account-ல அந்த balance-ஐ தயாரா வச்சிருங்க. வேற ஏதாவது உதவி வேணுமா?"
+  },
+  {
+   "time": 53.11,
+   "who": "Customer",
+   "text": "ok ok"
+  },
+  {
+   "time": 60.5,
+   "who": "Customer",
+   "text": "இல்ல madam amount நாளை கட்டிடுவோம் madam amount ready ஆயிடுச்சு [account ல]"
+  },
+  {
+   "time": 64.31,
+   "who": "Customer",
+   "text": "tomorrow கட்டிடுவோம் sir balance amount இன்னும் ஒரு seven lakh forty thousand [கட்ட வேண்டியது] இருக்கு"
+  },
+  {
+   "time": 70.56,
+   "who": "Bot",
+   "text": "புரிந்துச்சு. நீங்க நாளைக்கு payment பண்ணிடுவீங்கன்னா ரொம்ப நல்லது. ஆனா ஒரு சின்ன request. நீங்க நாளைக்கு payment பண்ணாலும், உங்க account-ல அந்த EMI amount-டே தயாரா வச்சிருங்க. அப்போதான் payment சரியான time-ல clear ஆகும். வேற ஏதாவது உதவி வேணுமா?"
+  },
+  {
+   "time": 84.95,
+   "who": "Customer",
+   "text": "[எதுவும்] வேணாம் madam"
+  },
+  {
+   "time": 87.2,
+   "who": "Bot",
+   "text": "சரி, உங்களுக்கு வேற ஏதாவது உதவி வேணுமா? இல்லன்னா நான் இந்த call-ஐ முடிச்சுக்கலாமா?"
+  },
+  {
+   "time": 92.6,
+   "who": "Customer",
+   "text": "முடிச்சுக்கலாம் madam"
+  },
+  {
+   "time": 94.82000000000001,
+   "who": "Bot",
+   "text": "சரி, ரொம்ப நல்லது. 4-ஆம் தேதி சாயங்காலத்துக்குள்ள balance வச்சிருங்க. Thank you. நல்ல நாளா இருக்கட்டும்."
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "எஸ்",
+      "reply": 0
+     },
+     {
+      "text": "ஹலோ",
+      "reply": 1
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "yes nope",
+     "yes hello",
+     "எஸ் ஹலோ"
+    ],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "கேக்குது",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "நாங்க",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "amount",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "குளோ",
+      "reply": 3
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "குளோ",
+     "குள்ள",
+     ""
+    ],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "கட்டிட்டோம்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "இன்னும்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "கொஞ்சம்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "சொச்ச",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "amount",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "தான்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "loan",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "amount",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "கட்ட",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "வேண்டியது",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கு",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "நாளைக்கு",
+      "reply": 3
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "நான் இன்னைக்கு",
+     "நாலு இன்னைக்கு",
+     "நாளைக்கு"
+    ],
+    "risk": "number",
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "நாளை",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "கட்டிடுவோம்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "ok",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "ok",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "amount",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "நாளை",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "கட்டிடுவோம்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "amount",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "ready",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "ஆயிடுச்சு",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "account",
+      "reply": 5
+     },
+     {
+      "text": "ல",
+      "reply": 5
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "account ல",
+     "account ல",
+     "அக்கவுண்ட்ல"
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "tomorrow",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "கட்டிடுவோம்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "sir",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "balance",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "amount",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "இன்னும்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "seven",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "lakh",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "forty",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "thousand",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "கட்ட",
+      "reply": 6
+     },
+     {
+      "text": "வேண்டியது",
+      "reply": 6
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "தான் கண்டவண்டி",
+     "கட்ட வேண்டியது",
+     "கட்ட வேண்டியது"
+    ],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கு",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "எதுவும்",
+      "reply": 7
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "எதும்",
+     "எதுவும்",
+     "எதுவும்"
+    ],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "வேணாம்",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "முடிச்சுக்கலாம்",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "yes nope கேக்குது madam நாங்க amount குளோ கட்டிட்டோம் madam இன்னும் கொஞ்சம் சொச்ச amount தான் loan amount கட்ட வேண்டியது இருக்கு நான் இன்னைக்கு நாளை கட்டிடுவோம் ok ok இல்ல madam amount நாளை கட்டிடுவோம் madam amount ready ஆயிடுச்சு account ல tomorrow கட்டிடுவோம் sir balance amount இன்னும் ஒரு seven lakh forty thousand தான் கண்டவண்டி இருக்கு எதும் வேணாம் madam முடிச்சுக்கலாம் madam"
+  ],
+  "kili long": [
+   "yes hello கேக்குது madam நாங்க amount குள்ள கட்டிட்டோம் madam இன்னும் கொஞ்சம் சொச்ச amount தான் loan amount கட்ட வேண்டியது இருக்கு நாலு இன்னைக்கு நாளை கட்டிடுவோம் okay okay இல்ல madam amount நாளை கட்டிடுவோம் madam amount ready ஆயிடுச்சு account ல tomorrow கட்டிடுவோம் sir balance amount இன்னும் ஒரு seven lakh forty thousand னா கட்ட வேண்டியது இருக்கு எதுவும் வேணாம் madam முடிச்சுக்கலாம் madam"
+  ],
+  "sarvam long": [
+   "எஸ் ஹலோ கேக்குது மேடம் நாங்க அமௌன்ட்டே கட்டிட்டோம் மேடம் இன்னும் கொஞ்சம் சொச்ச அமௌன்ட் தான் லோன் அமௌன்ட் கட்ட வேண்டியது இருக்கு நாளைக்கு நாளைக்கு கட்டிடுவோம் ஓகே ஓகே இல்ல மேடம் அமௌன்ட் நாளைக்கு கட்டிடுவோம் மேடம் அமௌன்ட் ரெடி ஆயிடுச்சு அக்கவுண்ட்ல டுமாரோ கட்டிடுவோம் சார் பேலன்ஸ் அமௌன்ட் இன்னும் ஒரு செவன் லேக் ஃபோர்ட்டி தௌசண்ட் தான் கட்ட வேண்டியது இருக்கு எதுவும் வேணாம் மேடம் முடிச்சுக்கலாம் மேடம்"
+  ]
+ }
+}

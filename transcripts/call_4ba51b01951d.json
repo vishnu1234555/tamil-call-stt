@@ -1,0 +1,433 @@
+{
+ "call": "call_4ba51b01951d",
+ "folder": "good calls",
+ "seconds": 106.6,
+ "agree": 74,
+ "lines": [
+  {
+   "time": 0.79,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 1.7,
+   "who": "Bot",
+   "text": "வணக்கம். நான் Chola Finance-லிருந்து call பண்றேன். நான் Manimaran அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 7.29,
+   "who": "Customer",
+   "text": "ஆமா சொல்லுங்க"
+  },
+  {
+   "time": 9.620000000000001,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழ மண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?"
+  },
+  {
+   "time": 14.71,
+   "who": "Customer",
+   "text": "ஆமாங்க [வாங்கிடுறேன்]"
+  },
+  {
+   "time": 17.86,
+   "who": "Bot",
+   "text": "Manimaran, உங்கள் EMI ₹10,900 இன்னும் pending ஆகிருக்கு. அதோட charges, check bounce ₹1,100, additional finance ₹1,200, அப்புறம் collection effort ₹1,300. Payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?"
+  },
+  {
+   "time": 33.34,
+   "who": "Customer",
+   "text": "இல்லைங்க காசு இல்லைங்க [அதான்] ஆகல"
+  },
+  {
+   "time": 36.82,
+   "who": "Bot",
+   "text": "ஆமாம், புரியுது. எப்போக்குள்ள பண்ண முடியும்னு ஒரு date மட்டும் சொல்லுங்க. இன்னைக்கு இல்லன்னா நாளைக்கு arrange பண்ண முடியுமா?"
+  },
+  {
+   "time": 43.51,
+   "who": "Customer",
+   "text": "இல்லங்க november முப்பதுதான் [தேதிக்குள்ள] பண்ணிடுறேங்க"
+  },
+  {
+   "time": 47.64,
+   "who": "Bot",
+   "text": "பரவாயில்லை. 30-ஆம் தேதிக்குள்ளன்னு note பண்ணிக்கிறேன். இருந்தாலும் முடிஞ்சா additional charges-ஐ தவிர்க்க 1-2 நாள்லேயே payment பண்ணிருங்க. சரி, அப்போ நீங்க 30-ஆம் தேதிக்குள்ள payment பண்ணிருவீங்க, சரியா?"
+  },
+  {
+   "time": 59.1,
+   "who": "Customer",
+   "text": "ஆமாங்க"
+  },
+  {
+   "time": 61.76,
+   "who": "Bot",
+   "text": "உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். online, UPI, cash இல்லைன்னா check. ஆனா 30ஆம் தேதி இல்லைன்னா அதுக்கு முன்னாடியே கண்டிப்பா payment பண்ணிருங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? family-ல யாரோடதாவது இல்லைன்னா உங்க office number மாதிரி?"
+  },
+  {
+   "time": 81.11,
+   "who": "Customer",
+   "text": "வேற வேற இல்லங்க வேற எந்த [number உம்] இல்லங்க"
+  },
+  {
+   "time": 85.76,
+   "who": "Bot",
+   "text": "சரி, அப்போ நீங்க 30-ஆம் தேதிக்குள்ள payment பண்ணிடுவீங்க, சரியா? அதையே என் team-க்கு update பண்ணிடுறேன்."
+  },
+  {
+   "time": 92.63,
+   "who": "Customer",
+   "text": "ஓகேங்க"
+  },
+  {
+   "time": 95.16000000000001,
+   "who": "Bot",
+   "text": "Okay, உங்க commitment-ஐ note பண்ணிட்டேன். 30ஆம் தேதிக்குள்ள payment பண்ணிடுவீங்க. அப்புறம் future-ல loan சம்பந்தமா ஏதாவது information வேணும்னா, Sola One app-ஐ use பண்ணிக்கலாம். Thank you. நல்ல நாளா இருக்கட்டும்."
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 0
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்க",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமாங்க",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்கிடுறேன்",
+      "reply": 2
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "வாங்கியிருன்னு",
+     "வாங்கி இருந்தேன்",
+     "வாங்கிடுறேன்"
+    ],
+    "risk": "yes or no",
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லைங்க",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "காசு",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லைங்க",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "அதான்",
+      "reply": 3
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "அதான்",
+     "அதான்",
+     "அதாங்க"
+    ],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "ஆகல",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "நவம்பர்",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "முப்பதுதான்",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "தேதிக்குள்ள",
+      "reply": 4
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "தேதி உள்ள",
+     "தேதிக்குள்ள",
+     "தேதிக்குள்ளே"
+    ],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிடுறேங்க",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமாங்க",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "வேற",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "இது",
+     "",
+     ""
+    ],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "வேற",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "வேற",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "எந்த",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "number",
+      "reply": 7
+     },
+     {
+      "text": "உம்",
+      "reply": 7
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "number உம்",
+     "number உம்",
+     "நம்பரும்"
+    ],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "ஓகேங்க",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "ma'am",
+     "",
+     ""
+    ],
+    "risk": null,
+    "reply": 8
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "hello ஆமா சொல்லுங்க ஆமாங்க வாங்கியிருன்னு இல்லைங்க காசு இல்லைங்க அதான் ஆகல இல்லங்க நவம்பர் முப்பதுதான் தேதி உள்ள பண்ணிடுறேங்க ஆமாங்க வேற இது வேற இல்லங்க வேற எந்த number உம் இல்லங்க ஓகேங்க ma'am"
+  ],
+  "kili long": [
+   "hello ஆமா சொல்லுங்க ஆமாங்க வாங்கி இருந்தேன் இல்லங்க காசு இல்லங்க அதான் ஆகல இல்லங்க நவம்பர் முப்பதும் தேதிக்குள்ள பண்ணிடுறேங்க ஆமாங்க வேற வேற இல்லங்க வேற எந்த number உம் இல்லங்க ஓகேங்க"
+  ],
+  "sarvam long": [
+   "ஹலோ ஆமாம் சொல்லுங்க ஆமாங்க வாங்கிடுறேன் இல்லைங்க காசு இல்லைங்க அதாங்க ஆகலை இல்லைங்க நவம்பர் முப்பதாம் தேதிக்குள்ளே பண்ணிடுறேங்க ஆமாங்க வேறு வேறு இல்லைங்க வேறு எந்த நம்பரும் இல்லைங்க ஓகேங்க"
+  ]
+ }
+}

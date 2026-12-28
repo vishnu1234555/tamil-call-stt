@@ -1,0 +1,867 @@
+{
+ "call": "call_38230918fe56",
+ "folder": "bad calls",
+ "seconds": 168.5,
+ "agree": 72,
+ "lines": [
+  {
+   "time": 0.42000000000000004,
+   "who": "Bot",
+   "text": "வணக்கம். நான் Solar Finance-லிருந்து call பண்றேன். நான் சிவகுமார் அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 0.47,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 4.28,
+   "who": "Customer",
+   "text": "[ஆமா]"
+  },
+  {
+   "time": 7.67,
+   "who": "Customer",
+   "text": "ஆமா ஆமாங்க"
+  },
+  {
+   "time": 9.68,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழ மண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?"
+  },
+  {
+   "time": 14.71,
+   "who": "Customer",
+   "text": "ம் [வாங்கிருக்கேங்க என்ன]"
+  },
+  {
+   "time": 17.52,
+   "who": "Bot",
+   "text": "Sivakumar, உங்கள் EMI ₹25,111 இன்னும் pending ஆகிருக்கு. அதோட charges check bounce ₹27,113, additional finance ₹1,428, அப்புறம் collection effort ₹12,980. payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?"
+  },
+  {
+   "time": 37.34,
+   "who": "Customer",
+   "text": "பணம் இல்லைங்க அதான் பணம் கொஞ்சம் பிரச்சனை இருக்கு கொஞ்சம் [வரக்கூடிய தாமதமாகுது] late ஆகும் போல இருக்கு [இன்னொரு] வாரம் ஆவும் போல இருக்கு"
+  },
+  {
+   "time": 46.26,
+   "who": "Bot",
+   "text": "புரிந்தோடுது. பணம் கொஞ்சம் கஷ்டமா இருக்குன்னு சொல்றீங்க. 1 வாரம் ஆகும்ன்னு சொல்றீங்க. ஆனா 1 வாரம் கழிச்சு வரும்போது charges இன்னும் அதிகமாகிடும். இன்னிக்கு இல்லன்னா நாளைக்குள்ள arrange பண்ண முடியுமா?"
+  },
+  {
+   "time": 50.14,
+   "who": "Customer",
+   "text": "ஆ"
+  },
+  {
+   "time": 57.66,
+   "who": "Customer",
+   "text": "முடியாதுங்க"
+  },
+  {
+   "time": 60.24,
+   "who": "Bot",
+   "text": "புரியுது. உங்க account-ல ஏற்கனவே charges இருக்கு. Check bounce ₹27,113, additional finance ₹1,428, அப்புறம் collection effort ₹12,980 ரூபாய். Payment இன்னும் delay, ஆனா additional charges ஏறிட்டே இருக்கும். அதை தவிர்க்க please 1, 2 நாள்ல payment பண்ணிடுங்க. 1, 2 நாள்ல முடியுமா?"
+  },
+  {
+   "time": 82.84,
+   "who": "Customer",
+   "text": "[பாக்குறது எப்படின்னு] பாக்குறேன்"
+  },
+  {
+   "time": 85.80000000000001,
+   "who": "Bot",
+   "text": "சரி, புரியுது. ஆனா payment pending-ஆ இருந்தா உங்க CIBIL score பாதிக்கப்படலாம். அது future-ல loan வாங்கும்போது problem ஆகலாம். கொஞ்சம் try பண்ணி இன்னும் delay பண்ணாம பணம் கட்டிடுங்க. 1 வாரம் கழிச்சு பண்றதுக்கு பதிலா இப்பவே ஏதாச்சும் arrange பண்ண முடியுமா?"
+  },
+  {
+   "time": 100.92,
+   "who": "Customer",
+   "text": "ஒன்னும் பண்ண [முடியாது] நான் செய்யறேன் phone [பண்றேங்க]"
+  },
+  {
+   "time": 104.78,
+   "who": "Bot",
+   "text": "சரிங்க, ஒரு நிமிஷம். Okay, புரியுது. ஆனா ஒரு தடவை family இல்லன்னா friends கிட்ட கேட்டு கொஞ்சம் adjust பண்ணி பாருங்களேன். இன்னும் pending-ல வச்சுக்காம சீக்கிரமா close பண்ணிடுங்க. எப்ப கட்ட முடியும்னு ஒரு date சொல்ல முடியுமா?"
+  },
+  {
+   "time": 118.07,
+   "who": "Customer",
+   "text": "date சொல்ல முடியாதுங்க [பாக்குறேன்] முடிஞ்ச அளவுக்கு try பண்றேன் [சீக்கிரமா கட்டறேன்]"
+  },
+  {
+   "time": 123.36000000000001,
+   "who": "Bot",
+   "text": "சரி, புரியுது. ஆனா ஒரு குறிப்பிட்ட date சொன்னா என்னால என் team-க்கு update பண்ண முடியும். எவ்வளோ சீக்கிரம் arrange பண்ண முடியும்? இல்லன்னா ஒரு date மட்டும் சொல்லுங்க."
+  },
+  {
+   "time": 134.81,
+   "who": "Customer",
+   "text": "ஒரு வாரம் [ஆகுங்க] ஒரு வாரம் ஆகும் ஒரு வாரத்துக்குள்ள எப்ப வேணாலும் [கட்டுறேன்]"
+  },
+  {
+   "time": 140.06,
+   "who": "Bot",
+   "text": "புரிஞ்சுது. அப்போ நீங்க 1 வாரத்துக்குள்ள, அதாவது December 27-ஆம் தேதிக்குள்ள payment பண்ணிடுவீங்க, சரியா? உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். Online, UPI, cash இல்லைன்னா check. ஆனா December 27-ஆம் தேதி இல்லைன்னா, அதுக்கு முன்னாடியே கண்டிப்பா payment பண்ணிடுங்க."
+  },
+  {
+   "time": 167.24,
+   "who": "Bot",
+   "text": "சரி, இந்த number."
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 0
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 1
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "ஆ",
+     "ஆமா",
+     "ஆமா"
+    ],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமாங்க",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "ம்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "வாங்கிருக்கேங்க",
+      "reply": 3
+     },
+     {
+      "text": "என்ன",
+      "reply": 3
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "வாங்கிருக்காங்க எல்லா",
+     "வாங்கிய இருக்காங்க எல்லா",
+     "வாங்கிருக்கேங்க என்ன"
+    ],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "பணம்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லைங்க",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "அதான்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "பணம்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "கொஞ்சம்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "பிரச்சனை",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கு",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "கொஞ்சம்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "வரக்கூடிய",
+      "reply": 6
+     },
+     {
+      "text": "தாமதமாகுது",
+      "reply": 6
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "பணம் உடைய சாமந்தமாவது",
+     "மன உடைய தாமதமாவது",
+     "வரக்கூடிய தாமதமாகுது"
+    ],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "late",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "ஆகும்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "போல",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கு",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "இன்னொரு",
+      "reply": 6
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "இன்னொரு",
+     "இன்னொரு",
+     "இன்னும் ஒரு"
+    ],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "வாரம்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "ஆவும்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "போல",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கு",
+      "reply": 6
+     },
+     {
+      "text": "ஆ",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [],
+    "votes": 1,
+    "options": [
+     "ம் yeah",
+     "ஆமா ஆமா",
+     ""
+    ],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "முடியாதுங்க",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "பாக்குறது",
+      "reply": 11
+     },
+     {
+      "text": "எப்படின்னு",
+      "reply": 11
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பாக்குறேன் எப்படிதான்",
+     "பாக்குறது எப்படின்னு",
+     "பாக்குறது எப்படின்னு"
+    ],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "பாக்குறேன்",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   }
+  ],
+  [
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "good",
+     "",
+     ""
+    ],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "ஒன்னும்",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ண",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "முடியாது",
+      "reply": 13
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "முடியாது",
+     "முடியாது",
+     "முடியாதுங்க"
+    ],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "செய்யறேன்",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "phone",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "பண்றேங்க",
+      "reply": 13
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பண்றேங்க",
+     "பண்றாங்க",
+     "பண்றேங்க"
+    ],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "date",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்ல",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "முடியாதுங்க",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "பாக்குறேன்",
+      "reply": 14
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பார்க்கிற",
+     "பாக்குறேன்",
+     "பாக்குறேன்"
+    ],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "முடிஞ்ச",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "அளவுக்கு",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "try",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "பண்றேன்",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "சீக்கிரமா",
+      "reply": 14
+     },
+     {
+      "text": "கட்டறேன்",
+      "reply": 14
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "நிக்கிறமா கட்டேன்",
+     "விக்கிற மாட்டான்",
+     "சீக்கிரமா கட்டறேன்"
+    ],
+    "risk": "yes or no",
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "வாரம்",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "ஆகுங்க",
+      "reply": 15
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "ஆகுங்க",
+     "ஆங்க",
+     "ஆகுங்க"
+    ],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "வாரம்",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "ஆகும்",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "வாரத்துக்குள்ள",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "எப்ப",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "வேணாலும்",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "கட்டுறேன்",
+      "reply": 15
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "கட்டுறான் okay ஓ",
+     "கட்டுறான் ஆஹ்",
+     "கட்டுறேன்"
+    ],
+    "risk": "yes or no",
+    "reply": 15
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "hello ஆ ஆமா ஆமாங்க ம் வாங்கிருக்காங்க எல்லா பணம் இல்லைங்க அதான் பணம் கொஞ்சம் பிரச்சனை இருக்கு கொஞ்சம் பணம் உடைய சாமந்தமாவது late ஆகும் போல இருக்கு இன்னொரு வாரம் ஆவும் போல இருக்கு ஆ ம் yeah முடியாதுங்க பாக்குறேன் எப்படிதான் பாக்குறேன்",
+   "good ஒன்னும் பண்ண முடியாது நான் செய்யறேன் phone பண்றேங்க date சொல்ல முடியாதுங்க பார்க்கிற முடிஞ்ச அளவுக்கு try பண்றேன் நிக்கிறமா கட்டேன் ஒரு வாரம் ஆகுங்க ஒரு வாரம் ஆகும் ஒரு வாரத்துக்குள்ள எப்ப வேணாலும் கட்டுறான் okay ஓ"
+  ],
+  "kili long": [
+   "hello ஆமா ஆமா ஆமாங்க உம் வாங்கிய இருக்காங்க எல்லா பணம் இல்லைங்க அதான் பணம் கொஞ்சம் பிரச்சனை இருக்கு கொஞ்சம் மன உடைய தாமதமாவது late ஆகும் போல இருக்கு இன்னொரு வாரம் ஆவும் போல இருக்கு ஆமா ஆமா முடியாதுங்க பாக்குறது எப்படின்னு பாக்குறேன்",
+   "ஒன்னும் பண்ண முடியாது நான் செய்யறேன் phone பண்றாங்க date சொல்ல முடியாதுங்க பாக்குறேன் முடிஞ்ச அளவுக்கு try பண்றேன் விக்கிற மாட்டான் ஒரு வாரம் ஆங்க ஒரு வாரம் ஆகும் ஒரு வாரத்துக்குள்ள எப்ப வேணாலும் கட்டுறான் ஆஹ்"
+  ],
+  "sarvam long": [
+   "ஹலோ ஆமா ஆமா ஆமாங்க ம் வாங்கிருக்கேங்க என்ன பணம் இல்லைங்க அதான் பணம் கொஞ்சம் பிரச்சனையா இருக்கு கொஞ்சம் வரக்கூடிய தாமதமாகுது லேட் ஆகும் போல இருக்கு இன்னும் ஒரு வாரம் ஆகும் போல இருக்கு முடியாதுங்க பாக்குறது எப்படின்னு பாக்குறேன்",
+   "ஒன்னும் பண்ண முடியாதுங்க நான் செய்றேன் போன் பண்றேங்க டேட்டு சொல்ல முடியாதுங்க பாக்குறேன் முடிஞ்ச அளவுக்கு ட்ரை பண்றேன் சீக்கிரமா கட்டறேன் ஒரு வாரம் ஆகுங்க ஒரு வாரம் ஆகும் ஒரு வாரத்துக்குள்ள எப்ப வேணாலும் கட்டுறேன்"
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+Call: call_cb0aea36f83c
+All texts agree on 59 of 100 words.
+[ ] = not sure, the texts differ here
+
+[0:00] Bot: வணக்கம், நான் Kaveri Hospital-ல இருந்து பேசுறோம். சமீபத்துல எங்களோட medical camp-ல கலந்துகிட்டீங்களா?
+[0:01] Customer: [madam]
+[0:07] Customer: [எஸ் பண்ணுறேன்]
+[0:09] Bot: ஒரு சின்ன விஷயம் சொல்லணும். நீங்க எங்களோட medical camp-ல கலந்துகிட்டப்போ, எடுத்த screening report தொடர்பா உங்களை contact பண்ணியிருக்கோம்.
+[0:18] Customer: ok
+[0:19] Bot: உங்க screening report-ல blood sugar கொஞ்சம் அதிகமா தெரியுது. ஒரு தடவை doctor-கிட்ட காட்டிக்கிட்டா நல்லது. appointment arrange பண்ணட்டுமா?
+[0:27] Customer: ok புக் பண்ணி [கொடுங்க]
+[0:29] Bot: சரிங்க, நல்லது. உங்களுக்கு எந்த ஊர்ல இருக்கிற Kaveri Hospital-க்கு போறது வசதியா இருக்கும்?
+[0:37] Customer: [இங்கே திருச்சியில்] எத்தன branch [இருக்கு]
+[0:40] Bot: அங்க நமக்கு branch இல்லைங்க. Chennai, Trichy, Salem, Hosur, Tirunelveli, Bengaluru-ல இருக்கு. இதுல எது வசதியா இருக்கும்?
+[0:49] Customer: திருநெல்வேலி லா இல்ல [நாங்க] திருச்சிங்க [தான்] பாக்கணும்
+[0:53] Bot: சரிங்க, Trichy-இல் Thennur, Cantonment, Heart City, Ma. Kaveri-ன்னு 4 branch இருக்குங்க. இதுல எந்த branch உங்களுக்கு வசதியா இருக்கும்?
+[1:03] Customer: [மாக்காவேலியில் பார்க்கணும்]
+[1:05] Bot: சரிங்க, நல்லது. எந்த date-ல appointment வேணும்?
+[1:10] Customer: எனக்கு
+[1:12] Customer: எந்த doctor [இருப்பாங்க சிபில்]
+[1:13] Customer: [ப்ரோ]
+[1:14] Bot: Okay, எந்த date-ல appointment வேணும்?
+[1:17] Customer: இல்ல ma'am [sugar க்கு] என்ன doctor இருக்காங்க
+[1:20] Bot: ம், புரியுது. நீங்க எந்த date-ல வர வசதியா இருக்கும்னு சொல்ல முடியுமா?
+[1:26] Customer: ma'am எந்த doctor இருக்காங்கன்னு [கேட்குறேன் sugar-க்கு]
+[1:29] Bot: அது உங்க report-ஐப் பொறுத்துதான் சொல்ல முடியும். எந்த treatment தேவை, ஏதாவது medicines தேவையா என்பதெல்லாம் doctor உங்க report-ஐயும் medical history-யும் பார்த்துட்டுதான் சொல்ல முடியும். நான் உங்களுக்கு doctor appointment arrange பண்ண உதவுறேன், வேண்டுமா?
+[1:43] Customer: சேரிங்க ma'am saturday appointment இருக்கா
+[1:46] Bot: சரிங்க, நல்லது. எந்த date-ல appointment வேணும்?
+[1:50] Customer: saturday saturday
+[1:52] Bot: Okay, எந்த நேரத்துல வர வசதியா இருக்கும்? காலையிலயா, evening-ஆ?
+[1:59] Customer: evening [appointment குடுங்க ma'am]
+[2:01] Bot: மன்னிக்கவும், நீங்க என்ன சொல்ல வரீங்கன்னு எனக்கு சரியா புரியலையே.
+[2:04] Customer: evening evening appointment குடுங்க
+[2:07] Bot: Okay sir, Saturday evening. Ma, Kaveri location-ல appointment preference note பண்ணிக்கிறேன், சரிங்களா?
+[2:14] Customer: [சரிங்க ma'am]
+[2:16] Bot: சரிங்க, note பண்ணிட்டோம். எங்க executive call பண்ணி slot confirm பண்ணுவாங்க. வேற ஏதாவது தெரிஞ்சுக்கணுமா?
+[2:23] Customer: [evening] ma'am
+[2:25] Bot: சரிங்க, ரொம்ப நன்றி. Health-ஐ நல்லா பார்த்துக்கோங்க. வணக்கம்.
+[2:27] Customer: [ok] ma'am
+
+Listen to these first (a number, a day or a yes/no differs):
+[0:01] number: hello eight போடுங்க | madam எஸ் சொல்றேன் | madam எஸ் பண்ணுறேன்
+[1:26] yes or no: கேக்கு wash ல இருக்கு yeah ம் | கேட்கலாம் sugar க்கு | கேட்குறேன் sugar-க்கு
+[2:14] yes or no: செரிங்க ma'am இல்ல | சரிங்கம்மா evening | சரிங்க ma'am evening

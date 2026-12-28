@@ -1,0 +1,894 @@
+{
+ "call": "call_cb0aea36f83c",
+ "folder": "bad calls",
+ "seconds": 148.8,
+ "agree": 59,
+ "lines": [
+  {
+   "time": 0.4,
+   "who": "Bot",
+   "text": "வணக்கம், நான் Kaveri Hospital-ல இருந்து பேசுறோம். சமீபத்துல எங்களோட medical camp-ல கலந்துகிட்டீங்களா?"
+  },
+  {
+   "time": 1.21,
+   "who": "Customer",
+   "text": "[madam]"
+  },
+  {
+   "time": 7.45,
+   "who": "Customer",
+   "text": "[எஸ் பண்ணுறேன்]"
+  },
+  {
+   "time": 9.46,
+   "who": "Bot",
+   "text": "ஒரு சின்ன விஷயம் சொல்லணும். நீங்க எங்களோட medical camp-ல கலந்துகிட்டப்போ, எடுத்த screening report தொடர்பா உங்களை contact பண்ணியிருக்கோம்."
+  },
+  {
+   "time": 18.94,
+   "who": "Customer",
+   "text": "ok"
+  },
+  {
+   "time": 19.02,
+   "who": "Bot",
+   "text": "உங்க screening report-ல blood sugar கொஞ்சம் அதிகமா தெரியுது. ஒரு தடவை doctor-கிட்ட காட்டிக்கிட்டா நல்லது. appointment arrange பண்ணட்டுமா?"
+  },
+  {
+   "time": 27.35,
+   "who": "Customer",
+   "text": "ok புக் பண்ணி [கொடுங்க]"
+  },
+  {
+   "time": 29.7,
+   "who": "Bot",
+   "text": "சரிங்க, நல்லது. உங்களுக்கு எந்த ஊர்ல இருக்கிற Kaveri Hospital-க்கு போறது வசதியா இருக்கும்?"
+  },
+  {
+   "time": 37.46,
+   "who": "Customer",
+   "text": "[இங்கே திருச்சியில்] எத்தன branch [இருக்கு]"
+  },
+  {
+   "time": 40.2,
+   "who": "Bot",
+   "text": "அங்க நமக்கு branch இல்லைங்க. Chennai, Trichy, Salem, Hosur, Tirunelveli, Bengaluru-ல இருக்கு. இதுல எது வசதியா இருக்கும்?"
+  },
+  {
+   "time": 49.62,
+   "who": "Customer",
+   "text": "திருநெல்வேலி லா இல்ல [நாங்க] திருச்சிங்க [தான்] பாக்கணும்"
+  },
+  {
+   "time": 53.46,
+   "who": "Bot",
+   "text": "சரிங்க, Trichy-இல் Thennur, Cantonment, Heart City, Ma. Kaveri-ன்னு 4 branch இருக்குங்க. இதுல எந்த branch உங்களுக்கு வசதியா இருக்கும்?"
+  },
+  {
+   "time": 63.35,
+   "who": "Customer",
+   "text": "[மாக்காவேலியில் பார்க்கணும்]"
+  },
+  {
+   "time": 65.66000000000001,
+   "who": "Bot",
+   "text": "சரிங்க, நல்லது. எந்த date-ல appointment வேணும்?"
+  },
+  {
+   "time": 70.2,
+   "who": "Customer",
+   "text": "எனக்கு"
+  },
+  {
+   "time": 72.09,
+   "who": "Customer",
+   "text": "எந்த doctor [இருப்பாங்க சிபில்]"
+  },
+  {
+   "time": 73.75,
+   "who": "Customer",
+   "text": "[ப்ரோ]"
+  },
+  {
+   "time": 74.34,
+   "who": "Bot",
+   "text": "Okay, எந்த date-ல appointment வேணும்?"
+  },
+  {
+   "time": 77.27,
+   "who": "Customer",
+   "text": "இல்ல ma'am [sugar க்கு] என்ன doctor இருக்காங்க"
+  },
+  {
+   "time": 80.34,
+   "who": "Bot",
+   "text": "ம், புரியுது. நீங்க எந்த date-ல வர வசதியா இருக்கும்னு சொல்ல முடியுமா?"
+  },
+  {
+   "time": 86.04,
+   "who": "Customer",
+   "text": "ma'am எந்த doctor இருக்காங்கன்னு [கேட்குறேன் sugar-க்கு]"
+  },
+  {
+   "time": 89.82000000000001,
+   "who": "Bot",
+   "text": "அது உங்க report-ஐப் பொறுத்துதான் சொல்ல முடியும். எந்த treatment தேவை, ஏதாவது medicines தேவையா என்பதெல்லாம் doctor உங்க report-ஐயும் medical history-யும் பார்த்துட்டுதான் சொல்ல முடியும். நான் உங்களுக்கு doctor appointment arrange பண்ண உதவுறேன், வேண்டுமா?"
+  },
+  {
+   "time": 103.16,
+   "who": "Customer",
+   "text": "சேரிங்க ma'am saturday appointment இருக்கா"
+  },
+  {
+   "time": 106.2,
+   "who": "Bot",
+   "text": "சரிங்க, நல்லது. எந்த date-ல appointment வேணும்?"
+  },
+  {
+   "time": 110.71,
+   "who": "Customer",
+   "text": "saturday saturday"
+  },
+  {
+   "time": 112.98,
+   "who": "Bot",
+   "text": "Okay, எந்த நேரத்துல வர வசதியா இருக்கும்? காலையிலயா, evening-ஆ?"
+  },
+  {
+   "time": 119.06,
+   "who": "Customer",
+   "text": "evening [appointment குடுங்க ma'am]"
+  },
+  {
+   "time": 121.62,
+   "who": "Bot",
+   "text": "மன்னிக்கவும், நீங்க என்ன சொல்ல வரீங்கன்னு எனக்கு சரியா புரியலையே."
+  },
+  {
+   "time": 124.63,
+   "who": "Customer",
+   "text": "evening evening appointment குடுங்க"
+  },
+  {
+   "time": 127.98000000000002,
+   "who": "Bot",
+   "text": "Okay sir, Saturday evening. Ma, Kaveri location-ல appointment preference note பண்ணிக்கிறேன், சரிங்களா?"
+  },
+  {
+   "time": 134.65,
+   "who": "Customer",
+   "text": "[சரிங்க ma'am]"
+  },
+  {
+   "time": 136.3,
+   "who": "Bot",
+   "text": "சரிங்க, note பண்ணிட்டோம். எங்க executive call பண்ணி slot confirm பண்ணுவாங்க. வேற ஏதாவது தெரிஞ்சுக்கணுமா?"
+  },
+  {
+   "time": 143.32,
+   "who": "Customer",
+   "text": "[evening] ma'am"
+  },
+  {
+   "time": 145.12,
+   "who": "Bot",
+   "text": "சரிங்க, ரொம்ப நன்றி. Health-ஐ நல்லா பார்த்துக்கோங்க. வணக்கம்."
+  },
+  {
+   "time": 147.48,
+   "who": "Customer",
+   "text": "[ok] ma'am"
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "மேடம்",
+      "reply": 0
+     },
+     {
+      "text": "எஸ்",
+      "reply": 1
+     },
+     {
+      "text": "பண்ணுறேன்",
+      "reply": 1
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "hello eight போடுங்க",
+     "madam எஸ் சொல்றேன்",
+     "மேடம் எஸ் பண்ணுறேன்"
+    ],
+    "risk": "number",
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "ok",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "ok",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "புக்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணி",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "கொடுங்க",
+      "reply": 3
+     },
+     {
+      "text": "இங்கே",
+      "reply": 4
+     },
+     {
+      "text": "திருச்சியில்",
+      "reply": 4
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "குடுங்க ம் friction ல",
+     "குடுங்க இங்க திருச்சில",
+     "கொடுங்க இங்கே திருச்சியில்"
+    ],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "எத்தன",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "branch",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கு",
+      "reply": 4
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "இருக்கு",
+     "இருக்கு",
+     "இருக்குது"
+    ],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "திருநெல்வேலி",
+      "reply": 5
+     },
+     {
+      "text": "லா",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "நாங்க",
+      "reply": 5
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "நாங்க",
+     "நாங்க",
+     "நான்"
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "திருச்சிங்க",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "தான்",
+      "reply": 5
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "தான்",
+     "",
+     "தான்"
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "பாக்கணும்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "மாக்காவேலியில்",
+      "reply": 7
+     },
+     {
+      "text": "பார்க்கணும்",
+      "reply": 7
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "thank you மாக்காவிகளை பாக்கணும் ஆ",
+     "மாக்கா வேல பாக்கணும்",
+     "மாக்காவேலியில் பார்க்கணும்"
+    ],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "எனக்கு",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "எந்த",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "doctor",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "இருப்பாங்க",
+      "reply": 10
+     },
+     {
+      "text": "சிபில்",
+      "reply": 10
+     },
+     {
+      "text": "ப்ரோ",
+      "reply": 11
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "எடுப்பாங்க கிழக்கு",
+     "இருப்பாங்க சிபெர்க்கு",
+     "இருப்பாங்க சிபில் ப்ரோ"
+    ],
+    "risk": null,
+    "reply": 10
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "ma'am",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "sugar",
+      "reply": 12
+     },
+     {
+      "text": "க்கு",
+      "reply": 12
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "sugar க்கு",
+     "sugar க்கு",
+     "சுகருக்கு"
+    ],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "என்ன",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "doctor",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்காங்க",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "ok",
+     "",
+     ""
+    ],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "ma'am",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "எந்த",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "doctor",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்காங்கன்னு",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "கேட்குறேன்",
+      "reply": 14
+     },
+     {
+      "text": "சுகருக்கு",
+      "reply": 14
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "கேக்கு wash ல இருக்கு yeah ம்",
+     "கேட்கலாம் sugar க்கு",
+     "கேட்குறேன் சுகருக்கு"
+    ],
+    "risk": "yes or no",
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "சேரிங்க",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "ma'am",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "saturday",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "appointment",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கா",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "saturday",
+      "reply": 19
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 19
+   },
+   {
+    "words": [
+     {
+      "text": "saturday",
+      "reply": 19
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 19
+   },
+   {
+    "words": [
+     {
+      "text": "evening",
+      "reply": 20
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 20
+   },
+   {
+    "words": [
+     {
+      "text": "appointment",
+      "reply": 20
+     },
+     {
+      "text": "குடுங்க",
+      "reply": 20
+     },
+     {
+      "text": "ma'am",
+      "reply": 20
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "அக்கா நீ குடுங்கம்மா",
+     "appointment குடுங்க ma'am",
+     "அப்பாயின்மெண்ட் கொடுங்க மேம்"
+    ],
+    "risk": null,
+    "reply": 20
+   },
+   {
+    "words": [
+     {
+      "text": "evening",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "evening",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "appointment",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "குடுங்க",
+      "reply": 21
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 21
+   },
+   {
+    "words": [
+     {
+      "text": "சரிங்க",
+      "reply": 22
+     },
+     {
+      "text": "மேம்",
+      "reply": 22
+     },
+     {
+      "text": "ஈவினிங்",
+      "reply": 23
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "செரிங்க ma'am இல்ல",
+     "சரிங்கம்மா evening",
+     "சரிங்க மேம் ஈவினிங்"
+    ],
+    "risk": "yes or no",
+    "reply": 22
+   },
+   {
+    "words": [
+     {
+      "text": "ma'am",
+      "reply": 23
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 23
+   },
+   {
+    "words": [
+     {
+      "text": "ok",
+      "reply": 24
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "ok",
+     "okay",
+     "ஓகேங்க"
+    ],
+    "risk": null,
+    "reply": 24
+   },
+   {
+    "words": [
+     {
+      "text": "ma'am",
+      "reply": 24
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 24
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "hello eight போடுங்க ok ok புக் பண்ணி குடுங்க ம் friction ல எத்தன branch இருக்கு திருநெல்வேலி லா இல்ல நாங்க திருச்சிங்க தான் பாக்கணும் thank you மாக்காவிகளை பாக்கணும் ஆ எனக்கு எந்த doctor எடுப்பாங்க கிழக்கு",
+   "இல்ல ma'am sugar க்கு என்ன doctor இருக்காங்க ok ma'am எந்த doctor இருக்காங்கன்னு கேக்கு wash ல இருக்கு yeah ம் சேரிங்க ma'am saturday appointment இருக்கா saturday saturday evening அக்கா நீ குடுங்கம்மா evening evening appointment குடுங்க செரிங்க ma'am இல்ல ma'am ok ma'am"
+  ],
+  "kili long": [
+   "madam எஸ் சொல்றேன் ok ok புக் பண்ணிக் குடுங்க இங்க திருச்சில எத்தன branch இருக்கு திருநெல்வேலிலா இல்ல நாங்க திருச்சில பாக்கணும் மாக்கா வேல பாக்கணும் எனக்கு எந்த doctor ல இருப்பாங்க சிபெர்க்கு",
+   "இல்ல ma'am sugar க்கு எந்த doctor இருக்காங்க ma'am எந்த doctor இருக்காங்கன்னு கேட்கலாம் sugar க்கு சரிங்க ma'am saturday appointment இருக்கா saturday saturday evening appointment குடுங்க ma'am evening evening appointment குடுங்க சரிங்கம்மா evening ma'am okay ma'am"
+  ],
+  "sarvam long": [
+   "மேடம் எஸ் பண்ணுறேன் ஓகே ஓகே புக் பண்ணி கொடுங்க இங்கே திருச்சியில் எத்தனை பிரான்ச் இருக்குது திருநெல்வேலியிலா இல்லை நான் திருச்சில தான் பார்க்கணும் மாக்காவேலியில் பார்க்கணும் எனக்கு எந்த டாக்டர் இருப்பாங்க சிபில் ப்ரோ",
+   "இல்லை மேம் சுகருக்கு எந்த டாக்டர் இருக்காங்க மேம் எந்த டாக்டர் இருக்காங்கன்னு கேட்குறேன் சுகருக்கு சரிங்க மேம் சாட்டர்டே அப்பாயின்மெண்ட் இருக்கா சாட்டர்டே சாட்டர்டே ஈவினிங் அப்பாயின்மெண்ட் கொடுங்க மேம் ஈவினிங் ஈவினிங் அப்பாயின்மெண்ட் கொடுங்க சரிங்க மேம் ஈவினிங் மேம் ஓகேங்க மேம்"
+  ]
+ }
+}

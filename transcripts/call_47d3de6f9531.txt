@@ -1,0 +1,28 @@
+Call: call_47d3de6f9531
+All texts agree on 61 of 100 words.
+[ ] = not sure, the texts differ here
+
+[0:00] Bot: வணக்கம். நான் Chola Finance-லிருந்து call பண்றேன். நான் Govindaraj அவர்களிடம் பேசுகிறேனா?
+[0:09] Customer: hello
+[0:11] Bot: சரி, நீங்க சோழமண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?
+[0:17] Customer: ஆமா madam
+[0:19] Bot: கோவிந்தராஜ், உங்க EMI ₹46,071 இன்னும் pending-ஆ இருக்கு. அதோட charges, check bounce ₹4,500, additional finance ₹568, அப்புறம் collection effort ₹1,198. Payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?
+[0:21] Customer: [சொல்லுங்கள் madam]
+[0:38] Customer: medical [issues madam]
+[0:40] Bot: மன்னிக்கணும், சரியா கேக்கல, கொஞ்சம் மறுபடி சொல்றீங்களா?
+[0:44] Customer: medical
+[0:45] Customer: issues madam
+[0:47] Bot: இது கேட்டு ரொம்ப வருத்தமா இருக்கு. அவங்க சீக்கிரம் குணமாகணும். உங்க situation நல்லா புரியுது. உங்களுக்கு comfortable-ஆ இருக்கும்போது எப்போ payment பண்ண முடியும்னு ஒரு date மட்டும் சொல்லுங்க. நான் என் team-க்கு update பண்ணிடுறேன்.
+[0:51] Customer: [செரி]
+[0:59] Customer: ஒரு [twenty] two [பண்ணிக்கலாம்] ma'am
+[1:03] Bot: சரி, அப்போ நீங்க 20 second-குள்ள payment பண்ணிடுவீங்க, சரியா? உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். Online, UPI, cash இல்லைன்னா, check. ஆனா 20 second இல்லைன்னா, அதுக்கு முன்னாடியே கண்டிப்பா payment பண்ணிடுங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? Family-ல யாரோடதாவது, இல்லைன்னா உங்க office number மாதிரி?
+[1:04] Customer: twenty two
+[1:07] Customer: [ஆமா madam]
+[1:16] Customer: ok ok madam
+[1:23] Customer: [எதுங்க] madam
+[1:25] Bot: Okay, பரவாயில்ல. நீங்க 20 second-குள்ள payment பண்ணிடுவீங்க, சரியா? நான் என் team-க்கு அதே update பண்றேன். அப்புறம் future loan சம்பந்தமா ஏதாவது information வேணும்னா, Sola One app-ஐ use பண்ணிக்கலாம். Thank you. நல்ல நாளா இருக்கட்டும்.
+[1:29] Customer: ok ok ok
+[1:32] Customer: [ok ok]
+
+Listen to these first (a number, a day or a yes/no differs):
+[0:59] number: டொண்ட்டி | twenty | twenty

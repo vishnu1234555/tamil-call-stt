@@ -1,0 +1,740 @@
+{
+ "call": "call_ff1c2463973e",
+ "folder": "bad calls",
+ "seconds": 107.7,
+ "agree": 53,
+ "lines": [
+  {
+   "time": 0.36,
+   "who": "Bot",
+   "text": "வணக்கம். நான் Kaveri Hospital-ல இருந்து பேசுறோம். சமீபத்துல எங்களோட medical camp-ல கலந்துக்கிட்டீங்களா?"
+  },
+  {
+   "time": 7.77,
+   "who": "Customer",
+   "text": "ஆமா"
+  },
+  {
+   "time": 9.540000000000001,
+   "who": "Bot",
+   "text": "Okay sir, ரொம்ப நன்றி. உங்க screening report-ல blood sugar கொஞ்சம் அதிகமா தெரியுது. ஒரு தடவை doctor-கிட்ட காட்டிக்கிட்டா நல்லது. appointment arrange பண்ணட்டுமா?"
+  },
+  {
+   "time": 15.35,
+   "who": "Customer",
+   "text": "i'm"
+  },
+  {
+   "time": 19.03,
+   "who": "Customer",
+   "text": "[எப்போ வந்து பார்த்தேன் நான் கேம்ப்ல]"
+  },
+  {
+   "time": 22.24,
+   "who": "Bot",
+   "text": "சமீபத்தில் Kaveri Hospital நடத்தும் general medical camp-க்குங்க, அதுல நீங்க கலந்துக்கிட்டீங்களா?"
+  },
+  {
+   "time": 30.39,
+   "who": "Customer",
+   "text": "என்னைக்கு [date ல] நான் அந்த [camp-ன்னு சொல்லுங்க] நான் ரெண்டு மூணு [கேம்ப்ல கலந்துக்கிட்டேன்]"
+  },
+  {
+   "time": 35.36,
+   "who": "Bot",
+   "text": "October 26 எப்படி நடந்துச்சு?"
+  },
+  {
+   "time": 38.68,
+   "who": "Customer",
+   "text": "ஆமா"
+  },
+  {
+   "time": 40.6,
+   "who": "Customer",
+   "text": "ம்"
+  },
+  {
+   "time": 46.84,
+   "who": "Customer",
+   "text": "ஆமா நான் [வந்தேன்] சொல்லுங்க"
+  },
+  {
+   "time": 49.66,
+   "who": "Bot",
+   "text": "உங்கள் screening report-ல blood sugar கொஞ்சம் அதிகமா தெரியுது. ஒரு தடவை doctor-கிட்ட காட்டிக்கிட்டா நல்லது. appointment arrange பண்ணட்டுமா?"
+  },
+  {
+   "time": 55.77,
+   "who": "Customer",
+   "text": "[இல்ல]"
+  },
+  {
+   "time": 57.27,
+   "who": "Customer",
+   "text": "நான் அன்னைக்கு கேக்கும்போது [எல்லாம் normal-ஆ] இருக்குன்னா [தான்] சொன்னாங்க"
+  },
+  {
+   "time": 61.74,
+   "who": "Bot",
+   "text": "ஆமாங்க, புரியுது. உங்களுக்கு இப்போ எந்த symptoms-உம் இல்லாம இருக்கலாம். ஆனாலும் சில நேரங்களில் blood sugar level அதிகமா இருந்தாலும், symptoms தெரியாம இருக்கலாம். அதனால ஒரு தடவை doctor-கிட்ட report-ஐ காட்டி, consultation எடுத்துக்கிட்டா நல்லது. appointment arrange பண்ணட்டுமா?"
+  },
+  {
+   "time": 77.53,
+   "who": "Customer",
+   "text": "இல்ல அன்னைக்கு blood [test-ஏ] எனக்கு normal [மாதிரி வந்துச்சு ஹையா] இருக்க மாதிரி [யாரும் எதுவும் சொல்லலையே]"
+  },
+  {
+   "time": 83.72000000000001,
+   "who": "Bot",
+   "text": "ஓ, அப்படிங்களா? இங்க record-ல நீங்க."
+  },
+  {
+   "time": 85.66,
+   "who": "Customer",
+   "text": "ஆமா"
+  },
+  {
+   "time": 87.96000000000001,
+   "who": "Bot",
+   "text": "எங்க record-ல நீங்க blood test கொடுத்திருக்கீங்கன்னு இருக்குங்க. அதை பார்த்துதான் உங்களுக்கு call பண்ணோம்."
+  },
+  {
+   "time": 95.48,
+   "who": "Customer",
+   "text": "[குடுத்துருந்தேன்] ஆனா [normal ஆ] தானே இருக்கு எனக்கு"
+  },
+  {
+   "time": 99.32000000000001,
+   "who": "Bot",
+   "text": "சரிங்க, அப்போ எங்களோட appointment team உங்க record-ஐ check பண்ணிட்டு உங்களை contact பண்ணுவாங்க. சரிங்க, ரொம்ப நன்றி. Health-ஐ நல்லா பாத்துக்கோங்க. வணக்கம்."
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "ம் ம்",
+     "",
+     ""
+    ],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 3
+     },
+     {
+      "text": "i'm",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "எப்போ",
+      "reply": 6
+     },
+     {
+      "text": "வந்து",
+      "reply": 6
+     },
+     {
+      "text": "பார்த்தேன்",
+      "reply": 6
+     },
+     {
+      "text": "நான்",
+      "reply": 6
+     },
+     {
+      "text": "கேம்ப்ல",
+      "reply": 6
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "not busy then i would get confidence எப்ப வந்து பாத்தேன்னா camp ல",
+     "எப்ப வந்து பாத்தேன் நான் camp ல",
+     "எப்போ வந்து பார்த்தேன் நான் கேம்ப்ல"
+    ],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "என்னைக்கு",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "date",
+      "reply": 7
+     },
+     {
+      "text": "ல",
+      "reply": 7
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "date ல",
+     "date ல",
+     "டேட்ல"
+    ],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 7
+     },
+     {
+      "text": "அந்த",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "கேம்ப்ன்னு",
+      "reply": 7
+     },
+     {
+      "text": "சொல்லுங்க",
+      "reply": 7
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "camp ன்னு சொல்லுமா",
+     "camp உன்னு சொல்லுங்க",
+     "கேம்ப்ன்னு சொல்லுங்க"
+    ],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "ரெண்டு",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "மூணு",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "கேம்ப்ல",
+      "reply": 7
+     },
+     {
+      "text": "கலந்துக்கிட்டேன்",
+      "reply": 7
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "camp ல சொல்லுங்க",
+     "camp ல குழந்தை",
+     "கேம்ப்ல கலந்துக்கிட்டேன்"
+    ],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 9
+     },
+     {
+      "text": "ம்",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "வந்தேன்",
+      "reply": 11
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "அன்பன்",
+     "வந்தேன்",
+     "வந்தேன்"
+    ],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்க",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 12
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "ம்",
+     "இல்ல",
+     "இல்ல"
+    ],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "அன்னைக்கு",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "கேக்கும்போது",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "எல்லாம்",
+      "reply": 13
+     },
+     {
+      "text": "நார்மலா",
+      "reply": 13
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "என்ன normal ஆ",
+     "எல்லாம் normal ஆ",
+     "எல்லாம் நார்மலா"
+    ],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்குன்னா",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "தான்",
+      "reply": 13
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "",
+     "தான்",
+     "தான்"
+    ],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "சொன்னாங்க",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "அன்னைக்கு",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "blood",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "டெஸ்ட்டே",
+      "reply": 14
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "test ஏ",
+     "touch ஏ",
+     "டெஸ்ட்டே"
+    ],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "எனக்கு",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "normal",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "மாதிரி",
+      "reply": 14
+     },
+     {
+      "text": "வந்துச்சு",
+      "reply": 14
+     },
+     {
+      "text": "ஹையா",
+      "reply": 14
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "மாதிரி வந்துச்சு high ஆ",
+     "தானே வந்துச்சு high ஆ",
+     "மாதிரி வந்துச்சு ஹையா"
+    ],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்க",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "மாதிரி",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "யாரும்",
+      "reply": 14
+     },
+     {
+      "text": "எதுவும்",
+      "reply": 14
+     },
+     {
+      "text": "சொல்லலையே",
+      "reply": 14
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "ஆதார் சொல்லவே",
+     "ஆகுற இது சொல்லவே",
+     "யாரும் எதுவும் சொல்லலையே"
+    ],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "குடுத்துருந்தேன்",
+      "reply": 17
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "குடுத்துடுங்க",
+     "குடுத்துருந்தேன்",
+     "கொடுத்துருந்தேன்"
+    ],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "ஆனா",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "normal",
+      "reply": 17
+     },
+     {
+      "text": "ஆ",
+      "reply": 17
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "normal ஆ",
+     "normal ஆ",
+     "நார்மலா"
+    ],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "தானே",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கு",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "எனக்கு",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "ம் ம் ஆமா i'm not busy then i would get confidence எப்ப வந்து பாத்தேன்னா camp ல என்னைக்கு date ல நான் அந்த camp ன்னு சொல்லுமா நான் ரெண்டு மூணு camp ல சொல்லுங்க ஆமா ம் ஆமா நான் அன்பன் சொல்லுங்க",
+   "ம் நான் அன்னைக்கு கேக்கும்போது என்ன normal ஆ இருக்குன்னா சொன்னாங்க இல்ல அன்னைக்கு blood test ஏ எனக்கு normal மாதிரி வந்துச்சு high ஆ இருக்க மாதிரி ஆதார் சொல்லவே ஆமா குடுத்துடுங்க ஆனா normal ஆ தானே இருக்கு எனக்கு"
+  ],
+  "kili long": [
+   "ஆமா எப்ப வந்து பாத்தேன் நான் camp ல என்னைக்கு date ல நடந்த camp உன்னு சொல்லுங்க நான் ரெண்டு மூணு camp ல குழந்தை ஆமா ஆமா நான் வந்தேன் சொல்லுங்க",
+   "இல்ல நான் அன்னைக்கு கேக்கும்போது எல்லாம் normal ஆ இருக்குன்னு தான் சொன்னாங்க இல்ல அன்னைக்கு blood touch ஏ எனக்கு normal தானே வந்துச்சு high ஆ இருக்க மாதிரி ஆகுற இது சொல்லவே ஆமா குடுத்துருந்தேன் ஆனா normal ஆ தானே இருக்கு எனக்கு"
+  ],
+  "sarvam long": [
+   "ஆமாம் எப்போ வந்து பார்த்தேன் நான் கேம்ப்ல என்னைக்கு டேட்ல நடந்த கேம்ப்ன்னு சொல்லுங்க நான் ரெண்டு மூணு கேம்ப்ல கலந்துக்கிட்டேன் ஆமாம் ஆமாம் நான் வந்தேன் சொல்லுங்க",
+   "இல்ல நான் அன்னைக்கு கேட்கும்போது எல்லாம் நார்மலா இருக்குன்னு தான் சொன்னாங்க இல்ல அன்னைக்கு பிளட் டெஸ்ட்டே எனக்கு நார்மல் மாதிரி வந்துச்சு ஹையா இருக்க மாதிரி யாரும் எதுவும் சொல்லலையே ஆமா கொடுத்துருந்தேன் ஆனா நார்மலா தானே இருக்கு எனக்கு"
+  ]
+ }
+}

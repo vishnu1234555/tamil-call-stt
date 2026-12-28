@@ -1,0 +1,305 @@
+{
+ "call": "call_f30d19fc46f7",
+ "folder": "good calls",
+ "seconds": 63.0,
+ "agree": 84,
+ "lines": [
+  {
+   "time": 0.42000000000000004,
+   "who": "Bot",
+   "text": "வணக்கம். நான் Zola Finance-லிருந்து call பண்றேன். நான் Shaik அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 6.2,
+   "who": "Customer",
+   "text": "ஆமா சொல்லுங்க"
+  },
+  {
+   "time": 8.34,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழ மண்டலம்ல ஒரு loan against property வாங்கி இருந்தீங்க தானே?"
+  },
+  {
+   "time": 13.27,
+   "who": "Customer",
+   "text": "ஆமா [ஆமா]"
+  },
+  {
+   "time": 15.700000000000001,
+   "who": "Bot",
+   "text": "Shayik, உங்கள் EMI ₹1,33,623 இன்னும் pending-ஆக இருக்கு. அதோட charges, check bounce ₹1,09,876, additional finance ₹84,494, அப்புறம் collection effort ₹34,000."
+  },
+  {
+   "time": 30.71,
+   "who": "Customer",
+   "text": "madam [நாளை] நாளைக்கு [பண்ணிறேன்] madam payment"
+  },
+  {
+   "time": 34.92,
+   "who": "Bot",
+   "text": "Okay, அப்போ நீங்க நாளைக்கு அதாவது December 24-ஆம் தேதிக்குள்ள payment பண்ணிடுவீங்க, சரியா? உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். Online, UPI, cash இல்லைன்னா check. ஆனா நாளைக்குள்ள கண்டிப்பா payment பண்ணிடுங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? Family-ல யாரோடதாவது இல்லைன்னா உங்க office number மாதிரி?"
+  },
+  {
+   "time": 40.76,
+   "who": "Customer",
+   "text": "ஆமா"
+  },
+  {
+   "time": 54.55,
+   "who": "Customer",
+   "text": "இல்ல madam number இல்ல ஒரே number தான் இருக்குது"
+  },
+  {
+   "time": 58.44,
+   "who": "Bot",
+   "text": "சரி, பரவாயில்லை. அப்போ நீங்க நாளைக்குள்ள கண்டிப்பா payment பண்ணிடுங்க. Thank you."
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 0
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்க",
+      "reply": 0
+     },
+     {
+      "text": "ஆமா",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 1
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "thank you",
+     "ஆமா",
+     "ஆமா"
+    ],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "நாளை",
+      "reply": 3
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "நாளை",
+     "நாளை",
+     ""
+    ],
+    "risk": "day",
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "நாளைக்கு",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிறேன்",
+      "reply": 3
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பண்ணியிருக்கிறேன்",
+     "பண்ணிறேன்",
+     "பண்ணிறேன்"
+    ],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "payment",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "number",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரே",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "number",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "தான்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்குது",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "ஆமா சொல்லுங்க ஆமா thank you madam நாளை நாளைக்கு பண்ணியிருக்கிறேன் madam payment ஆமா இல்ல madam number இல்ல ஒரே number தான் இருக்குது"
+  ],
+  "kili long": [
+   "ஆமா சொல்லுங்க ஆமா madam நாளை நாளைக்கு பண்ணிறேன் madam payment ஆமா இல்ல madam number இல்ல ஒரே number தான் இருக்குது"
+  ],
+  "sarvam long": [
+   "ஆமா சொல்லுங்க ஆமா மேடம் நாளைக்கு பண்ணிறேன் மேடம் பேமெண்ட் ஆமா இல்ல மேடம் நம்பர் இல்ல ஒரே நம்பர் தான் இருக்குது"
+  ]
+ }
+}

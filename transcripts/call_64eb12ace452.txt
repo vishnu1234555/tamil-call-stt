@@ -1,0 +1,39 @@
+Call: call_64eb12ace452
+All texts agree on 83 of 100 words.
+[ ] = not sure, the texts differ here
+
+[0:00] Bot: வணக்கம். நான் சோழா Finance-லிருந்து call பண்றேன். நான் ரங்கநாதன் அவர்களிடம் பேசுகிறேனா?
+[0:01] Customer: வணக்கம்
+[0:04] Customer: சொல்லுங்க
+[0:06] Customer: [பேசுறீங்க]
+[0:08] Bot: சரி, நீங்க சோழ மண்டலத்துல ஒரு loan against property வாங்கி இருந்தீங்க தானே?
+[0:09] Customer: ஆமாங்க சொல்லுங்க
+[0:14] Customer: ஆ இல்லையா
+[0:17] Customer: [இல்லையே]
+[0:17] Bot: ரங்க.
+[0:18] Bot: Okay, payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?
+[0:23] Customer: வாங்கலையே
+[0:26] Customer: வாங்கிலையே வாங்கலையே வாங்கலையே
+[0:29] Bot: மன்னிக்கணும், சரியா கேட்கல. கொஞ்சம் மறுபடி சொல்றீங்களா?
+[0:34] Customer: loan வாங்கிலியே
+[0:37] Bot: Payment ஏன் இன்னும் பண்ண முடியலைன்னு சொல்றீங்களா?
+[0:42] Customer: வாங்கலிங்க வாங்காத எப்படிங்க கட்றது ஏங்க madam வாங்காத எப்பிடிங்க கட்றது
+[0:48] Bot: Sorry, voice கொஞ்சம் cut ஆயிடுச்சு. இன்னொரு தடவை சொல்ல முடியுமா?
+[0:50] Customer: ஆ
+[0:54] Bot: சரி, இப்ப சொல்லுங்க. Payment.
+[0:55] Customer: loan வாங்காம எப்படி payment கட்றது
+[1:00] Customer: அதான் [சொல்றேன்]
+[1:03] Bot: மன்னிக்கணும். எங்க records படி இந்த loan உங்க பேர்ல தான் registered ஆகிருக்கு. ஏதாவது confusion இருந்தா நான் team-ஐ இதை recheck பண்ண சொல்றேன்.
+[1:05] Customer: வாங்கல
+[1:09] Customer: ஆயிருக்குது
+[1:13] Customer: [register] ஆயிருக்குதுங்க ஆனா [payment உ] கைக்கு வரலைங்க
+[1:18] Customer: payment check தரவே இல்ல
+[1:23] Bot: சரி, ஏதோ confusion இருக்குன்னு நினைக்கிறேன். நான் team-ஐ இதை மறுபடி verify பண்ண சொல்றேன். சிரமத்துக்கு மன்னிக்கணும். இப்போதைக்கு என்கிட்ட இருக்கிற information இதுதான்.
+[1:26] Customer: ஆ
+[1:35] Bot: Okay.
+[1:36] Customer: verification பானா [சொல்லுங்கள்]
+[1:38] Bot: Okay, நான் இதை என் team-க்கு forward பண்றேன். நீங்களும் ஒரு தடவை customer support-ல confirm பண்ணிக்கோங்க. Thank you.
+[1:42] Customer: ஆ பண்ணுங்க
+
+Listen to these first (a number, a day or a yes/no differs):
+[0:06] yes or no: பேசுறீங்க | பேசலைங்க

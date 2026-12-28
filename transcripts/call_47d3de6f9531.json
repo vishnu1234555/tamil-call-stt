@@ -1,0 +1,500 @@
+{
+ "call": "call_47d3de6f9531",
+ "folder": "bad calls",
+ "seconds": 98.6,
+ "agree": 61,
+ "lines": [
+  {
+   "time": 0.42000000000000004,
+   "who": "Bot",
+   "text": "வணக்கம். நான் Chola Finance-லிருந்து call பண்றேன். நான் Govindaraj அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 9.98,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 11.860000000000001,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழமண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?"
+  },
+  {
+   "time": 17.27,
+   "who": "Customer",
+   "text": "ஆமா madam"
+  },
+  {
+   "time": 19.8,
+   "who": "Bot",
+   "text": "கோவிந்தராஜ், உங்க EMI ₹46,071 இன்னும் pending-ஆ இருக்கு. அதோட charges, check bounce ₹4,500, additional finance ₹568, அப்புறம் collection effort ₹1,198. Payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?"
+  },
+  {
+   "time": 21.78,
+   "who": "Customer",
+   "text": "[சொல்லுங்கள் madam]"
+  },
+  {
+   "time": 38.01,
+   "who": "Customer",
+   "text": "medical [issues madam]"
+  },
+  {
+   "time": 40.5,
+   "who": "Bot",
+   "text": "மன்னிக்கணும், சரியா கேக்கல, கொஞ்சம் மறுபடி சொல்றீங்களா?"
+  },
+  {
+   "time": 44.47,
+   "who": "Customer",
+   "text": "medical"
+  },
+  {
+   "time": 45.69,
+   "who": "Customer",
+   "text": "issues madam"
+  },
+  {
+   "time": 47.32,
+   "who": "Bot",
+   "text": "இது கேட்டு ரொம்ப வருத்தமா இருக்கு. அவங்க சீக்கிரம் குணமாகணும். உங்க situation நல்லா புரியுது. உங்களுக்கு comfortable-ஆ இருக்கும்போது எப்போ payment பண்ண முடியும்னு ஒரு date மட்டும் சொல்லுங்க. நான் என் team-க்கு update பண்ணிடுறேன்."
+  },
+  {
+   "time": 51.64,
+   "who": "Customer",
+   "text": "[செரி]"
+  },
+  {
+   "time": 59.42,
+   "who": "Customer",
+   "text": "ஒரு [twenty] two [பண்ணிக்கலாம்] ma'am"
+  },
+  {
+   "time": 63.28,
+   "who": "Bot",
+   "text": "சரி, அப்போ நீங்க 20 second-குள்ள payment பண்ணிடுவீங்க, சரியா? உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். Online, UPI, cash இல்லைன்னா, check. ஆனா 20 second இல்லைன்னா, அதுக்கு முன்னாடியே கண்டிப்பா payment பண்ணிடுங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? Family-ல யாரோடதாவது, இல்லைன்னா உங்க office number மாதிரி?"
+  },
+  {
+   "time": 64.15,
+   "who": "Customer",
+   "text": "twenty two"
+  },
+  {
+   "time": 67.16,
+   "who": "Customer",
+   "text": "[ஆமா madam]"
+  },
+  {
+   "time": 76.5,
+   "who": "Customer",
+   "text": "ok ok madam"
+  },
+  {
+   "time": 83.03,
+   "who": "Customer",
+   "text": "[எதுங்க] madam"
+  },
+  {
+   "time": 85.7,
+   "who": "Bot",
+   "text": "Okay, பரவாயில்ல. நீங்க 20 second-குள்ள payment பண்ணிடுவீங்க, சரியா? நான் என் team-க்கு அதே update பண்றேன். அப்புறம் future loan சம்பந்தமா ஏதாவது information வேணும்னா, Sola One app-ஐ use பண்ணிக்கலாம். Thank you. நல்ல நாளா இருக்கட்டும்."
+  },
+  {
+   "time": 89.62,
+   "who": "Customer",
+   "text": "ok ok ok"
+  },
+  {
+   "time": 92.44,
+   "who": "Customer",
+   "text": "[ok ok]"
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 0
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்கள்",
+      "reply": 2
+     },
+     {
+      "text": "மேடம்",
+      "reply": 2
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "சேரிமுள்ள",
+     "madam",
+     "சொல்லுங்கள் மேடம்"
+    ],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "medical",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "issues",
+      "reply": 3
+     },
+     {
+      "text": "madam",
+      "reply": 3
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "system ம்",
+     "issues madam",
+     "இஷ்யூஸ் மேடம்"
+    ],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "medical",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "issues",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "செரி",
+      "reply": 7
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "bro செரிங்க",
+     "செரி",
+     "சரி"
+    ],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "twenty",
+      "reply": 8
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "டொண்ட்டி",
+     "twenty",
+     "ட்வெண்ட்டி"
+    ],
+    "risk": "number",
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "டூ",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிக்கலாம்",
+      "reply": 8
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பண்ணில",
+     "பண்ணிக்கலாம்",
+     "பண்ணிக்கலாம்"
+    ],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "ma'am",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "twenty",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "two",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 10
+     },
+     {
+      "text": "madam",
+      "reply": 10
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "ஆமாங்க",
+     "ஆமா madam",
+     "ஆமாம் மேடம்"
+    ],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "ok",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "ok",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "எதுங்க",
+      "reply": 12
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "எதுங்க",
+     "எதுங்க",
+     "எது"
+    ],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "ok",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "ok",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "ok",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "ok",
+      "reply": 14
+     },
+     {
+      "text": "ok",
+      "reply": 14
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "oh go",
+     "ok ok",
+     "ஓகே ஓகே"
+    ],
+    "risk": null,
+    "reply": 14
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "hello ஆமா madam சேரிமுள்ள medical system ம் medical issues madam bro செரிங்க ஒரு டொண்ட்டி டூ பண்ணில ma'am twenty two ஆமாங்க ok ok madam எதுங்க madam ok ok ok oh go"
+  ],
+  "kili long": [
+   "hello ஆமா madam madam medical issues madam medical issues madam செரி ஒரு twenty டூ பண்ணிக்கலாம் madam twenty டூ ஆமா madam ok ok madam எதுங்க madam ok ok ok ok ok"
+  ],
+  "sarvam long": [
+   "ஹலோ ஆமாம் மேடம் சொல்லுங்கள் மேடம் மெடிக்கல் இஷ்யூஸ் மேடம் மெடிக்கல் இஷ்யூஸ் மேடம் சரி ஒரு ட்வெண்ட்டி டூ பண்ணிக்கலாம் மேடம் ட்வெண்ட்டி டூ ஆமாம் மேடம் ஓகே ஓகே மேடம் எது மேடம் ஓகே ஓகே ஓகே ஓகே ஓகே"
+  ]
+ }
+}

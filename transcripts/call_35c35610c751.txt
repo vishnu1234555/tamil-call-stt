@@ -1,0 +1,25 @@
+Call: call_35c35610c751
+All texts agree on 64 of 100 words.
+[ ] = not sure, the texts differ here
+
+[0:00] Bot: வணக்கம். நான்
+[0:01] Customer: [hello]
+[0:03] Bot: நான் Kaveri Hospital-ல இருந்து பேசுறோம். சமீபத்துல எங்களோட medical camp-ல கலந்துகிட்டீங்களா?
+[0:09] Customer: [ஆ] ஆமாங்க கலந்துக்கிட்டேன்
+[0:12] Bot: Okay sir, ரொம்ப நன்றி. உங்க screening report-ல blood sugar கொஞ்சம் அதிகமா தெரியுது. ஒரு தடவை doctor-கிட்ட காட்டிக்கிட்டா நல்லது. Appointment arrange பண்ணட்டுமா?
+[0:21] Customer: எவ்ளோ [அதிகமாக] இருக்கு
+[0:24] Bot: அந்த detail இப்போ என்கிட்ட இல்லைங்க. எங்களோட appointment executive உங்களுக்கு call பண்ணி சொல்லுவாங்க. appointment arrange பண்ணட்டுமா?
+[0:31] Customer: சேரிங்க arrange பண்ணுங்கண்ணா இப்போ வந்தா எந்த [doctor-உங்க] பாப்பேன்
+[0:35] Bot: அந்த detail இப்போ என்கிட்ட இல்லைங்க. எங்களோட appointment executive உங்களுக்கு call பண்ணி சொல்லுவாங்க. சரிங்க, உங்களுக்கு எந்த ஊர்ல இருக்கிற Kaveri Hospital-க்கு போறது வசதியா இருக்கும்?
+[0:44] Customer: [இங்கே சென்னையில் இருக்கிற] hospital [ஓகேங்க எனக்கு இங்கே]
+[0:48] Bot: சென்னையில ஆழ்வார்பேட்டை, Radial Road, வடபழனி.
+[0:51] Customer: [ஆழ்வார்பேட்டையில்] வந்து நல்லா [பாப்பாங்க] doctor எல்லாம்
+[0:55] Bot: சரிங்க, நல்லது. எந்த date-ல appointment வேணும்?
+[1:00] Customer: நாளைக்கி குடுங்க
+[1:02] Bot: Okay, எந்த நேரத்துல வர வசதியா இருக்கும்? காலையிலயா, evening-ஆ?
+[1:06] Customer: காத்தாலே குடுங்க
+[1:09] Bot: ம், புரியுது. காலை நேரத்துல வர வசதியா இருக்கும்னு சொல்றீங்க. Okay sir. நாளைக்கு காலையில ஆழ்வார் பேட்டை location-ல appointment preference note பண்ணிக்கிறேன். சரிங்களா?
+[1:20] Customer: சேரிங்க
+[1:22] Bot: சரிங்க, note பண்ணிட்டோம். எங்க executive call பண்ணி slot confirm பண்ணுவாங்க. வேற ஏதாவது தெரிஞ்சுக்கணுமா?
+[1:28] Customer: வேற எதுவும் [இல்லங்க]
+[1:30] Bot: சரிங்க, ரொம்ப நன்றி. Health-ஐ நல்லா பாத்துக்கோங்க. வணக்கம்.

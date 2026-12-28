@@ -1,0 +1,835 @@
+{
+ "call": "call_f25f99f4c2aa",
+ "folder": "bad calls",
+ "seconds": 78.0,
+ "agree": 57,
+ "lines": [
+  {
+   "time": 0.42000000000000004,
+   "who": "Bot",
+   "text": "வணக்கம். நான் Chola Finance-லிருந்து call பண்றேன். நான் Dhoni அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 8.54,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 10.22,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழமண்டலம்ல ஒரு loan against property வாங்கியிருந்தீங்க தானே?"
+  },
+  {
+   "time": 11.83,
+   "who": "Customer",
+   "text": "ஆ"
+  },
+  {
+   "time": 15.35,
+   "who": "Customer",
+   "text": "ஆமா ஆமா [ஆமா madam] சொல்லுங்க"
+  },
+  {
+   "time": 19.56,
+   "who": "Bot",
+   "text": "Antony, உங்கள் EMI ₹10,065 இன்னும் pending-ஆக இருக்கு. அதோட charges, check bounce ₹13,945, additional finance ₹288, அப்புறம் collection effort ₹3,188. Payment ஏன் இன்னும் ஆகலைன்னு கொஞ்சம் சொல்ல முடியுமா?"
+  },
+  {
+   "time": 24.22,
+   "who": "Customer",
+   "text": "ஆ"
+  },
+  {
+   "time": 36.76,
+   "who": "Customer",
+   "text": "இல்ல [தான்] இப்ப இந்த [வாரத்துல குடிக்கேன் குடிக்கேன் சொல்லுங்க] இன்னைக்கி இன்னைக்கு [சாயந்திரம் அஞ்சு] ஆறு மணிக்கு இன்னைக்கு தான் எனக்கு [payment] கெடைக்கும் [சரியா madam]"
+  },
+  {
+   "time": 46.39,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 46.66,
+   "who": "Bot",
+   "text": "சரி, அப்ப இன்னைக்கு அதாவது December 19th தேதி Saturday சாயங்காலம் நீங்க payment பண்ணிடுவீங்க, சரியா? உங்களுக்கு வசதியான"
+  },
+  {
+   "time": 50.68,
+   "who": "Customer",
+   "text": "[இன்னைக்கு]"
+  },
+  {
+   "time": 52.79,
+   "who": "Customer",
+   "text": "ஆறு ஆறு மணிக்கெல்லாம் ஆறு [மணிக்கு எல்லாம்] நாங்க போயிரும் அவங்க [நேத்தி] வந்தாங்க [குடுத்துறேன் ஏன்னா]"
+  },
+  {
+   "time": 58.86,
+   "who": "Bot",
+   "text": "உங்களுக்கு வசதியான எந்த mode-லயும் payment பண்ணலாம். Online, UPI, cash இல்லன்னா check. ஆனா இன்னைக்கே கண்டிப்பா payment பண்ணிடுங்க. Okay. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? Family-ல யாரோடதாவது இல்லன்னா உங்க office number மாதிரி?"
+  },
+  {
+   "time": 62.52,
+   "who": "Customer",
+   "text": "[சரியா]"
+  },
+  {
+   "time": 65.5,
+   "who": "Customer",
+   "text": "[ஆ] சேரி சேரி"
+  },
+  {
+   "time": 67.35,
+   "who": "Customer",
+   "text": "[பண்ணிருங்க] பண்ணிருங்க madam ok [madam]"
+  },
+  {
+   "time": 71.16,
+   "who": "Customer",
+   "text": "[ஆ]"
+  },
+  {
+   "time": 74.58,
+   "who": "Customer",
+   "text": "ஆஹ் [ஆ கொடுக்கலாம்] குடுக்கலாம் சரி வைங்க அந்த மேல"
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "i",
+     "",
+     ""
+    ],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 1
+     },
+     {
+      "text": "ஆ",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 3
+     },
+     {
+      "text": "மேடம்",
+      "reply": 3
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "ma'am ம்",
+     "madam madam ம்",
+     "ஆமா மேடம்"
+    ],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்க",
+      "reply": 3
+     },
+     {
+      "text": "ஆ",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [],
+    "votes": 1,
+    "options": [
+     "ஆ ம் ம்",
+     "ஆ ம் ம் ம் ம்",
+     ""
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "தான்",
+      "reply": 8
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "தான்",
+     "தான்",
+     "நான்"
+    ],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "இப்ப",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "இந்த",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "வாரத்துல",
+      "reply": 8
+     },
+     {
+      "text": "குடிக்கேன்",
+      "reply": 8
+     },
+     {
+      "text": "குடிக்கேன்",
+      "reply": 8
+     },
+     {
+      "text": "சொல்லுங்க",
+      "reply": 8
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "எடத்துல புடிக்கும் புடிக்கும் சொல்லி",
+     "எடத்துல குடிக்கும் குடிக்கன்னு சொல்லுங்க",
+     "வாரத்துல குடிக்கேன் குடிக்கேன் சொல்லுங்க"
+    ],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "இன்னைக்கி",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "இன்னைக்கு",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "சாயந்திரம்",
+      "reply": 8
+     },
+     {
+      "text": "அஞ்சு",
+      "reply": 8
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "time தான் அஞ்சு அஞ்சு மணி",
+     "சாய்ந்தரம் அஞ்சு அஞ்சு மணி",
+     "சாயந்திரம் அஞ்சு"
+    ],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "ஆறு",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "மணிக்கு",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "இன்னைக்கு",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "தான்",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "எனக்கு",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "பேமெண்ட்",
+      "reply": 8
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "payment உம்",
+     "famous ஏ",
+     "பேமெண்ட்"
+    ],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "கெடைக்கும்",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "சரியா",
+      "reply": 8
+     },
+     {
+      "text": "madam",
+      "reply": 8
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "தெரியாம",
+     "சரியா madam",
+     "சரியா மேடம்"
+    ],
+    "risk": null,
+    "reply": 8
+   },
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "இன்னைக்கு",
+      "reply": 10
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "innate",
+     "இன்னைக்கி கு இன்னை",
+     "இன்னைக்கு"
+    ],
+    "risk": "day",
+    "reply": 10
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "ஆறு",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "ஆறு",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "மணிக்கெல்லாம்",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "ஆறு",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "மணிக்கு",
+      "reply": 11
+     },
+     {
+      "text": "எல்லாம்",
+      "reply": 11
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "மணிக்கு எல்லாம்",
+     "மணிக்கு எல்லாம்",
+     "மணிக்கெல்லாம்"
+    ],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "நாங்க",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "போயிரும்",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "அவங்க",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "நேத்தி",
+      "reply": 11
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "நேத்தி",
+     "நேத்தி",
+     "நேத்து"
+    ],
+    "risk": "day",
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "வந்தாங்க",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "குடுத்துறேன்",
+      "reply": 11
+     },
+     {
+      "text": "ஏன்னா",
+      "reply": 11
+     },
+     {
+      "text": "சரியா",
+      "reply": 12
+     },
+     {
+      "text": "ஆ",
+      "reply": 14
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "குடுத்துடுறோம் ஏனா சரியா ஆ சேரி yeah",
+     "குடுத்துடுறேன்னா சரியா ஆ சேரி",
+     "குடுத்துறேன் ஏன்னா சரியா ஆ"
+    ],
+    "risk": "yes or no",
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "சேரி",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "சேரி",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிருங்க",
+      "reply": 15
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "பண்ணிருவேன்",
+     "பண்ணிருங்க",
+     "பண்ணிருங்க"
+    ],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிருங்க",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "ok",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 15
+     },
+     {
+      "text": "ஆ",
+      "reply": 16
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "madam ஆ",
+     "madam ஆஹ்",
+     "மேடம்"
+    ],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "ஆஹ்",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 17
+     },
+     {
+      "text": "கொடுக்கலாம்",
+      "reply": 17
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "கு குடுக்கலாம்",
+     "குடுக்கலாம்",
+     "ஆ கொடுக்கலாம்"
+    ],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "குடுக்கலாம்",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "சரி",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "வைங்க",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "அந்த",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "",
+     "",
+     "மேடம்"
+    ],
+    "risk": null,
+    "reply": null
+   },
+   {
+    "words": [
+     {
+      "text": "மேல",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "i hello ஆ ஆமா ஆமா ma'am ம் சொல்லுங்க ஆ ஆ ம் ம் இல்ல தான் இப்ப இந்த எடத்துல புடிக்கும் புடிக்கும் சொல்லி இன்னைக்கி இன்னைக்கு time தான் அஞ்சு அஞ்சு மணி ஆறு மணிக்கு இன்னைக்கு தான் எனக்கு payment உம் கெடைக்கும் தெரியாம hello innate",
+   "ஆறு ஆறு மணிக்கெல்லாம் ஆறு மணிக்கு எல்லாம் நாங்க போயிரும் அவங்க நேத்தி வந்தாங்க குடுத்துடுறோம் ஏனா சரியா ஆ சேரி yeah சேரி சேரி பண்ணிருவேன் பண்ணிருங்க madam ok madam ஆ ஆஹ் கு குடுக்கலாம் குடுக்கலாம் சரி வைங்க அந்த மேல"
+  ],
+  "kili long": [
+   "hello ஆமா ஆமா madam madam ம் சொல்லுங்க ஆ ம் ம் ம் ம் இல்ல தான் இப்ப இந்த எடத்துல குடிக்கும் குடிக்கன்னு சொல்லுங்க இன்னைக்கு இன்னைக்கு சாய்ந்தரம் அஞ்சு அஞ்சு மணி ஆறு மணிக்கு இன்னைக்கு தான் எனக்கு famous ஏ கிடைக்கும் சரியா madam hello இன்னைக்கி கு இன்னை",
+   "ஆறு ஆறு மணிக்கெல்லாம் ஆறு மணிக்கு எல்லாம் நாங்க போயிரும் அவங்க நேத்தி வந்தாங்க குடுத்துடுறேன்னா சரியா ஆ சேரி சரி சரி பண்ணிருங்க பண்ணிருங்க madam okay madam ஆஹ் ஆஹ் குடுக்கலாம் குடுக்கலாம் சரி வைங்க அந்த மேல"
+  ],
+  "sarvam long": [
+   "ஹலோ ஆமா ஆமா ஆமா மேடம் சொல்லுங்க இல்ல நான் இப்ப இந்த வாரத்துல குடிக்கேன் குடிக்கேன் சொல்லுங்க இன்னைக்கு இன்னைக்கு சாயந்திரம் அஞ்சு ஆறு மணிக்கு இன்னைக்கு தான் எனக்கு பேமெண்ட் கிடைக்கும் சரியா மேடம் ஹலோ இன்னைக்கு",
+   "ஆறு ஆறு மணிக்கெல்லாம் ஆறு மணிக்கெல்லாம் நாங்க போயிருவோம் அவங்க நேத்து வந்தாங்க குடுத்துறேன் ஏன்னா சரியா ஆ சரி சரி பண்ணிருங்க பண்ணிருங்க மேடம் ஓகே மேடம் ஆ ஆ கொடுக்கலாம் கொடுக்கலாம் சரி வைங்க அந்த மேடம் மேல"
+  ]
+ }
+}

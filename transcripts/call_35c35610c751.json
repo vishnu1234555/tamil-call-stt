@@ -1,0 +1,545 @@
+{
+ "call": "call_35c35610c751",
+ "folder": "good calls",
+ "seconds": 94.2,
+ "agree": 64,
+ "lines": [
+  {
+   "time": 0.4,
+   "who": "Bot",
+   "text": "வணக்கம். நான்"
+  },
+  {
+   "time": 1.56,
+   "who": "Customer",
+   "text": "[hello]"
+  },
+  {
+   "time": 3.68,
+   "who": "Bot",
+   "text": "நான் Kaveri Hospital-ல இருந்து பேசுறோம். சமீபத்துல எங்களோட medical camp-ல கலந்துகிட்டீங்களா?"
+  },
+  {
+   "time": 9.3,
+   "who": "Customer",
+   "text": "[ஆ] ஆமாங்க கலந்துக்கிட்டேன்"
+  },
+  {
+   "time": 12.06,
+   "who": "Bot",
+   "text": "Okay sir, ரொம்ப நன்றி. உங்க screening report-ல blood sugar கொஞ்சம் அதிகமா தெரியுது. ஒரு தடவை doctor-கிட்ட காட்டிக்கிட்டா நல்லது. Appointment arrange பண்ணட்டுமா?"
+  },
+  {
+   "time": 21.5,
+   "who": "Customer",
+   "text": "எவ்ளோ [அதிகமாக] இருக்கு"
+  },
+  {
+   "time": 24.06,
+   "who": "Bot",
+   "text": "அந்த detail இப்போ என்கிட்ட இல்லைங்க. எங்களோட appointment executive உங்களுக்கு call பண்ணி சொல்லுவாங்க. appointment arrange பண்ணட்டுமா?"
+  },
+  {
+   "time": 31.26,
+   "who": "Customer",
+   "text": "சேரிங்க arrange பண்ணுங்கண்ணா இப்போ வந்தா எந்த [doctor-உங்க] பாப்பேன்"
+  },
+  {
+   "time": 35.54,
+   "who": "Bot",
+   "text": "அந்த detail இப்போ என்கிட்ட இல்லைங்க. எங்களோட appointment executive உங்களுக்கு call பண்ணி சொல்லுவாங்க. சரிங்க, உங்களுக்கு எந்த ஊர்ல இருக்கிற Kaveri Hospital-க்கு போறது வசதியா இருக்கும்?"
+  },
+  {
+   "time": 44.47,
+   "who": "Customer",
+   "text": "[இங்கே சென்னையில் இருக்கிற] hospital [ஓகேங்க எனக்கு இங்கே]"
+  },
+  {
+   "time": 48.98,
+   "who": "Bot",
+   "text": "சென்னையில ஆழ்வார்பேட்டை, Radial Road, வடபழனி."
+  },
+  {
+   "time": 51.93,
+   "who": "Customer",
+   "text": "[ஆழ்வார்பேட்டையில்] வந்து நல்லா [பாப்பாங்க] doctor எல்லாம்"
+  },
+  {
+   "time": 55.96,
+   "who": "Bot",
+   "text": "சரிங்க, நல்லது. எந்த date-ல appointment வேணும்?"
+  },
+  {
+   "time": 60.38,
+   "who": "Customer",
+   "text": "நாளைக்கி குடுங்க"
+  },
+  {
+   "time": 62.4,
+   "who": "Bot",
+   "text": "Okay, எந்த நேரத்துல வர வசதியா இருக்கும்? காலையிலயா, evening-ஆ?"
+  },
+  {
+   "time": 66.81,
+   "who": "Customer",
+   "text": "காத்தாலே குடுங்க"
+  },
+  {
+   "time": 69.04,
+   "who": "Bot",
+   "text": "ம், புரியுது. காலை நேரத்துல வர வசதியா இருக்கும்னு சொல்றீங்க. Okay sir. நாளைக்கு காலையில ஆழ்வார் பேட்டை location-ல appointment preference note பண்ணிக்கிறேன். சரிங்களா?"
+  },
+  {
+   "time": 80.54,
+   "who": "Customer",
+   "text": "சேரிங்க"
+  },
+  {
+   "time": 82.06,
+   "who": "Bot",
+   "text": "சரிங்க, note பண்ணிட்டோம். எங்க executive call பண்ணி slot confirm பண்ணுவாங்க. வேற ஏதாவது தெரிஞ்சுக்கணுமா?"
+  },
+  {
+   "time": 88.47,
+   "who": "Customer",
+   "text": "வேற எதுவும் [இல்லங்க]"
+  },
+  {
+   "time": 90.58000000000001,
+   "who": "Bot",
+   "text": "சரிங்க, ரொம்ப நன்றி. Health-ஐ நல்லா பாத்துக்கோங்க. வணக்கம்."
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 0
+     },
+     {
+      "text": "ஆ",
+      "reply": 1
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "hello ஆ",
+     "hello ஆஹ்",
+     "ஹலோ"
+    ],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமாங்க",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "கலந்துக்கிட்டேன்",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 1
+   },
+   {
+    "words": [
+     {
+      "text": "எவ்ளோ",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "அதிகமாக",
+      "reply": 2
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "அதிகமாக",
+     "அதிகமாக",
+     "அதிகமாகங்க"
+    ],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கு",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [
+     {
+      "text": "சேரிங்க",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "arrange",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணுங்கண்ணா",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "இப்போ",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "வந்தா",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "எந்த",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "டாக்டருங்க",
+      "reply": 3
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "doctor ல",
+     "doctor உங்க",
+     "டாக்டருங்க"
+    ],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "பாப்பேன்",
+      "reply": 3
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "இங்கே",
+      "reply": 4
+     },
+     {
+      "text": "சென்னையில்",
+      "reply": 4
+     },
+     {
+      "text": "இருக்கிற",
+      "reply": 4
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "இந்த சென்னைல இது",
+     "இந்த சென்னையில இப்ப",
+     "இங்கே சென்னையில் இருக்கிற"
+    ],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "hospital",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "ஓகேங்க",
+      "reply": 4
+     },
+     {
+      "text": "எனக்கு",
+      "reply": 4
+     },
+     {
+      "text": "இங்கே",
+      "reply": 4
+     },
+     {
+      "text": "ஆழ்வார்பேட்டையில்",
+      "reply": 5
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "ok ன்னு இருக்கு இங்க ஆல்வா தட்டியில",
+     "ok ங்க எனக்கு இந்த ஆழ்வாற்பட்டையில",
+     "ஓகேங்க எனக்கு இங்கே ஆழ்வார்பேட்டையில்"
+    ],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "வந்து",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "நல்லா",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "பாப்பாங்க",
+      "reply": 5
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "காப்பாங்கள",
+     "பாப்பாங்க",
+     "பார்ப்பாங்க"
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "doctor",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "எல்லாம்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "நாளைக்கி",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "குடுங்க",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "காத்தாலே",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "குடுங்க",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "சேரிங்க",
+      "reply": 8
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 8
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "வேற",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "எதுவும்",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "இல்லங்க",
+      "reply": 9
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "இல்லங்க",
+     "இல்ல",
+     "இல்லைங்க"
+    ],
+    "risk": null,
+    "reply": 9
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "hello ஆ ஆமாங்க கலந்துக்கிட்டேன் எவ்ளோ அதிகமாக இருக்கு சேரிங்க arrange பண்ணுங்கண்ணா இப்போ வந்தா எந்த doctor ல பாப்பேன் இந்த சென்னைல இது hospital ok ன்னு இருக்கு இங்க ஆல்வா தட்டியில வந்து நல்லா காப்பாங்கள doctor எல்லாம் நாளைக்கி குடுங்க காத்தாலே குடுங்க சேரிங்க",
+   "வேற எதுவும் இல்லங்க"
+  ],
+  "kili long": [
+   "hello ஆஹ் ஆமாங்க கலந்துக்கிட்டேன் எவ்ளோ அதிகமாக இருக்கு சரிங்க arrange பண்ணுங்க நான் இப்போ வந்தா எந்த doctor உங்க பாப்பேன் இந்த சென்னையில இப்ப hospital ok ங்க எனக்கு இந்த ஆழ்வாற்பட்டையில வந்து நல்லா பாப்பாங்க doctor எல்லாம் நாளைக்கு குடுங்க காத்தாலே குடுங்க சரிங்க",
+   "வேற எதுவும் இல்ல"
+  ],
+  "sarvam long": [
+   "ஹலோ ஆமாங்க கலந்துக்கிட்டேன் எவ்வளோ அதிகமாகங்க இருக்கு சரிங்க அரேஞ்ச் பண்ணுங்க நான் இப்போ வந்தால் எந்த டாக்டருங்க பார்ப்பேன் இங்கே சென்னையில் இருக்கிற ஹாஸ்பிட்டல் ஓகேங்க எனக்கு இங்கே ஆழ்வார்பேட்டையில் வந்து நல்லா பார்ப்பாங்க டாக்டர் எல்லாம் நாளைக்கு கொடுங்க காத்தாலே கொடுங்க சரிங்க",
+   "வேற எதுவும் இல்லைங்க"
+  ]
+ }
+}

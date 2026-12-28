@@ -1,0 +1,1849 @@
+{
+ "call": "call_f7bf1c69cada",
+ "folder": "good calls",
+ "seconds": 220.5,
+ "agree": 67,
+ "lines": [
+  {
+   "time": 0.42000000000000004,
+   "who": "Bot",
+   "text": "வணக்கம். நான் Zola Finance-லிருந்து call பண்றேன். நான் Manimaran அவர்களிடம் பேசுகிறேனா?"
+  },
+  {
+   "time": 6.68,
+   "who": "Customer",
+   "text": "ஆமா madam சொல்லுங்க"
+  },
+  {
+   "time": 9.9,
+   "who": "Bot",
+   "text": "சரி, நீங்க சோழ மண்டலம்ல ஒரு loan against property வாங்கி இருந்தீங்க தானே?"
+  },
+  {
+   "time": 13.3,
+   "who": "Customer",
+   "text": "ம்"
+  },
+  {
+   "time": 15.26,
+   "who": "Customer",
+   "text": "ஆமா"
+  },
+  {
+   "time": 18.619999999999997,
+   "who": "Bot",
+   "text": "Manimaran, உங்க loan-ல 2 EMI இன்னும் pending-ஆ இருக்கு. December, April மாதத்துக்கு ஒவ்வொன்னும் ₹10,900. அதோட charges, check bounce ₹1,100, additional finance ₹1,200, அப்புறம் field visit ₹1,300. மொத்தம் overdue amount இப்போ ₹25,400. 2 EMI-யும் ஏன் இன்னும் pending-ஆ இருக்குன்னு கொஞ்சம் சொல்ல முடியுமா?"
+  },
+  {
+   "time": 40.89,
+   "who": "Customer",
+   "text": "இல்ல madam எனக்கு முன்னாடி கொஞ்சம் funds [issue ஆ] இருந்தது last month salary வரல ஸோ அதுவும் எனக்கு வந்து கொஞ்சம் [tight ஆ இருக்கு] madam அதனால payment பண்ண முடியல"
+  },
+  {
+   "time": 50.07,
+   "who": "Customer",
+   "text": "நான் இந்த மாசம் [ஒரு EMI] பண்ணிறேன் madam payment ஒரு two three [days ல] பாத்துட்டு"
+  },
+  {
+   "time": 55.92,
+   "who": "Bot",
+   "text": "ஆமாம், புரியுது. சம்பளம் வரலன்றதால இந்த மாசம் கொஞ்சம் கஷ்டமா இருக்கு. 2 EMI overdue-ஆ இருக்கறதால முழு amount-டே இன்னைக்கு இல்லன்னா நாளைக்கு arrange பண்ண முடியுமா?"
+  },
+  {
+   "time": 67.32,
+   "who": "Customer",
+   "text": "இல்ல madam முழு amount பண்ண முடியாது [ஒரு EMI] நான் வந்து பண்றேன் madam [ஒரு ஆஹ்] twenty [sixth க்குள்ள] பண்றேன் payment [இந்த கிறிஸ்மஸ்] முடிச்சிட்டு"
+  },
+  {
+   "time": 77.60000000000001,
+   "who": "Bot",
+   "text": "ஒரு EMI கட்ட ஒத்துக்கிட்டதுக்கு நன்றி. ஆனா, ஒன்னு கவனிங்க, இன்னும் ஒரு EMI pending-ஆவே இருக்கும். அதனால Section 138, Section 25 apply ஆகும். Legal proceedings initiate ஆகும். ரெண்டாவது EMI எப்போக்குள்ள கட்டுவீங்க?"
+  },
+  {
+   "time": 93.88,
+   "who": "Customer",
+   "text": "[ஆ] madam ரெண்டாவது [EMI] நான் [வந்து ஆஹ்] march [month ல] கட்டுறேன் madam"
+  },
+  {
+   "time": 100.2,
+   "who": "Bot",
+   "text": "சரி, March மாதம் எந்த தேதிக்குள்ள கட்டுவீங்க? ஒரு தேதி மட்டும் சொல்லுங்க, நான் என் team-க்கு update பண்ணிடுறேன்."
+  },
+  {
+   "time": 107.32,
+   "who": "Customer",
+   "text": "march month உங்களுக்கு [தெரில] madam எனக்கு ஆனா நான் வந்து march [month ல] ரெண்டு EMI சேர்த்து [கட்டிறேன்] madam"
+  },
+  {
+   "time": 113.3,
+   "who": "Customer",
+   "text": "ஒரே [time ல] ஒரு [பத்தாம் தேதிக்குள்ள] கட்டிக்கிறேன்"
+  },
+  {
+   "time": 117.54,
+   "who": "Bot",
+   "text": "Okay, March மாசம் எந்த தேதிக்குள்ள கட்டுவீங்க?"
+  },
+  {
+   "time": 122.26,
+   "who": "Customer",
+   "text": "பத்தாம் தேதி [உள்ள கட்டிட்டேன்] madam"
+  },
+  {
+   "time": 125.32000000000001,
+   "who": "Bot",
+   "text": "சரி, அப்ப நீங்க March 10-ஆம் தேதிக்குள்ள, அதாவது March 10 தேதிக்குள்ள 2-வது EMI-யும் கட்டிடுவீங்க, சரியா?"
+  },
+  {
+   "time": 133.3,
+   "who": "Customer",
+   "text": "ஆமா madam ஆமா"
+  },
+  {
+   "time": 135.98000000000002,
+   "who": "Bot",
+   "text": "சரிங்க, ஒரு நிமிஷம். புரிஞ்சுது. நீங்க சொன்னபடி March 10 தேதிக்குள்ள 2-வது EMI-யும் கட்டிடுவீங்க. இப்போ முதல் EMI-க்கு, அதாவது இன்னைக்கு இல்லன்னா நாளைக்குள்ள எந்த mode-ல payment பண்ணுவீங்க? online, UPI, cash இல்லன்னா check. உங்களுக்கு எது வசதி?"
+  },
+  {
+   "time": 152.95,
+   "who": "Customer",
+   "text": "[online ல] கட்டிறேன் madam எனக்கு link [அனுப்பிச்சு விடுங்களா WhatsApp-இல்]"
+  },
+  {
+   "time": 158.8,
+   "who": "Bot",
+   "text": "சரி, உங்க privacy-க்காக நான் இதை உங்க registered number-ல மட்டும்தான் அனுப்ப முடியும். நீங்க அதை அவங்களுக்கு forward பண்ணி அவங்க மூலமா pay பண்ணிக்கலாம்."
+  },
+  {
+   "time": 169.14,
+   "who": "Customer",
+   "text": "[ஆமாம்] madam இது இந்த number [நீங்கள் அனுப்பிச்சு விடுங்க] madam இந்த whatsapp [க்கு அனுப்பிடுங்க]"
+  },
+  {
+   "time": 180.98,
+   "who": "Customer",
+   "text": "hello"
+  },
+  {
+   "time": 182.86,
+   "who": "Bot",
+   "text": "Okay, இதே number-ல தான் உங்க WhatsApp இருக்கா?"
+  },
+  {
+   "time": 187.29,
+   "who": "Customer",
+   "text": "ஆமா madam இது number [தான்] whatsapp [இருக்கு]"
+  },
+  {
+   "time": 191.58,
+   "who": "Bot",
+   "text": "சரி, எங்க team உங்களுக்கு WhatsApp-ல payment link அனுப்புவாங்க. இந்த number தவிர வேற ஏதாவது alternate number இருக்கா? family-ல யாரோடதாவது? இல்லன்னா உங்க office number மாதிரி?"
+  },
+  {
+   "time": 202.65,
+   "who": "Customer",
+   "text": "இல்ல madam இல்ல"
+  },
+  {
+   "time": 205.16,
+   "who": "Bot",
+   "text": "ஆமாங்க, ஒரு second. புரிஞ்சுது, பரவாயில்லை. உங்க commitment-ஐ note பண்ணிட்டேன். ஒரு EMI இப்ப, 2-வது EMI March 10 தேதிக்குள்ள. அப்புறம் future-ல loan சம்பந்தமா ஏதாவது information வேணும்னா, Soda One app-ஐ use பண்ணிக்கலாம். Thank you, நல்ல நாளா இருக்கட்டும்."
+  },
+  {
+   "time": 205.21,
+   "who": "Customer",
+   "text": "ம்"
+  }
+ ],
+ "places": [
+  [
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 0
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 0
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "சொல்லுங்க",
+      "reply": 0
+     },
+     {
+      "text": "ம்",
+      "reply": 1
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 0
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 2
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 2
+   },
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "thank you",
+     "",
+     ""
+    ],
+    "risk": null,
+    "reply": 3
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "எனக்கு",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "முன்னாடி",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "கொஞ்சம்",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "funds",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "issue",
+      "reply": 4
+     },
+     {
+      "text": "ஆ",
+      "reply": 4
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "issue ஆ",
+     "issue ஆ",
+     "இஸ்யூவாக"
+    ],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "இருந்தது",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "last",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "month",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "salary",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "வரல",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "ஸோ",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "அதுவும்",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "எனக்கு",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "வந்து",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "கொஞ்சம்",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "tight",
+      "reply": 4
+     },
+     {
+      "text": "ஆ",
+      "reply": 4
+     },
+     {
+      "text": "இருக்கு",
+      "reply": 4
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "tight ஆ இருக்கு",
+     "tight ஆ இருக்கு",
+     "டைட்டாக இருக்குது"
+    ],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "அதனால",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "payment",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ண",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "முடியல",
+      "reply": 4
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 4
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "இந்த",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "மாசம்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 5
+     },
+     {
+      "text": "இஎம்ஐ",
+      "reply": 5
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "ஒரு game ஏ",
+     "ஒரேமே",
+     "ஒரு இஎம்ஐ"
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ணிறேன்",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "payment",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "two",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "three",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "days",
+      "reply": 5
+     },
+     {
+      "text": "ல",
+      "reply": 5
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "days ல",
+     "days ல",
+     "டேஸில்"
+    ],
+    "risk": null,
+    "reply": 5
+   },
+   {
+    "words": [
+     {
+      "text": "பாத்துட்டு",
+      "reply": 5
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 5
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "முழு",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "amount",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "பண்ண",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "முடியாது",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 6
+     },
+     {
+      "text": "emi",
+      "reply": 6
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "ஒருகியமா",
+     "ஒரு emi",
+     "ஒரு இஎம்ஐ"
+    ],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "வந்து",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "பண்றேன்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 6
+     },
+     {
+      "text": "ஆஹ்",
+      "reply": 6
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "ஒரு ஆஹ்",
+     "ஒரு ஆஹ்",
+     "ஒரு"
+    ],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "twenty",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "sixth",
+      "reply": 6
+     },
+     {
+      "text": "க்குள்ள",
+      "reply": 6
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "sixth க்குள்ள",
+     "sixth க்குள்ள",
+     "சிக்ஸ்துக்குள்ள"
+    ],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "பண்றேன்",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "payment",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "இந்த",
+      "reply": 6
+     },
+     {
+      "text": "கிறிஸ்மஸ்",
+      "reply": 6
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "placement",
+     "press month",
+     "இந்த கிறிஸ்மஸ்"
+    ],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "முடிச்சிட்டு",
+      "reply": 6
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 6
+   },
+   {
+    "words": [
+     {
+      "text": "ஆ",
+      "reply": 7
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "ஆ",
+     "ஆஹ்",
+     "ஆமா"
+    ],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "ரெண்டாவது",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "emi",
+      "reply": 7
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "mi",
+     "emi",
+     "இஎம்ஐ"
+    ],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "வந்து",
+      "reply": 7
+     },
+     {
+      "text": "ஆஹ்",
+      "reply": 7
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "வந்து ஆஹ்",
+     "வந்து ஆஹ்",
+     "வந்து"
+    ],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "march",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "month",
+      "reply": 7
+     },
+     {
+      "text": "ல",
+      "reply": 7
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "month ல",
+     "month ல",
+     "மன்த்ல"
+    ],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "கட்டுறேன்",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 7
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 7
+   },
+   {
+    "words": [
+     {
+      "text": "march",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "month",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "உங்களுக்கு",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "தெரில",
+      "reply": 9
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "தெரில",
+     "தெரில",
+     "தெரியல"
+    ],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "எனக்கு",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "ஆனா",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "நான்",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "வந்து",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "march",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "month",
+      "reply": 9
+     },
+     {
+      "text": "ல",
+      "reply": 9
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "month ல",
+     "month ல",
+     "மன்த்ல"
+    ],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "ரெண்டு",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "emi",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "சேர்த்து",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "கட்டிறேன்",
+      "reply": 9
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "கட்டியது",
+     "கட்டிறேன்",
+     "கட்டிறேன்"
+    ],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 9
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 9
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரே",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "time",
+      "reply": 10
+     },
+     {
+      "text": "ல",
+      "reply": 10
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "time ல",
+     "time ல",
+     "டைம்ல"
+    ],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "ஒரு",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "பத்தாம்",
+      "reply": 10
+     },
+     {
+      "text": "தேதிக்குள்ள",
+      "reply": 10
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "பத்தாம் தேதி கூட",
+     "பத்தாந்தேதிக்குள்ள",
+     "பத்தாம் தேதிக்குள்ள"
+    ],
+    "risk": "number",
+    "reply": 10
+   },
+   {
+    "words": [
+     {
+      "text": "கட்டிக்கிறேன்",
+      "reply": 10
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 10
+   }
+  ],
+  [
+   {
+    "words": [
+     {
+      "text": "பத்தாம்",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "தேதி",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "உள்ள",
+      "reply": 11
+     },
+     {
+      "text": "கட்டிட்டேன்",
+      "reply": 11
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "உள்ள கட்டிட்டேன்",
+     "உள்ள கட்டிட்டேன்",
+     "உள்ளே கட்டிறேன்"
+    ],
+    "risk": "yes or no",
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 11
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 11
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 12
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 12
+   },
+   {
+    "words": [
+     {
+      "text": "online",
+      "reply": 13
+     },
+     {
+      "text": "ல",
+      "reply": 13
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "online ல",
+     "online ல",
+     "ஆன்லைனில்"
+    ],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "கட்டிறேன்",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "எனக்கு",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "link",
+      "reply": 13
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "அனுப்பிச்சு",
+      "reply": 13
+     },
+     {
+      "text": "விடுங்களா",
+      "reply": 13
+     },
+     {
+      "text": "வாட்ஸ்அப்பில்",
+      "reply": 13
+     },
+     {
+      "text": "ஆமாம்",
+      "reply": 14
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "அமிச்சு விடுங்கல whatsapp ல ஆ",
+     "அனுப்பிச்சுடுங்கல whatsapp ல ஆஹ்",
+     "அனுப்பிச்சு விடுங்களா வாட்ஸ்அப்பில் ஆமாம்"
+    ],
+    "risk": "yes or no",
+    "reply": 13
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "இது",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "இந்த",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "number",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "நீங்கள்",
+      "reply": 14
+     },
+     {
+      "text": "அனுப்பிச்சு",
+      "reply": 14
+     },
+     {
+      "text": "விடுங்க",
+      "reply": 14
+     }
+    ],
+    "votes": 1,
+    "options": [
+     "க்கே இன்னைக்கு அனுப்பிடுங்க",
+     "க்கே இன்னைக்கு அமிச்சு விடுங்க",
+     "நீங்கள் அனுப்பிச்சு விடுங்க"
+    ],
+    "risk": "day",
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "இந்த",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "whatsapp",
+      "reply": 14
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "க்கு",
+      "reply": 14
+     },
+     {
+      "text": "அனுப்பிடுங்க",
+      "reply": 14
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "க்கு அனுப்பிடுங்க",
+     "க்கு அனுப்பிச்சுடுங்க",
+     "அனுப்பிச்சு விடுங்க"
+    ],
+    "risk": null,
+    "reply": 14
+   },
+   {
+    "words": [
+     {
+      "text": "hello",
+      "reply": 15
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 15
+   },
+   {
+    "words": [
+     {
+      "text": "ஆமா",
+      "reply": 16
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 16
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 16
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 16
+   },
+   {
+    "words": [
+     {
+      "text": "இது",
+      "reply": 16
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 16
+   },
+   {
+    "words": [
+     {
+      "text": "number",
+      "reply": 16
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 16
+   },
+   {
+    "words": [
+     {
+      "text": "தான்",
+      "reply": 16
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "இருக்கேன்",
+     "தான்",
+     "தான்"
+    ],
+    "risk": null,
+    "reply": 16
+   },
+   {
+    "words": [
+     {
+      "text": "whatsapp",
+      "reply": 16
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 16
+   },
+   {
+    "words": [
+     {
+      "text": "இருக்கு",
+      "reply": 16
+     }
+    ],
+    "votes": 2,
+    "options": [
+     "இருக்கு",
+     "இருக்கு",
+     "இருக்குது"
+    ],
+    "risk": null,
+    "reply": 16
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "madam",
+      "reply": 17
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [
+     {
+      "text": "இல்ல",
+      "reply": 17
+     },
+     {
+      "text": "ம்",
+      "reply": 18
+     }
+    ],
+    "votes": 3,
+    "options": [],
+    "risk": null,
+    "reply": 17
+   },
+   {
+    "words": [],
+    "votes": 2,
+    "options": [
+     "ம்",
+     "",
+     ""
+    ],
+    "risk": null,
+    "reply": 19
+   }
+  ]
+ ],
+ "texts": {
+  "kili short": [
+   "ஆமா madam சொல்லுங்க ம் ஆமா thank you இல்ல madam எனக்கு முன்னாடி கொஞ்சம் funds issue ஆ இருந்தது last month salary வரல ஸோ அதுவும் எனக்கு வந்து கொஞ்சம் tight ஆ இருக்கு madam அதனால payment பண்ண முடியல நான் இந்த மாசம் ஒரு game ஏ பண்ணிறேன் madam payment ஒரு two three days ல பாத்துட்டு",
+   "இல்ல madam முழு amount பண்ண முடியாது ஒருகியமா நான் வந்து பண்றேன் madam ஒரு ஆஹ் twenty sixth க்குள்ள பண்றேன் payment placement முடிச்சிட்டு ஆ madam ரெண்டாவது mi நான் வந்து ஆஹ் march month ல கட்டுறேன் madam march month உங்களுக்கு தெரில madam எனக்கு ஆனா நான் வந்து march month ல ரெண்டு emi சேர்த்து கட்டியது madam ஒரே time ல ஒரு பத்தாம் தேதி கூட கட்டிக்கிறேன்",
+   "பத்தாம் தேதி உள்ள கட்டிட்டேன் madam ஆமா madam ஆமா online ல கட்டிறேன் madam எனக்கு link அமிச்சு விடுங்கல whatsapp ல ஆ madam இது இந்த number க்கே இன்னைக்கு அனுப்பிடுங்க madam இந்த whatsapp க்கு அனுப்பிடுங்க hello ஆமா madam இது number இருக்கேன் whatsapp இருக்கு இல்ல madam இல்ல ம் ம்"
+  ],
+  "kili long": [
+   "ஆமா madam சொல்லுங்க ஆமா இல்ல madam எனக்கு முன்னாடி கொஞ்சம் funds issue ஆ இருந்தது last month salary வரல ஸோ அதுவும் எனக்கு வந்து கொஞ்சம் tight ஆ இருக்கு madam அதனால payment பண்ண முடியல நான் இந்த மாசம் ஒரேமே பண்ணிறேன் madam payment ஒரு two three days ல பாத்துட்டு",
+   "இல்ல madam முழு amount பண்ண முடியாது ஒரு emi நான் வந்து பண்றேன் madam ஒரு ஆஹ் twenty sixth க்குள்ள பண்றேன் payment press month முடிச்சிட்டு ஆஹ் madam ரெண்டாவது emi நான் வந்து ஆஹ் march month ல கட்டுறேன் madam march month உங்களுக்கு தெரில madam எனக்கு ஆனா நான் வந்து march month ல ரெண்டு emi சேர்த்து கட்டிறேன் madam ஒரே time ல ஒரு பத்தாந்தேதிக்குள்ள கட்டியிறேன்",
+   "பத்தாம் தேதி உள்ள கட்டிட்டேன் madam ஆமா madam ஆமா online ல கட்டிறேன் madam எனக்கு link அனுப்பிச்சுடுங்கல whatsapp ல ஆஹ் madam இது இந்த number க்கே இன்னைக்கு அமிச்சு விடுங்க madam இந்த whatsapp க்கு அனுப்பிச்சுடுங்க hello ஆமா madam இது number க்கு தான் whatsapp இருக்கு இல்ல madam இல்ல"
+  ],
+  "sarvam long": [
+   "ஆமாம் மேடம் சொல்லுங்கள் ஆமாம் இல்லை மேடம் எனக்கு முன்னாடி கொஞ்சம் ஃபண்ட்ஸ் இஸ்யூவாக இருந்தது லாஸ்ட் மந்த் சேல்ரி வரல ஸோ அதுவும் எனக்கு வந்து கொஞ்சம் டைட்டாக இருக்குது மேடம் அதனால் பேமெண்ட் பண்ண முடியலை நான் இந்த மாதம் ஒரு இஎம்ஐ பண்ணிடுறேன் மேடம் பேமெண்ட்டு ஒரு டூ த்ரீ டேஸில் பார்த்துட்டு",
+   "இல்ல மேடம் முழு அமௌன்ட் பண்ண முடியாது ஒரு இஎம்ஐ நான் வந்து பண்றேன் மேடம் ஒரு ட்வென்டி சிக்ஸ்துக்குள்ள பண்றேன் பேமெண்ட் இந்த கிறிஸ்மஸ் முடிச்சிட்டு ஆமா மேடம் ரெண்டாவது இஎம்ஐ நான் வந்து மார்ச் மன்த்ல கட்டுறேன் மேடம் மார்ச் மன்த் உங்களுக்கு தெரியல மேடம் எனக்கு ஆனா நான் வந்து மார்ச் மன்த்ல ரெண்டு இஎம்ஐ சேர்த்து கட்டிறேன் மேடம் ஒரே டைம்ல ஒரு பத்தாம் தேதிக்குள்ள கட்டிறேன்",
+   "பத்தாம் தேதி உள்ளே கட்டிறேன் மேடம் ஆமாம் மேடம் ஆமாம் ஆன்லைனில் கட்டிறேன் மேடம் எனக்கு லிங்க் அனுப்பிச்சு விடுங்களா வாட்ஸ்அப்பில் ஆமாம் மேடம் இது இந்த நம்பருக்கே நீங்கள் அனுப்பிச்சு விடுங்க மேடம் இந்த வாட்ஸ்அப்புக்கு அனுப்பிச்சு விடுங்க ஹலோ ஆமாம் மேடம் இது நம்பர் தான் வாட்ஸ்அப் இருக்குது இல்லை மேடம் இல்லை"
+  ]
+ }
+}
