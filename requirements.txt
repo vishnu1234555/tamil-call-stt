@@ -1,0 +1,11 @@
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+onnxruntime>=1.20
+huggingface_hub>=0.30
+requests>=2.31
+python-dotenv>=1.0
+rapidfuzz>=3.0
+pronouncing>=0.2
+kili[onnx] @ git+https://github.com/shrirajh/parakeet-tamil-kili@2ff7ff11016d4d8c0185cd8e53fecae053d31854
+pytest>=8.0
