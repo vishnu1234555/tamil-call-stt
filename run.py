@@ -19,14 +19,14 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from cut import GAP, RATE, Call, Vad, cut
+from cut import RATE, Call, Vad, cut
 from stt import Kili, Sarvam, SttError
 from vote import Place, Word, vote
 from words import show, words
 
 log = logging.getLogger("run")
 SOUND_FILES = {".wav", ".mp3", ".flac", ".ogg", ".opus"}
-TRUST = 40                   # under 40 of 100 places where all texts agree, we say: do not trust this transcript
+TRUST = 40                   # when all texts agree on fewer than 40 of 100 words, we say: do not trust this transcript
 RUPEES_A_MINUTE = 0.49       # Sarvam's price
 
 
@@ -76,11 +76,12 @@ def one_call(path: Path, out: Path, vad: Vad, kili: Kili, sarvam: Sarvam | None,
         with ThreadPoolExecutor(4) as pool: bot = list(pool.map(lambda p: sarvam(p.sound, "codemix"), call.bot))
     else: bot = [" ".join(w for w, _, _ in kili(p.sound)) for p in call.bot]
     everything = [p for found in places for p in found]
-    sure = round(100 * sum(not p.options for p in everything) / max(1, len(everything)))
+    sure = round(100 * sum(len(p.words) for p in everything if not p.options) / sum(max(1, len(p.words)) for p in everything)) if everything else None
     lines = lines_of(call, places, bot)
     first = [f"[{clock(call.replies[p.reply if p.reply is not None else piece.replies[0]].start)}] {p.risk}: " + " | ".join(show_all(o) or "(nothing)" for o in dict.fromkeys(p.options))
              for piece, found in zip(call.long, places) for p in found if p.risk]
-    head = [f"Call: {path.stem}", f"All texts agree on {sure} of 100 places." + (" DO NOT TRUST this transcript without listening." if sure < TRUST else ""), "[ ] = not sure, the texts differ here", ""]
+    trust = "The customer says nothing in this call." if sure is None else f"All texts agree on {sure} of 100 words." + (" DO NOT TRUST this transcript without listening." if sure < TRUST else "")
+    head = [f"Call: {path.stem}", trust, "[ ] = not sure, the texts differ here", ""]
     body = [f"[{clock(x['time'])}] {x['who']}: {x['text']}" for x in lines]
     tail = ["", "Listen to these first (a number, a day or a yes/no differs):", *first] if first else []
     (out / f"{path.stem}.txt").write_text("\n".join(head + body + tail) + "\n", encoding="utf-8")
@@ -112,7 +113,7 @@ def main() -> int:
         t = time.time()
         try:
             r = one_call(f, a.out, vad, kili, sarvam, 0 if a.customer == "left" else 1)
-            log.info("%s: done in %.0f s, all texts agree on %d of 100 places", f.stem, time.time() - t, r["agree"])
+            log.info("%s: done in %.0f s, all texts agree on %s of 100 words", f.stem, time.time() - t, r["agree"])
         except (SttError, OSError, RuntimeError) as e:
             failed += 1
             log.error("%s: failed, %s", f.stem, e)

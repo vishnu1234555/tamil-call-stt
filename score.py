@@ -72,7 +72,7 @@ def main() -> None:
     for f in sorted(a.transcripts.glob("*.json")):
         j = json.loads(f.read_text(encoding="utf-8"))
         name = j["call"].split(" ")[0]                                # "call_x (1)" is a copy of call_x, count it once
-        if name in right: calls.setdefault(name, j)
+        if name in right and j["places"]: calls.setdefault(name, j)
     if missing := set(right) - set(calls): print("no transcript for", ", ".join(sorted(missing)))
     names = [*next(iter(calls.values()))["texts"], "final"]
     size = {c: sum(w != "?" for w in right[c]) for c in calls}
@@ -103,7 +103,7 @@ def main() -> None:
             f"Amounts, numbers and dates we wrote without a mark: {b['sure and right'] + b['sure and wrong']}, right: {b['sure and right']}.", "",
             "## Every call", "", "| Call | Folder | Correct text | Words | Wrong in 100 | Texts agree on |", "|---|---|---|---|---|---|"]
     for c in sorted(calls, key=lambda c: -calls[c]["agree"]):
-        out.append(f"| {c} | {calls[c]['folder']} | {HOW[how[c]]} | {size[c]} | {100 * wrong[c]['final'] / max(1, size[c]):.1f} | {calls[c]['agree']} of 100 places |")
+        out.append(f"| {c} | {calls[c]['folder']} | {HOW[how[c]]} | {size[c]} | {100 * wrong[c]['final'] / max(1, size[c]):.1f} | {calls[c]['agree']} of 100 words |")
     a.out.mkdir(exist_ok=True)
     (a.out / "accuracy.md").write_text("\n".join(out) + "\n", encoding="utf-8")
     print("\n".join(out))
