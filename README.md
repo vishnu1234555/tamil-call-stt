@@ -25,7 +25,7 @@ Wrong in 100 = wrong + missing + extra words for every 100 correct words, on the
 
 - **The 20 clips are 19 different calls.** `call_fd7eca9cd28f` is there twice, so it is counted once.
 - **The marks matter more than the score.** Words without a mark were right 95 in 100 times. Marked words were right 69 in 100 times. One STT alone cannot tell you which words to doubt.
-- **Amounts, numbers and dates:** the customers said 63. 53 are right, 4 are wrong or missing but marked, and 6 are different or missing without a mark. I looked at those 6: 3 were said twice and written once, 1 has another ending, 1 is a missed "today", and 1 says "that day" where I typed "today". No wrong amount was left without a mark.
+- **Amounts, numbers and dates:** in the 17 normal calls, the customers said 63. 53 are right, 4 are wrong or missing but marked, and 6 are different or missing without a mark. I looked at those 6: 3 were said twice and written once, 1 has another ending, 1 is a missed "today", and 1 says "that day" where I typed "today". No wrong amount was left without a mark.
 - **Only 6 calls are a strict test.** I typed those from zero, by ear. There this program has 18.3 and Sarvam alone 17.1. The other 11 I corrected on a page that already showed the STTs' text, so their score is a bit too kind.
 - **The 2 noisy calls fail.** Other people talk in the background, and the program writes their words too.
 
@@ -80,7 +80,7 @@ call.wav -> cut.py -> stt.py -> vote.py -> run.py -> transcript
 
 ## The STTs I tried
 
-I tested 11. The public clips are 235 Tamil clips from the test part of SPRING-INX, 32 minutes, 92 calls. STTs that were clearly behind there were not scored on your calls. kili was trained on the training part of SPRING-INX, so its public score may be a bit too kind. The public scores used an earlier version of `words.py`. The final version moves them by 0.4 at most.
+I tested 11. The public clips are 235 Tamil clips from the test part of SPRING-INX, 32 minutes, 92 calls. STTs that were clearly behind there were not scored on your calls. kili's training data includes SPRING-INX, so its public score may be a bit too kind. The public scores used an earlier version of `words.py`. The final version moves the free STTs by 0.4 at most. I could not re-score Sarvam and Gemini.
 
 | STT | Price | Public clips, wrong in 100 | Your 17 normal calls | Decision |
 |---|---|---|---|---|
@@ -124,7 +124,7 @@ The scores in this table are from my tests on the 17 normal calls. The final pro
 ## If you want your own STT: kili
 
 - **It is open.** You can run it on your own servers, so no call leaves them. The weights are CC BY-SA 4.0: name the author, and share a trained version under the same licence if you publish it.
-- **You can train it on your calls.** That is not possible with Sarvam's API.
+- **You can train it on your calls.** I found no way to do that with Sarvam's API.
 - **It is already close.** Alone it makes 21.0 mistakes in 100 words, Sarvam 17.9.
 - **It needs data first.** Others went from 44.4 to 23.3 with about 50 hours of Hindi calls ([paper](https://arxiv.org/abs/2606.18659)), and from 14.8 to about 12 to 13 with 100 hours of call-centre calls ([paper](https://arxiv.org/abs/2506.03681)). With 20 hours of earnings calls, Whisper got worse ([paper](https://arxiv.org/abs/2407.17874)). So I would start with 50 hours or more of your own calls with correct text, and test on calls it has never seen.
 
