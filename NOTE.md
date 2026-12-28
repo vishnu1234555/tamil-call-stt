@@ -1,0 +1,26 @@
+# Short note
+
+## Approach
+
+1. One STT can write a wrong amount that looks perfectly fine. So I use 3 texts of the same sound and compare them.
+2. The two sides of the call are separate, so I cut only the customer's side, where the mistakes are.
+3. kili (free, open) hears each reply alone and also joined into 25-second pieces. Sarvam (paid) hears the 25-second pieces.
+4. 2 of 3 win. If all 3 differ, Sarvam's word is taken. Every place where they differ is marked, and numbers, days and yes/no are listed at the end of the transcript.
+5. On the 17 normal calls this gives 16.9 wrong in 100, and Sarvam alone gives 17.9. On the 6 calls I typed from zero, Sarvam alone is even a little better (17.1 against 18.3). So the vote does not make the text much better. Its main use is the marks: words without a mark are right 95 in 100 times, marked words 69 in 100.
+
+To see if the setup only fits these calls, I chose the best of 31 setups on 16 calls and scored it on the one it had not seen, for all 17 calls. The score got worse by only 0.5. So on new normal calls I expect about 13 to 21 wrong in 100.
+
+## What failed
+
+- **Other people in the background.** 2 of the 19 calls are not usable: 92.2 wrong in 100. The program says "do not trust" for one of them (`call_3698c6957e02`). The other one (`call_83066804f95f`) gets no warning.
+- **I tested the STTs first and the length of the pieces last.** The length gave more than any change of STT.
+- **kili's small file wrote nothing at all** on an older CPU, with no error message. The program uses the full file and stops if a whole call comes out empty.
+- **My answer key is not perfect.** Only 6 calls are typed from zero. The other 11 were corrected on a page that already showed the STTs' text, which is kind to them.
+- **Not measured yet:** the bot's side, and names on their own.
+
+## What I would do next
+
+1. Type the other 11 calls from zero, so that the whole score is a strict test.
+2. Collect 50 hours or more of ViH calls with correct text and train kili on them. Test it on calls it has never seen.
+3. For the noise: use the voice check only on pieces over 1.5 seconds. There it lost just 3 of 105 real replies.
+4. For live calls: send the customer's last replies together with the new one, so the STT still hears more than one word.
