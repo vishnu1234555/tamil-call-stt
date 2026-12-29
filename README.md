@@ -33,16 +33,16 @@ This project has three goals:
 
 | Measure | Result |
 |---|---|
-| Word error rate, 17 normal calls | **16.9%** (Sarvam alone 17.9%, kili alone 21.0%) |
+| Mistakes per 100 words (word error rate), 17 normal calls | **16.9** (Sarvam alone 17.9, kili alone 21.0) |
 | Words without a flag | **95% correct** (649 of 685) |
 | Flagged words | 69% correct (226 of 328) |
 | Amounts, numbers and dates | 52 of 63 correct. Of the 11 errors, 4 are flagged, and none of the other 7 is a wrong amount |
 | Names said by the customer | 3 of 4 correct, and the wrong one is flagged |
 | Names said by the bot | The lender's name is wrong in 6 of 16 calls, and its app's name all 7 times. The bot's side has no flags |
-| Calls that fail | 2 of 19, where other people talk in the background (word error rate 92.2%) |
+| Calls that fail | 2 of 19, where other people talk in the background (92.2 mistakes per 100 words) |
 | Speed and cost | About 35 seconds and ₹1 per call on 2 CPU cores, without a GPU |
 
-Word error rate (WER) is the number of wrong, missing and extra words divided by the number of words in the correct text. Lower is better. It is measured on the customer's side, and spelling variants of the same word count as correct ([how words are compared](#how-words-are-compared)).
+**How to read the score:** the word error rate (WER) is the number of mistakes for every 100 words that the customers really said. A mistake is a wrong, a missing or an extra word. In the 17 normal calls the customers said 1,020 words and this system made 172 mistakes: 172 ÷ 1,020 × 100 = 16.9. Lower is better, and 16.9 and 16.9% mean the same. Spelling variants of the same word count as correct ([how words are compared](#how-words-are-compared)).
 
 ## Quick start
 
@@ -122,7 +122,7 @@ Before the last command, add your key to `.env` and put the recordings in `calls
 
 - **Formats:** `.wav`, `.mp3`, `.flac`, `.ogg` and `.opus`, at any sample rate.
 - **Channels:** the customer on the left and the bot on the right, as in the 20 clips. With one channel the program still works, but both voices are mixed in the text.
-- **What to expect:** a WER of about 13% to 21% on calls like the 17 normal ones. If other people talk in the background, expect it to fail.
+- **What to expect:** about 13 to 21 mistakes per 100 words on calls like the 17 normal ones. If other people talk in the background, expect it to fail.
 - **What to check first:** the line at the top of the transcript, which says how many words the readings agree on, and then the list at the end.
 - **Errors:** if one call fails, the others still run, and the program names the failed one.
 
@@ -194,14 +194,16 @@ Silero VAD is a small model that detects speech. Long pieces help because a spee
 
 ### Accuracy
 
-WER in %, on the customer's side:
+Mistakes for every 100 words that the customers said (WER). The real number of mistakes is in brackets.
 
-| Calls | Count | Words | kili alone | Sarvam alone | **This system** |
+| Calls | Count | Words said | kili alone | Sarvam alone | **This system** |
 |---|---|---|---|---|---|
-| "Good calls" folder | 5 | 250 | 14.8 | 14.4 | **10.4** |
-| "Bad calls" folder, normal calls | 12 | 770 | 23.0 | 19.1 | **19.0** |
-| **All normal calls** | 17 | 1,020 | 21.0 | 17.9 | **16.9** |
-| Calls with background speakers | 2 | 245 | 100.0 | 89.8 | 92.2 |
+| "Good calls" folder | 5 | 250 | 14.8 (37) | 14.4 (36) | **10.4** (26) |
+| "Bad calls" folder, normal calls | 12 | 770 | 23.0 (177) | 19.1 (147) | **19.0** (146) |
+| **All normal calls** | 17 | 1,020 | 21.0 (214) | 17.9 (183) | **16.9** (172) |
+| Calls with background speakers | 2 | 245 | 100.0 (245) | 89.8 (220) | 92.2 (226) |
+
+For example, kili made 37 mistakes in the 250 words of the good calls: 37 ÷ 250 × 100 = 14.8. The 100.0 in the last row does not mean that every word is wrong. 126 of those 245 mistakes are extra words that the customer never said.
 
 `results/accuracy.md` shows the same numbers for every call, under the name "wrong in 100".
 
@@ -224,7 +226,7 @@ The customers said 63 amounts, numbers and dates. `score.py` counts 53 as right,
 
 The models and the correct text often spell the same word differently, such as `medical` and `மெடிக்கல்`. `words.py` treats these as one word and accepts small spelling differences. Numbers, days and payment verbs must match exactly: 5,000 is never 6,000. In the assignment's example, கட்டல ("haven't paid") never matches கட்டிட்டேன் ("paid") or கட்டிடுவேன் ("will pay").
 
-The rule is sometimes too kind. In the normal calls it accepted 209 words with another spelling. Read one by one, 9 of them are a different word. For example, குடுக்கேன் ("I give") became குடிக்கேன் ("I drink"). "Sunday" got through because its ending was written as a separate word. The effect on the WER of the normal calls, in %:
+The rule is sometimes too kind. In the normal calls it accepted 209 words with another spelling. Read one by one, 9 of them are a different word. For example, குடுக்கேன் ("I give") became குடிக்கேன் ("I drink"). "Sunday" got through because its ending was written as a separate word. The effect on the 17 normal calls, in mistakes per 100 words:
 
 | Way of counting | kili alone | Sarvam alone | This system |
 |---|---|---|---|
@@ -243,7 +245,7 @@ The rule is sometimes too kind. In the normal calls it accepted 209 words with a
 
 ### Speech models
 
-Eleven models were tested, first on 235 public Tamil clips (32 minutes, from the test part of SPRING-INX). Models that were clearly behind there were not scored on the ViH calls. Every name links to the model's page. WER in %:
+Eleven models were tested, first on 235 public Tamil clips (32 minutes, from the test part of SPRING-INX). Models that were clearly behind there were not scored on the ViH calls. Every name links to the model's page. The scores are mistakes per 100 words (WER):
 
 | Model | Access | Public clips | ViH normal calls | Decision |
 |---|---|---|---|---|
@@ -262,6 +264,8 @@ kili's training data includes SPRING-INX, so its public score may be a bit too g
 
 ### Processing steps
 
+The scores are mistakes per 100 words (WER), on the 17 normal calls unless the row says something else.
+
 | Option | What the test showed | Decision |
 |---|---|---|
 | Voice activity detection (Silero VAD) | Customers talk for 12 of the 43 minutes. The VAD keeps the other 31 minutes away from the models and makes Sarvam almost 3 times cheaper on this side | **Used** |
@@ -274,7 +278,7 @@ kili's training data includes SPRING-INX, so its public score may be a bit too g
 | A language model that picks between the readings | 1.3 points worse than the vote on the 6 typed calls, and 8 minutes for 282 replies | Not used |
 | Training kili on these calls | 12 minutes of speech is too little, and calls used for training cannot prove the accuracy | Next step, see [`NOTE.md`](NOTE.md) |
 
-These scores are from the experiments on the 17 normal calls. The final program scores 16.9 and not 16.4, because kili's text for some short pieces was different in the two runs. I have not found the reason yet.
+These scores are from the experiments. The final program scores 16.9 and not 16.4, because kili's text for some short pieces was different in the two runs. I have not found the reason yet.
 
 ### Building an in-house model
 
