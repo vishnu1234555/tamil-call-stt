@@ -204,7 +204,7 @@ Mistakes as a percentage of the total words (WER). Total words are all the words
 
 **Where 16.9% comes from:** these 17 calls have 1,020 words in total. This system made 172 mistakes (wrong, missing or extra words). 172 is 16.9% of 1,020.
 
-**2 more calls fail.** Other people talk in the background there. They have 245 words in total, and for all three the mistakes are about 90% to 100% of that.
+**2 more calls fail.** Other people talk in the background there. These 2 calls have 245 words in total, and for all three the mistakes are about 90% to 100% of that.
 
 `results/accuracy.md` shows the same numbers for every call, under the name "wrong in 100".
 
