@@ -194,17 +194,17 @@ Silero VAD is a small model that detects speech. Long pieces help because a spee
 
 ### Accuracy
 
-Mistakes as a percentage of the words that the customers said (WER). Lower is better.
+Mistakes as a percentage of the total words (WER). Total words are all the words that the customers said. Lower is better.
 
-| Calls | Words said | Mistakes by kili alone | Mistakes by Sarvam alone | **Mistakes by this system** |
+| Calls | Total words | Mistakes by kili alone | Mistakes by Sarvam alone | **Mistakes by this system** |
 |---|---|---|---|---|
 | 5 from the "good calls" folder | 250 | 14.8% | 14.4% | **10.4%** |
 | 12 from the "bad calls" folder | 770 | 23.0% | 19.1% | **19.0%** |
 | **All 17 together** | 1,020 | 21.0% | 17.9% | **16.9%** |
 
-**Where 16.9% comes from:** the customers said 1,020 words in these 17 calls. This system made 172 mistakes (wrong, missing or extra words). 172 is 16.9% of 1,020.
+**Where 16.9% comes from:** these 17 calls have 1,020 words in total. This system made 172 mistakes (wrong, missing or extra words). 172 is 16.9% of 1,020.
 
-**2 more calls fail.** Other people talk in the background there. The customers said 245 words, and for all three the mistakes are about 90% to 100% of that.
+**2 more calls fail.** Other people talk in the background there. They have 245 words in total, and for all three the mistakes are about 90% to 100% of that.
 
 `results/accuracy.md` shows the same numbers for every call, under the name "wrong in 100".
 
