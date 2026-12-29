@@ -358,5 +358,6 @@ After a change, run `python -m pytest`. To see what the change did to the accura
 - **Keys** are read from `.env`, which is not in the repository. Neither is the audio.
 - **Personal data.** The transcripts contain names, loan amounts and health details, so this repository should stay private.
 - **Where the calls were processed:** Sarvam's API and a private Google Colab session. The Gemini models were tested only on public clips.
+- **Sarvam's "Model training" setting was on when the calls were sent.** It lets Sarvam use the data to improve its models. Turn it off in Sarvam's settings before you send more calls.
 - **AI assistance.** I used Claude for research, code and tests, and it has seen the text of the calls.
 - **Third-party work:** [kili](https://github.com/shrirajh/parakeet-tamil-kili) (code Apache-2.0, weights CC BY-SA 4.0) and [Silero VAD](https://github.com/snakers4/silero-vad) (MIT). A trained version of kili has to keep the same licence if it is published.
