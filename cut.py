@@ -72,10 +72,11 @@ class Vad:
 
 def read_sides(path: Path, customer: int = 0) -> tuple[np.ndarray, np.ndarray | None]:
     """The sound file -> (customer's side, bot's side). A file with one channel has no bot side."""
-    sound, rate = soundfile.read(path, dtype="int16", always_2d=True)
+    sound, rate = soundfile.read(path, dtype="float32", always_2d=True)   # -1 to 1, the same for every kind of file
     if rate != RATE:
         d = gcd(rate, RATE)
-        sound = np.clip(np.round(resample_poly(sound.astype(np.float32), RATE // d, rate // d)), -32768, 32767).astype(np.int16)
+        sound = resample_poly(sound, RATE // d, rate // d)
+    sound = np.clip(np.round(sound * 32768), -32768, 32767).astype(np.int16)
     if sound.shape[1] == 1:
         log.warning("%s has only one channel. Both voices are mixed, so the text will be mixed too.", path.name)
         return sound[:, 0], None

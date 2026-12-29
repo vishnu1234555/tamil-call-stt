@@ -87,7 +87,7 @@ python run.py calls/
 | `python run.py calls/ --customer right` | For recordings with the customer on the right channel. The default is left, as in the 20 clips |
 | `python run.py call.wav --out folder/` | Transcribe one recording into another folder |
 | `python score.py` | Compare `transcripts/` with `data/correct_text.csv` and write `results/accuracy.md` |
-| `python -m pytest` | Run the 32 tests. No API key needed |
+| `python -m pytest` | Run the 33 tests. No API key needed |
 
 The first run downloads the kili model (2.4 GB). Every model answer is saved in `cache/`, so a second run is quick and costs nothing.
 

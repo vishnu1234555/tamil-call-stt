@@ -35,3 +35,10 @@ def test_left_is_the_customer_and_8000_a_second_becomes_16000(tmp_path):
     soundfile.write(tmp_path / "a.wav", np.stack([np.full(8000, 1000), np.full(8000, 2000)], 1).astype(np.int16), 8000)
     mine, bot = read_sides(tmp_path / "a.wav")
     assert len(mine) == RATE and abs(int(mine[RATE // 2]) - 1000) < 20 and abs(int(bot[RATE // 2]) - 2000) < 20
+
+
+def test_a_wav_with_decimal_numbers_is_not_read_as_silence(tmp_path):
+    side = np.full(RATE, 0.25, np.float32)
+    soundfile.write(tmp_path / "a.wav", np.stack([side, side * 2], 1), RATE, subtype="FLOAT")
+    mine, bot = read_sides(tmp_path / "a.wav")
+    assert mine[0] == 8192 and bot[0] == 16384
