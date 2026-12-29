@@ -33,16 +33,16 @@ This project has three goals:
 
 | Measure | Result |
 |---|---|
-| Mistakes per 100 words (word error rate), 17 normal calls | **16.9** (Sarvam alone 17.9, kili alone 21.0) |
+| Mistakes as a percentage of the total words (WER), 17 normal calls | **16.9%** (Sarvam alone 17.9%, kili alone 21.0%) |
 | Words without a flag | **95% correct** (649 of 685) |
 | Flagged words | 69% correct (226 of 328) |
 | Amounts, numbers and dates | 52 of 63 correct. Of the 11 errors, 4 are flagged, and none of the other 7 is a wrong amount |
 | Names said by the customer | 3 of 4 correct, and the wrong one is flagged |
 | Names said by the bot | The lender's name is wrong in 6 of 16 calls, and its app's name all 7 times. The bot's side has no flags |
-| Calls that fail | 2 of 19, where other people talk in the background (92.2 mistakes per 100 words) |
+| Calls that fail | 2 of 19, where other people talk in the background (mistakes: 92.2%) |
 | Speed and cost | About 35 seconds and ₹1 per call on 2 CPU cores, without a GPU |
 
-**How to read the score:** the word error rate (WER) is the number of mistakes for every 100 words that the customers really said. A mistake is a wrong, a missing or an extra word. In the 17 normal calls the customers said 1,020 words and this system made 172 mistakes: 172 ÷ 1,020 × 100 = 16.9. Lower is better, and 16.9 and 16.9% mean the same. Spelling variants of the same word count as correct ([how words are compared](#how-words-are-compared)).
+**How to read the score:** the word error rate (WER) is the number of mistakes as a percentage of the total words, which are all the words that the customers said. A mistake is a wrong, a missing or an extra word. The 17 normal calls have 1,020 words in total and this system made 172 mistakes: 172 ÷ 1,020 = 16.9%. Lower is better. WER can go above 100%, because extra words count as mistakes too. Spelling variants of the same word count as correct ([how words are compared](#how-words-are-compared)).
 
 ## Quick start
 
@@ -122,7 +122,7 @@ Before the last command, add your key to `.env` and put the recordings in `calls
 
 - **Formats:** `.wav`, `.mp3`, `.flac`, `.ogg` and `.opus`, at any sample rate.
 - **Channels:** the customer on the left and the bot on the right, as in the 20 clips. With one channel the program still works, but both voices are mixed in the text.
-- **What to expect:** about 13 to 21 mistakes per 100 words on calls like the 17 normal ones. If other people talk in the background, expect it to fail.
+- **What to expect:** about 13% to 21% mistakes (WER) on calls like the 17 normal ones. If other people talk in the background, expect it to fail.
 - **What to check first:** the line at the top of the transcript, which says how many words the readings agree on, and then the list at the end.
 - **Errors:** if one call fails, the others still run, and the program names the failed one.
 
@@ -227,13 +227,13 @@ The customers said 63 amounts, numbers and dates. `score.py` counts 53 as right,
 
 The models and the correct text often spell the same word differently, such as `medical` and `மெடிக்கல்`. `words.py` treats these as one word and accepts small spelling differences. Numbers, days and payment verbs must match exactly: 5,000 is never 6,000. In the assignment's example, கட்டல ("haven't paid") never matches கட்டிட்டேன் ("paid") or கட்டிடுவேன் ("will pay").
 
-The rule is sometimes too kind. In the normal calls it accepted 209 words with another spelling. Read one by one, 9 of them are a different word. For example, குடுக்கேன் ("I give") became குடிக்கேன் ("I drink"). "Sunday" got through because its ending was written as a separate word. The effect on the 17 normal calls, in mistakes per 100 words:
+The rule is sometimes too kind. In the normal calls it accepted 209 words with another spelling. Read one by one, 9 of them are a different word. For example, குடுக்கேன் ("I give") became குடிக்கேன் ("I drink"). "Sunday" got through because its ending was written as a separate word. The effect on the WER of the 17 normal calls:
 
 | Way of counting | kili alone | Sarvam alone | This system |
 |---|---|---|---|
-| With the spelling rule, as everywhere in this README | 21.0 | 17.9 | **16.9** |
-| The same, but the different words count as errors | 21.5 | 18.5 | **18.0** |
-| Every word must have exactly the same spelling | 40.1 | 57.9 | **38.3** |
+| With the spelling rule, as everywhere in this README | 21.0% | 17.9% | **16.9%** |
+| The same, but the different words count as errors | 21.5% | 18.5% | **18.0%** |
+| Every word must have exactly the same spelling | 40.1% | 57.9% | **38.3%** |
 
 ### What these numbers do not prove
 
@@ -246,40 +246,40 @@ The rule is sometimes too kind. In the normal calls it accepted 209 words with a
 
 ### Speech models
 
-Eleven models were tested, first on 235 public Tamil clips (32 minutes, from the test part of SPRING-INX). Models that were clearly behind there were not scored on the ViH calls. Every name links to the model's page. The scores are mistakes per 100 words (WER):
+Eleven models were tested, first on 235 public Tamil clips (32 minutes, from the test part of SPRING-INX). Models that were clearly behind there were not scored on the ViH calls. Every name links to the model's page. The scores are the mistakes as a percentage of the total words (WER):
 
 | Model | Access | Public clips | ViH normal calls | Decision |
 |---|---|---|---|---|
-| **[Sarvam saaras:v4](https://docs.sarvam.ai/api/api-guides-tutorials/models/saaras)** | API, [₹0.49 per minute](https://sarvam.ai/pricing) | 22.3 | 17.9 | **Used.** Most accurate single model |
-| **[kili](https://huggingface.co/shrirajh/parakeet-tamil-kili)** (NVIDIA Parakeet, trained further on Tamil) | Open | 24.7 | 21.0 | **Used.** Runs on a CPU, gives word times and can be trained further |
-| [hima-asr](https://huggingface.co/Prahaladha/hima-asr) | Open | 24.1 | 23.0 | Not used. As a third model it changes WER only from 16.4 to 16.2, and it needs PyTorch |
-| [Gemini Transcribe 1](https://deepmind.google/models/model-cards/gemini-transcribe-1) | API | 22.7 | not run | Not used. No better than Sarvam, and the free tier does not allow personal data |
-| [indic-transcribe-core](https://huggingface.co/bodhan-ai/indic-transcribe-core) and [flex](https://huggingface.co/bodhan-ai/indic-transcribe-flex) | Open, login needed | 27.5 and 29.2 | 32.7 and 33.3 on the 6 typed calls, kili 28.4 | Not used. Less accurate |
-| [IndicConformer](https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual) | Open, login needed | 31.8 | not scored | Not used. Less accurate |
-| [Gemini Helium](https://deepmind.google/models/model-cards/gemini-helium/) (general model) | API | 36.0 | not run | Not used. It got 14 clips in one request, so this score is unfair to it |
-| [Whisper large-v2, trained on Tamil](https://huggingface.co/vasista22/whisper-tamil-large-v2) | Open | 40.8 | not scored | Not used. Less accurate |
-| [Qwen3, trained on Tamil](https://huggingface.co/osmapi/tamil-asr-qwen3) | Open | 46.6 (184 clips) | not scored | Not used. Less accurate |
-| [Whisper large-v3](https://huggingface.co/openai/whisper-large-v3) | Open | 53.3 | not scored | Not used. Less accurate |
+| **[Sarvam saaras:v4](https://docs.sarvam.ai/api/api-guides-tutorials/models/saaras)** | API, [₹0.49 per minute](https://sarvam.ai/pricing) | 22.3% | 17.9% | **Used.** Most accurate single model |
+| **[kili](https://huggingface.co/shrirajh/parakeet-tamil-kili)** (NVIDIA Parakeet, trained further on Tamil) | Open | 24.7% | 21.0% | **Used.** Runs on a CPU, gives word times and can be trained further |
+| [hima-asr](https://huggingface.co/Prahaladha/hima-asr) | Open | 24.1% | 23.0% | Not used. As a third model it changes WER only from 16.4% to 16.2%, and it needs PyTorch |
+| [Gemini Transcribe 1](https://deepmind.google/models/model-cards/gemini-transcribe-1) | API | 22.7% | not run | Not used. No better than Sarvam, and the free tier does not allow personal data |
+| [indic-transcribe-core](https://huggingface.co/bodhan-ai/indic-transcribe-core) and [flex](https://huggingface.co/bodhan-ai/indic-transcribe-flex) | Open, login needed | 27.5% and 29.2% | 32.7% and 33.3% on the 6 typed calls, kili 28.4% | Not used. Less accurate |
+| [IndicConformer](https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual) | Open, login needed | 31.8% | not scored | Not used. Less accurate |
+| [Gemini Helium](https://deepmind.google/models/model-cards/gemini-helium/) (general model) | API | 36.0% | not run | Not used. It got 14 clips in one request, so this score is unfair to it |
+| [Whisper large-v2, trained on Tamil](https://huggingface.co/vasista22/whisper-tamil-large-v2) | Open | 40.8% | not scored | Not used. Less accurate |
+| [Qwen3, trained on Tamil](https://huggingface.co/osmapi/tamil-asr-qwen3) | Open | 46.6% (184 clips) | not scored | Not used. Less accurate |
+| [Whisper large-v3](https://huggingface.co/openai/whisper-large-v3) | Open | 53.3% | not scored | Not used. Less accurate |
 
-kili's training data includes SPRING-INX, so its public score may be a bit too good. The public scores come from an earlier version of `words.py`. The final version changes the open models by 0.4 at most. Sarvam and Gemini could not be scored again.
+kili's training data includes SPRING-INX, so its public score may be a bit too good. The public scores come from an earlier version of `words.py`. The final version changes the open models by 0.4 points at most. Sarvam and Gemini could not be scored again.
 
 ### Processing steps
 
-The scores are mistakes per 100 words (WER), on the 17 normal calls unless the row says something else.
+The scores are the WER on the 17 normal calls, unless the row says something else.
 
 | Option | What the test showed | Decision |
 |---|---|---|
 | Voice activity detection (Silero VAD) | Customers talk for 12 of the 43 minutes. The VAD keeps the other 31 minutes away from the models and makes Sarvam almost 3 times cheaper on this side | **Used** |
-| Joining replies into long pieces | 155 of 386 replies are shorter than 1 second. With long pieces, Sarvam goes from 22.7 to 17.9 and kili from 26.7 to 21.0 | **Used** |
-| Keeping the short pieces too | They fail in other places than the long ones. Three long readings give 17.6, two long and one short give 16.4 | **Used** |
-| Number of models | One gives 17.9, two give 16.4, three give 16.2. One model alone has nothing to disagree with, so it cannot flag words | **Two** |
+| Joining replies into long pieces | 155 of 386 replies are shorter than 1 second. With long pieces, Sarvam goes from 22.7% to 17.9% and kili from 26.7% to 21.0% | **Used** |
+| Keeping the short pieces too | They fail in other places than the long ones. Three long readings give 17.6%, two long and one short give 16.4% | **Used** |
+| Number of models | One gives 17.9%, two give 16.4%, three give 16.2%. One model alone has nothing to disagree with, so it cannot flag words | **Two** |
 | Noise reduction | The text got worse | Not used |
-| Voice check that keeps only the customer | With kili on short pieces, the noisiest call improves from 155 to 94. But the normal calls lose 98 of 268 real replies and get 2.4 points worse | Not used |
+| Voice check that keeps only the customer | With kili on short pieces, the noisiest call improves from 155% to 94%. But the normal calls lose 98 of 268 real replies and get 2.4 points worse | Not used |
 | A list of 50 loan and hospital words for Sarvam | One word better in 6 calls, slightly worse in the other 11 | Not used |
 | A language model that picks between the readings | 1.3 points worse than the vote on the 6 typed calls, and 8 minutes for 282 replies | Not used |
 | Training kili on these calls | 12 minutes of speech is too little, and calls used for training cannot prove the accuracy | Next step, see [`NOTE.md`](NOTE.md) |
 
-These scores are from the experiments. The final program scores 16.9 and not 16.4, because kili's text for some short pieces was different in the two runs. I have not found the reason yet.
+These scores are from the experiments. The final program scores 16.9% and not 16.4%, because kili's text for some short pieces was different in the two runs. I have not found the reason yet.
 
 ### Building an in-house model
 
