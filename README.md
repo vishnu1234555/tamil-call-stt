@@ -216,6 +216,8 @@ Mistakes as a percentage of the total words (WER). Total words are all the words
 | Two of three agree, flagged | 149 | 79% |
 | All three differ, flagged | 179 | 61% |
 
+On the 6 calls typed from scratch, the strict test, words without a flag are 89% correct (117 of 132) and flagged words 73% (36 of 49). None of the 15 wrong words without a flag is an amount, a date or a changed yes/no.
+
 The customers said 63 amounts, numbers and dates. `score.py` counts 53 as right, but one of them is wrong when a person reads it: "Sunday" became சந்தை ("market"), without a flag. Of the other 10, 4 are wrong or missing but flagged. The last 6 have no flag: 3 were said twice and written once, 1 has a different ending, 1 is a missed "today", and 1 is "that day" instead of "today".
 
 ### Names
