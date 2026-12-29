@@ -194,16 +194,17 @@ Silero VAD is a small model that detects speech. Long pieces help because a spee
 
 ### Accuracy
 
-Mistakes for every 100 words that the customers said (WER). The real number of mistakes is in brackets.
+Mistakes as a percentage of the words that the customers said (WER). Lower is better.
 
-| Calls | Count | Words said | kili alone | Sarvam alone | **This system** |
-|---|---|---|---|---|---|
-| "Good calls" folder | 5 | 250 | 14.8 (37) | 14.4 (36) | **10.4** (26) |
-| "Bad calls" folder, normal calls | 12 | 770 | 23.0 (177) | 19.1 (147) | **19.0** (146) |
-| **All normal calls** | 17 | 1,020 | 21.0 (214) | 17.9 (183) | **16.9** (172) |
-| Calls with background speakers | 2 | 245 | 100.0 (245) | 89.8 (220) | 92.2 (226) |
+| Calls | Words said | Mistakes by kili alone | Mistakes by Sarvam alone | **Mistakes by this system** |
+|---|---|---|---|---|
+| 5 from the "good calls" folder | 250 | 14.8% | 14.4% | **10.4%** |
+| 12 from the "bad calls" folder | 770 | 23.0% | 19.1% | **19.0%** |
+| **All 17 together** | 1,020 | 21.0% | 17.9% | **16.9%** |
 
-For example, kili made 37 mistakes in the 250 words of the good calls: 37 ÷ 250 × 100 = 14.8. The 100.0 in the last row does not mean that every word is wrong. 126 of those 245 mistakes are extra words that the customer never said.
+**Where 16.9% comes from:** the customers said 1,020 words in these 17 calls. This system made 172 mistakes (wrong, missing or extra words). 172 is 16.9% of 1,020.
+
+**2 more calls fail.** Other people talk in the background there. The customers said 245 words, and for all three the mistakes are about 90% to 100% of that.
 
 `results/accuracy.md` shows the same numbers for every call, under the name "wrong in 100".
 
