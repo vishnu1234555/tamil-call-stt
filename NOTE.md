@@ -16,11 +16,14 @@ To see if the setup only fits these calls, I chose the best of 31 setups on 16 c
 - **I tested the STTs first and the length of the pieces last.** The length gave more than any change of STT.
 - **kili's small file wrote nothing at all** on an older CPU, with no error message. The program uses the full file and stops if a whole call comes out empty.
 - **My answer key is not perfect.** Only 6 calls are typed from zero. The other 11 were corrected on a page that already showed the STTs' text, which is kind to them.
-- **Not measured yet:** the bot's side, and names on their own.
+- **Names on the bot's side.** Only Sarvam hears the bot, so there are no marks. The bot says the lender's name at the start of 16 calls, and 6 transcripts have it wrong. The name of the lender's app is wrong all 7 times. Customers say only 4 names in the 17 normal calls. 3 are right, and the wrong one is marked.
+- **My score is a bit too kind.** It accepts small spelling differences. 9 of the 209 words it accepted this way are really a different word, like "I drink" for "I give". With those counted as mistakes, this program has 18.0 wrong in 100 and Sarvam alone has 18.5.
+- **Not measured yet:** the rest of the bot's side, and how the accuracy changes with the dialect.
 
 ## What I would do next
 
 1. Type the other 11 calls from zero, so that the whole score is a strict test.
 2. Collect 50 hours or more of ViH calls with correct text and train kili on them. Test it on calls it has never seen.
-3. For the noise: use the voice check only on pieces over 1.5 seconds. There it lost just 3 of 105 real replies.
-4. For live calls: send the customer's last replies together with the new one, so the STT still hears more than one word.
+3. Take the bot's words from the system that runs the bot, not from an STT. Then its names and amounts are exact, and a call costs less than half.
+4. For the noise: use the voice check only on pieces over 1.5 seconds. There it lost just 3 of 105 real replies.
+5. For live calls: send the customer's last replies together with the new one, so the STT still hears more than one word.
