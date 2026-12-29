@@ -24,7 +24,7 @@ This project has three goals:
 |---|---|
 | Does it work, including on unseen clips? | [Quick start](#quick-start) and [New clips](#new-clips) |
 | Can you prove it? | [Evaluation](#evaluation) and [`results/accuracy.md`](results/accuracy.md) |
-| Why this approach? | [Design decisions](#design-decisions): 11 speech models and 9 processing options, with the result of each |
+| Why this approach? | [Design decisions](#design-decisions): 11 speech models and 10 processing options, with the result of each |
 | Do you own it? | [How it works](#how-it-works) and [Changing the code](#changing-the-code) |
 | Transcripts for the 20 clips | [`transcripts/`](transcripts/) |
 | Short note: approach, what failed, what next | [`NOTE.md`](NOTE.md) |
@@ -237,7 +237,7 @@ The rule is sometimes too kind. In the normal calls it accepted 209 words with a
 
 ### What these numbers do not prove
 
-- **The vote is a small gain in accuracy.** It is 1.0 point better than Sarvam alone on the normal calls, or 0.5 when the different words above count as errors. On the 6 calls typed from scratch, Sarvam alone is better (17.1% against 18.3%). The main benefit is the flags, which a single model cannot give.
+- **The vote is a small gain in accuracy.** It is 1.0 point better than Sarvam alone on the normal calls, or 0.5 when the different words above count as errors. On the 6 calls typed from scratch, Sarvam alone is better (17.1% against 18.3%). The main benefit is the flags. Sarvam's API gives no score for how sure it is of a word, so the program compares readings. kili has such a score, and it was tested against the flags ([result](#processing-steps)).
 - **The correct text favours the models.** In 11 of the 17 normal calls it was corrected from their output, so only the 6 typed calls are a strict test.
 - **The sample is small.** As a check, the best of 31 setups was chosen on 16 calls and tested on the one left out, for each of the 17 calls. WER went up by 0.5 points. For new normal calls I expect 13% to 21%.
 - **Not measured:** the bot's side apart from the names, and how the accuracy changes with the dialect.
@@ -272,7 +272,8 @@ The scores are the WER on the 17 normal calls, unless the row says something els
 | Voice activity detection (Silero VAD) | Customers talk for 12 of the 43 minutes. The VAD keeps the other 31 minutes away from the models and makes Sarvam almost 3 times cheaper on this side | **Used** |
 | Joining replies into long pieces | 155 of 386 replies are shorter than 1 second. With long pieces, Sarvam goes from 22.7% to 17.9% and kili from 26.7% to 21.0% | **Used** |
 | Keeping the short pieces too | They fail in other places than the long ones. Three long readings give 17.6%, two long and one short give 16.4% | **Used** |
-| Number of models | One gives 17.9%, two give 16.4%, three give 16.2%. One model alone has nothing to disagree with, so it cannot flag words | **Two** |
+| Number of models | One gives 17.9%, two give 16.4%, three give 16.2%. Sarvam alone would have no flags | **Two** |
+| kili's own score in place of comparing the readings | kili can say how sure it is of each word. With the same number of flags (364), the best of 4 versions of this score catches 123 of kili's 182 wrong words. Comparing the three readings catches 148. On the 6 typed calls, the strict test, both catch 13 of 30 | Not used |
 | Noise reduction | The text got worse | Not used |
 | Voice check that keeps only the customer | With kili on short pieces, the noisiest call improves from 155% to 94%. But the normal calls lose 98 of 268 real replies and get 2.4 points worse | Not used |
 | A list of 50 loan and hospital words for Sarvam | One word better in 6 calls, slightly worse in the other 11 | Not used |
